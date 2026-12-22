@@ -2,55 +2,116 @@ import datetime
 import email.utils
 import html
 import json
+import os
 import re
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-FEEDS = {
-    "AI与科技": [
-        ("36氪", "https://36kr.com/feed"),
-        ("少数派", "https://sspai.com/feed"),
-        (
-            "Google News",
-            "https://news.google.com/rss/search?q="
-            + urllib.parse.quote("人工智能 OR 大模型 OR AI芯片")
-            + "&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
-        ),
-    ],
-    "智能汽车": [
-        (
-            "Google News",
-            "https://news.google.com/rss/search?q="
-            + urllib.parse.quote("智能汽车 OR 自动驾驶 OR 新能源汽车 OR 特斯拉 OR 比亚迪")
-            + "&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
-        ),
-        ("Electrek", "https://electrek.co/feed"),
-    ],
-    "深圳本地大事件": [
-        (
-            "Google News",
-            "https://news.google.com/rss/search?q="
-            + urllib.parse.quote("深圳 (重大项目 OR 政策 OR 科技 OR 财经 OR 民生)")
-            + "&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
-        ),
-    ],
-    "国际大事件": [
-        ("BBC中文", "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml"),
-        (
-            "Google News",
-            "https://news.google.com/rss/search?q="
-            + urllib.parse.quote("国际局势 OR 全球经济 OR 美联储 OR 半导体")
-            + "&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
-        ),
-    ],
+try:
+    import trafilatura
+except ImportError:
+    trafilatura = None
+
+# ---------------- 配置区 ----------------
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite").strip() or "gemini-3.5-flash-lite"
+
+HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+    ),
+    "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
 }
 
-MAX_PER_CATEGORY = 16
-HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; PersonalDailyBrief/1.0; +https://github.com)"
-}
+TZ_CN = datetime.timezone(datetime.timedelta(hours=8))
+NOW_UTC = datetime.datetime.now(datetime.timezone.utc)
+CUTOFF_24H = NOW_UTC - datetime.timedelta(hours=24)
+CUTOFF_36H = NOW_UTC - datetime.timedelta(hours=36)
+
+
+def gnews_search(query: str, lang: str = "zh") -> str:
+    q = urllib.parse.quote(query)
+    if lang == "en":
+        return f"https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en"
+    return f"https://news.google.com/rss/search?q={q}&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+
+
+CATEGORY_SPECS = [
+    {
+        "name": "全球24小时热点",
+        "target_count": 10,
+        "criteria": (
+            "挑选过去24小时内全球范围影响力最大、关注度最高的10条重大新闻"
+            "（涵盖国际地缘政治、全球宏观经济、重大科技/产业事件、突发公共事件）。"
+            "同一事件若被多个中英文媒体同时报道，请合并去重，只保留最权威或信息最完整的一条。"
+            "所有非中文标题必须翻译为自然、准确的简体中文。"
+        ),
+        "sources": [
+            ("Google News 全球中文", "https://news.google.com/rss/headlines/section/topic/WORLD?hl=zh-CN&gl=CN&ceid=CN:zh-Hans", "rss"),
+            ("Google News 全球英文", "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en", "rss"),
+            ("BBC中文", "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml", "rss"),
+            ("Reuters", gnews_search("site:reuters.com when:1d", "en"), "rss"),
+            ("联合早报", gnews_search("site:zaobao.com.sg when:1d", "zh"), "rss"),
+        ],
+    },
+    {
+        "name": "AI与大模型热点",
+        "target_count": 5,
+        "criteria": (
+            "挑选过去24小时内AI人工智能与大模型领域最受关注的5条重磅新闻"
+            "（优先大模型发布/升级、头部AI公司动向、AI芯片与算力、现象级开源项目或行业重磅事件；"
+            "可参考 Hacker News 的点赞数 points 与多源共同报道情况，过滤普通教程或营销软文）。"
+            "同一事件请跨中英文源合并去重，所有英文标题必须翻译为准确、地道的简体中文。"
+        ),
+        "sources": [
+            ("量子位", "https://www.qbitai.com/feed", "rss"),
+            ("Google News AI中文", gnews_search("人工智能 OR 大模型 OR OpenAI OR DeepSeek OR Claude OR Gemini when:1d", "zh"), "rss"),
+            ("Google News AI英文", gnews_search("AI OR LLM OR OpenAI OR Anthropic OR DeepMind OR NVIDIA when:1d", "en"), "rss"),
+            ("Hacker News", "hn_ai", "hn"),
+            ("TechCrunch AI", "https://techcrunch.com/category/artificial-intelligence/feed/", "rss"),
+        ],
+    },
+    {
+        "name": "深圳24小时热点",
+        "target_count": 10,
+        "criteria": (
+            "挑选过去24小时内与深圳强相关的10条最热点本地新闻"
+            "（优先重大政策、城市交通与民生、科技/产业/财经要闻、社会突发或高关注度公共事件；"
+            "剔除企业普通公关软文、商业促销通稿或与深圳关系极弱的新闻）。"
+            "同一事件合并去重，优先保留南方都市报、深圳新闻网、澎湃新闻、财联社、第一财经等主流媒体报道。"
+        ),
+        "sources": [
+            ("Google News 深圳频道", "https://news.google.com/rss/headlines/section/geo/Shenzhen?hl=zh-CN&gl=CN&ceid=CN:zh-Hans", "rss"),
+            ("Google News 深圳热点", gnews_search("深圳 when:1d", "zh"), "rss"),
+            ("Google News 深圳重点", gnews_search("深圳 (政策 OR 民生 OR 交通 OR 科技 OR 财经 OR 突发) when:1d", "zh"), "rss"),
+        ],
+    },
+]
+
+
+# ---------------- 工具函数 ----------------
+def http_get(url: str, timeout: int = 20, extra_headers: dict | None = None) -> bytes:
+    headers = dict(HEADERS)
+    if extra_headers:
+        headers.update(extra_headers)
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return resp.read()
+
+
+def http_post_json(url: str, payload: dict, timeout: int = 45, extra_headers: dict | None = None) -> dict:
+    headers = {"Content-Type": "application/json", "User-Agent": HEADERS["User-Agent"]}
+    if extra_headers:
+        headers.update(extra_headers)
+    data = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+    req = urllib.request.Request(url, data=data, headers=headers, method="POST")
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return json.loads(resp.read().decode("utf-8", errors="replace"))
 
 
 def strip_html(text: str) -> str:
@@ -62,69 +123,178 @@ def strip_html(text: str) -> str:
     return text
 
 
-def parse_date(date_str: str) -> str:
+def parse_dt(date_str: str) -> datetime.datetime | None:
     if not date_str:
-        return datetime.datetime.now(datetime.timezone.utc).isoformat()
-    date_str = date_str.strip()
+        return None
+    s = date_str.strip()
     try:
-        dt = email.utils.parsedate_to_datetime(date_str)
+        dt = email.utils.parsedate_to_datetime(s)
         if dt.tzinfo is None:
             dt = dt.replace(tzinfo=datetime.timezone.utc)
-        return dt.astimezone(datetime.timezone.utc).isoformat()
+        return dt.astimezone(datetime.timezone.utc)
     except Exception:
         pass
     try:
-        dt = datetime.datetime.fromisoformat(date_str.replace("Z", "+00:00"))
+        dt = datetime.datetime.fromisoformat(s.replace("Z", "+00:00"))
         if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=datetime.timezone.utc)
-        return dt.astimezone(datetime.timezone.utc).isoformat()
+            dt = dt.replace(tzinfo=TZ_CN)
+        return dt.astimezone(datetime.timezone.utc)
     except Exception:
-        return datetime.datetime.now(datetime.timezone.utc).isoformat()
+        pass
+    for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%d"):
+        try:
+            dt = datetime.datetime.strptime(s, fmt).replace(tzinfo=TZ_CN)
+            return dt.astimezone(datetime.timezone.utc)
+        except Exception:
+            continue
+    return None
 
 
-def clean_google_title(title: str, fallback_source: str):
+def clean_google_title(title: str, fallback_source: str) -> tuple[str, str]:
     source = fallback_source
-    if fallback_source == "Google News" and " - " in title:
+    if fallback_source.startswith("Google News") and " - " in title:
         parts = title.rsplit(" - ", 1)
-        if len(parts[1]) <= 24:
+        if 1 <= len(parts[1].strip()) <= 28:
             title, source = parts[0].strip(), parts[1].strip()
     return title, source
 
 
-def parse_feed(xml_bytes: bytes, source_name: str, category: str):
+def norm_title_key(title: str) -> str:
+    return re.sub(r"[\W_]+", "", title.lower())[:28]
+
+
+# ---------------- 36氪热榜抓取 ----------------
+def fetch_36kr_hotlist(limit: int = 10) -> list[dict]:
+    today_cn = datetime.datetime.now(TZ_CN).date()
+    for delta in (0, 1):
+        date_str = (today_cn - datetime.timedelta(days=delta)).isoformat()
+        url = f"https://openclaw.36krcdn.com/media/hotlist/{date_str}/24h_hot_list.json"
+        try:
+            raw = http_get(url, timeout=15)
+            payload = json.loads(raw.decode("utf-8"))
+            rows = payload.get("data") or []
+            if not rows:
+                continue
+            rows.sort(key=lambda x: x.get("rank", 999))
+            items = []
+            for idx, row in enumerate(rows[:limit], start=1):
+                title = (row.get("title") or "").strip()
+                link = (row.get("url") or "").strip()
+                if not title or not link:
+                    continue
+                link = link.split("?channel=")[0]
+                dt = parse_dt(row.get("publishTime") or "") or NOW_UTC
+                content = strip_html(row.get("content") or "")
+                # 部分早期接口数据 content 可能是纯数字 ID，需过滤
+                if content.isdigit():
+                    content = ""
+                author = (row.get("author") or "").strip()
+                source_label = f"36氪 · {author}" if author and author != "36氪" else "36氪"
+                items.append(
+                    {
+                        "category": "36氪今日热点",
+                        "rank": int(row.get("rank") or idx),
+                        "source": source_label,
+                        "title": title,
+                        "summary": content[:260],
+                        "url": link,
+                        "published_at": dt.isoformat(),
+                    }
+                )
+            if items:
+                print(f"[OK] 36氪今日热点 (openclaw {date_str}): {len(items)} items")
+                return items
+        except Exception as e:
+            print(f"[WARN] 36kr openclaw {date_str} failed: {e}")
+
+    # 兜底 1：36氪网关热榜接口
+    try:
+        gw_url = "https://gateway.36kr.com/api/mis/nav/home/nav/rank/hot"
+        body = {
+            "partner_id": "wap",
+            "param": {"siteId": 1, "platformId": 2},
+            "timestamp": int(time.time() * 1000),
+        }
+        resp = http_post_json(gw_url, body, timeout=15)
+        rows = (resp.get("data") or {}).get("hotRankList") or []
+        items = []
+        for idx, row in enumerate(rows[:limit], start=1):
+            mat = row.get("templateMaterial") or {}
+            title = (mat.get("widgetTitle") or "").strip()
+            item_id = row.get("itemId") or mat.get("itemId")
+            if not title or not item_id:
+                continue
+            pub_ms = mat.get("publishTime")
+            dt = (
+                datetime.datetime.fromtimestamp(pub_ms / 1000, tz=datetime.timezone.utc)
+                if isinstance(pub_ms, (int, float))
+                else NOW_UTC
+            )
+            author = (mat.get("authorName") or "").strip()
+            items.append(
+                {
+                    "category": "36氪今日热点",
+                    "rank": idx,
+                    "source": f"36氪 · {author}" if author and author != "36氪" else "36氪",
+                    "title": title,
+                    "summary": strip_html(mat.get("summary") or "")[:260],
+                    "url": f"https://36kr.com/p/{item_id}",
+                    "published_at": dt.isoformat(),
+                }
+            )
+        if items:
+            print(f"[OK] 36氪今日热点 (gateway fallback): {len(items)} items")
+            return items
+    except Exception as e:
+        print(f"[WARN] 36kr gateway fallback failed: {e}")
+
+    # 兜底 2：官方 RSS
+    try:
+        raw = http_get("https://36kr.com/feed", timeout=20)
+        parsed = parse_rss(raw, "36氪", "36氪今日热点")[:limit]
+        for idx, art in enumerate(parsed, start=1):
+            art["rank"] = idx
+        print(f"[OK] 36氪今日热点 (RSS fallback): {len(parsed)} items")
+        return parsed
+    except Exception as e:
+        print(f"[WARN] 36kr RSS fallback failed: {e}")
+        return []
+
+
+# ---------------- RSS 与 Hacker News 抓取 ----------------
+def parse_rss(xml_bytes: bytes, source_name: str, category: str) -> list[dict]:
     items = []
     root = ET.fromstring(xml_bytes)
 
-    # RSS 2.0
-    for item in root.findall(".//item"):
+    for idx, item in enumerate(root.findall(".//item"), start=1):
         raw_title = (item.findtext("title") or "").strip()
         link = (item.findtext("link") or "").strip()
         desc = strip_html(item.findtext("description") or "")
-        pub = parse_date(item.findtext("pubDate") or "")
+        dt = parse_dt(item.findtext("pubDate") or "")
         if not raw_title or not link:
             continue
         title, real_source = clean_google_title(raw_title, source_name)
-        if desc == title or desc.startswith(title[:16]):
+        if desc == title or (len(title) >= 12 and desc.startswith(title[:16])):
             desc = ""
-        if len(desc) > 120:
-            desc = desc[:120].rstrip("，。；、 ") + "…"
         items.append(
             {
                 "category": category,
                 "source": real_source,
+                "feed_name": source_name,
+                "feed_rank": idx,
                 "title": title,
-                "summary": desc,
+                "summary": desc[:320],
                 "url": link,
-                "published_at": pub,
+                "published_at": dt.isoformat() if dt else "",
+                "_dt": dt,
             }
         )
 
     if items:
         return items
 
-    # Atom fallback
     ns = {"atom": "http://www.w3.org/2005/Atom"}
-    for entry in root.findall(".//atom:entry", ns):
+    for idx, entry in enumerate(root.findall(".//atom:entry", ns), start=1):
         raw_title = (entry.findtext("atom:title", default="", namespaces=ns) or "").strip()
         link_el = entry.find("atom:link", ns)
         link = link_el.attrib.get("href", "").strip() if link_el is not None else ""
@@ -133,67 +303,359 @@ def parse_feed(xml_bytes: bytes, source_name: str, category: str):
             or entry.findtext("atom:content", default="", namespaces=ns)
             or ""
         )
-        pub = parse_date(
+        dt = parse_dt(
             entry.findtext("atom:updated", default="", namespaces=ns)
             or entry.findtext("atom:published", default="", namespaces=ns)
             or ""
         )
         if not raw_title or not link:
             continue
-        if len(desc) > 120:
-            desc = desc[:120].rstrip("，。；、 ") + "…"
         items.append(
             {
                 "category": category,
                 "source": source_name,
+                "feed_name": source_name,
+                "feed_rank": idx,
                 "title": raw_title,
-                "summary": desc,
+                "summary": desc[:320],
                 "url": link,
-                "published_at": pub,
+                "published_at": dt.isoformat() if dt else "",
+                "_dt": dt,
             }
         )
     return items
 
 
-def fetch_url(url: str) -> bytes:
-    req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        return resp.read()
+def fetch_hn_ai(category: str) -> list[dict]:
+    since_ts = int(CUTOFF_24H.timestamp())
+    url = (
+        "https://hn.algolia.com/api/v1/search?"
+        f"tags=story&numericFilters=created_at_i>{since_ts},points>30&hitsPerPage=60"
+    )
+    raw = http_get(url, timeout=20)
+    hits = json.loads(raw.decode("utf-8")).get("hits") or []
+    ai_pattern = re.compile(
+        r"\b(ai|llm|gpt|openai|anthropic|claude|gemini|deepseek|qwen|llama|mistral|"
+        r"nvidia|gpu|agent|agentic|diffusion|transformer|robotics|model|inference|cuda)\b",
+        re.I,
+    )
+    items = []
+    hits.sort(key=lambda h: int(h.get("points") or 0), reverse=True)
+    for idx, h in enumerate(hits, start=1):
+        title = (h.get("title") or "").strip()
+        if not title or not ai_pattern.search(title):
+            continue
+        link = (h.get("url") or f"https://news.ycombinator.com/item?id={h.get('objectID')}").strip()
+        dt = parse_dt(h.get("created_at") or "") or NOW_UTC
+        pts = int(h.get("points") or 0)
+        cmts = int(h.get("num_comments") or 0)
+        items.append(
+            {
+                "category": category,
+                "source": f"Hacker News ({pts}赞)",
+                "feed_name": "Hacker News",
+                "feed_rank": idx,
+                "hn_points": pts,
+                "hn_comments": cmts,
+                "title": title,
+                "summary": "",
+                "url": link,
+                "published_at": dt.isoformat(),
+                "_dt": dt,
+            }
+        )
+    return items[:20]
+
+
+def collect_candidates(spec: dict) -> list[dict]:
+    cat_name = spec["name"]
+    all_items = []
+    seen = set()
+
+    for source_name, url_or_key, kind in spec["sources"]:
+        try:
+            if kind == "hn":
+                parsed = fetch_hn_ai(cat_name)
+            else:
+                raw = http_get(url_or_key, timeout=20)
+                parsed = parse_rss(raw, source_name, cat_name)
+            kept = 0
+            for art in parsed[:25]:
+                key = norm_title_key(art["title"])
+                if not key or key in seen:
+                    continue
+                seen.add(key)
+                all_items.append(art)
+                kept += 1
+            print(f"[OK] {cat_name} / {source_name}: {kept} candidates")
+        except Exception as e:
+            print(f"[WARN] {cat_name} / {source_name} failed: {e}")
+
+    # 优先严格保留 24 小时内新闻；若不足目标数量再放宽到 36 小时
+    fresh_24 = [x for x in all_items if x.get("_dt") and x["_dt"] >= CUTOFF_24H]
+    if len(fresh_24) >= spec["target_count"]:
+        pool = fresh_24
+    else:
+        pool = [x for x in all_items if x.get("_dt") and x["_dt"] >= CUTOFF_36H]
+        if len(pool) < spec["target_count"]:
+            pool = all_items
+
+    # 按来源内排名优先 + 发布时间排序，最多保留 48 条候选交给 Gemini
+    pool.sort(key=lambda x: (x.get("feed_rank", 99), -(x["_dt"].timestamp() if x.get("_dt") else 0)))
+    return pool[:48]
+
+
+# ---------------- 原文片段抽取（为摘要提供真实素材） ----------------
+def fetch_article_excerpt(url: str, max_chars: int = 900) -> str:
+    if not trafilatura or not url:
+        return ""
+    # Google News 加密跳转页经常无法直接用普通 HTTP 解开，跳过避免浪费时间
+    if "news.google.com/rss/articles/" in url:
+        return ""
+    try:
+        raw = http_get(url, timeout=8)
+        html_text = raw.decode("utf-8", errors="ignore")
+        extracted = trafilatura.extract(
+            html_text, include_comments=False, include_tables=False, favor_recall=False
+        )
+        if not extracted:
+            return ""
+        cleaned = re.sub(r"\s+", " ", extracted).strip()
+        return cleaned[:max_chars]
+    except Exception:
+        return ""
+
+
+# ---------------- Gemini API 调用 ----------------
+def call_gemini_json(prompt: str) -> dict | list | None:
+    if not GEMINI_API_KEY:
+        return None
+    endpoint = (
+        f"https://generativelanguage.googleapis.com/v1beta/models/"
+        f"{urllib.parse.quote(GEMINI_MODEL)}:generateContent"
+    )
+    payload = {
+        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "responseMimeType": "application/json",
+        },
+    }
+    try:
+        data = http_post_json(
+            endpoint,
+            payload,
+            timeout=60,
+            extra_headers={"x-goog-api-key": GEMINI_API_KEY},
+        )
+        candidates = data.get("candidates") or []
+        if not candidates:
+            return None
+        parts = (candidates[0].get("content") or {}).get("parts") or []
+        text = "".join(p.get("text", "") for p in parts).strip()
+        if not text:
+            return None
+        # 兼容偶发的 markdown 代码块包裹
+        if text.startswith("```"):
+            text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text, flags=re.S)
+        return json.loads(text)
+    except urllib.error.HTTPError as e:
+        err_body = e.read().decode("utf-8", errors="ignore")[:300]
+        print(f"[WARN] Gemini HTTP {e.code}: {err_body}")
+        return None
+    except Exception as e:
+        print(f"[WARN] Gemini call failed: {e}")
+        return None
+
+
+def curate_with_gemini(spec: dict, candidates: list[dict]) -> list[dict]:
+    target = spec["target_count"]
+    if not candidates:
+        return []
+    if not GEMINI_API_KEY:
+        print(f"[INFO] GEMINI_API_KEY 未设置，{spec['name']} 使用规则兜底")
+        return fallback_select(candidates, target)
+
+    compact_list = []
+    for idx, art in enumerate(candidates):
+        row = {
+            "id": idx,
+            "source": art["source"],
+            "feed": art.get("feed_name", ""),
+            "rank_in_feed": art.get("feed_rank", 99),
+            "published_at": art.get("published_at", ""),
+            "title": art["title"],
+        }
+        if art.get("hn_points"):
+            row["hn_points"] = art["hn_points"]
+        if art.get("summary"):
+            row["snippet"] = art["summary"][:220]
+        compact_list.append(row)
+
+    prompt = f"""你是资深中文新闻主编。请从下面的候选新闻列表中，为「{spec['name']}」板块筛选出最热点的 {target} 条新闻。
+
+筛选要求：
+1. {spec['criteria']}
+2. 严格按热度/重要性从高到低排序，输出正好 {min(target, len(candidates))} 条（如果有效候选不足则尽量选满）。
+3. 每条新闻输出：
+   - id: 候选列表中的整数 id（必须原样对应，不可编造）
+   - title_zh: 简体中文标题（原文已是中文可保持或微调去冗余，英文必须准确翻译为流畅中文）
+   - summary_zh: 55~85字的简体中文核心梗概。只根据提供的 title 和 snippet 提炼客观事实，严禁编造未提及的数据或细节；如果该条目没有 snippet 且标题信息量极少，summary_zh 可返回空字符串 ""。
+
+严格返回 JSON 对象，格式如下：
+{{"selected": [{{"id": 0, "title_zh": "...", "summary_zh": "..."}}]}}
+
+候选新闻列表：
+{json.dumps(compact_list, ensure_ascii=False)}
+"""
+
+    result = call_gemini_json(prompt)
+    selected_rows = result.get("selected") if isinstance(result, dict) else None
+    if not isinstance(selected_rows, list) or not selected_rows:
+        print(f"[WARN] {spec['name']} Gemini 返回异常，回退规则筛选")
+        return fallback_select(candidates, target)
+
+    chosen = []
+    used_ids = set()
+    for row in selected_rows:
+        if not isinstance(row, dict):
+            continue
+        cid = row.get("id")
+        if not isinstance(cid, int) or cid < 0 or cid >= len(candidates) or cid in used_ids:
+            continue
+        used_ids.add(cid)
+        base = candidates[cid]
+        chosen.append(
+            {
+                "category": spec["name"],
+                "source": base["source"],
+                "title": (row.get("title_zh") or base["title"]).strip(),
+                "summary": (row.get("summary_zh") or base.get("summary") or "").strip(),
+                "url": base["url"],
+                "published_at": base.get("published_at") or NOW_UTC.isoformat(),
+                "_raw_snippet": base.get("summary") or "",
+            }
+        )
+        if len(chosen) >= target:
+            break
+
+    return chosen if chosen else fallback_select(candidates, target)
+
+
+def enrich_summaries_with_gemini(all_sections: list[dict]) -> None:
+    """对缺乏摘要（或36氪原始简介较粗糙）的最终入选新闻，抓原文片段后统一用 Gemini 生成高质量中文梗概。"""
+    if not GEMINI_API_KEY:
+        return
+
+    need_enrich = []
+    for sec_idx, sec in enumerate(all_sections):
+        for item_idx, item in enumerate(sec["items"]):
+            raw_snip = item.get("_raw_snippet") or item.get("summary") or ""
+            # 36氪热榜统一润色；其他板块若缺少摘要或过短，尝试抓取原文片段补全
+            if sec["name"] == "36氪今日热点" or len(item.get("summary") or "") < 35:
+                excerpt = fetch_article_excerpt(item["url"])
+                material = excerpt or raw_snip
+                if material:
+                    need_enrich.append(
+                        {
+                            "key": f"{sec_idx}:{item_idx}",
+                            "title": item["title"],
+                            "material": material[:850],
+                        }
+                    )
+
+    if not need_enrich:
+        return
+
+    prompt = f"""请根据每条新闻提供的真实正文片段（material），为其撰写一段 55~85 字的简体中文核心梗概。
+要求：
+1. 客观凝练，点出“谁/做了什么/核心影响或数据”，不要用“本文介绍了”“文章指出”等套话。
+2. 严禁编造 material 中未出现的事实。
+3. 严格返回 JSON 对象：{{"summaries": {{"key": "梗概文本"}}}}
+
+待处理新闻：
+{json.dumps(need_enrich, ensure_ascii=False)}
+"""
+    time.sleep(1.5)
+    result = call_gemini_json(prompt)
+    summaries = result.get("summaries") if isinstance(result, dict) else None
+    if not isinstance(summaries, dict):
+        return
+
+    for sec_idx, sec in enumerate(all_sections):
+        for item_idx, item in enumerate(sec["items"]):
+            val = summaries.get(f"{sec_idx}:{item_idx}")
+            if isinstance(val, str) and val.strip():
+                item["summary"] = val.strip()
+
+
+def fallback_select(candidates: list[dict], target: int) -> list[dict]:
+    chosen = []
+    for art in candidates[:target]:
+        summary = art.get("summary") or ""
+        if len(summary) > 100:
+            summary = summary[:100].rstrip("，。；、 ") + "…"
+        chosen.append(
+            {
+                "category": art["category"],
+                "source": art["source"],
+                "title": art["title"],
+                "summary": summary,
+                "url": art["url"],
+                "published_at": art.get("published_at") or NOW_UTC.isoformat(),
+            }
+        )
+    return chosen
+
+
+def clean_internal_fields(sections: list[dict]) -> list[dict]:
+    cleaned = []
+    for sec in sections:
+        items = []
+        for it in sec["items"]:
+            entry = {
+                "category": sec["name"],
+                "source": it["source"],
+                "title": it["title"],
+                "summary": it.get("summary") or "",
+                "url": it["url"],
+                "published_at": it.get("published_at") or NOW_UTC.isoformat(),
+            }
+            if "rank" in it:
+                entry["rank"] = it["rank"]
+            items.append(entry)
+        cleaned.append({"name": sec["name"], "items": items})
+    return cleaned
 
 
 def main():
-    categories = []
-    for cat_name, sources in FEEDS.items():
-        collected = []
-        seen_titles = set()
-        for source_name, url in sources:
-            try:
-                raw = fetch_url(url)
-                parsed = parse_feed(raw, source_name, cat_name)
-                for art in parsed:
-                    key = re.sub(r"[\W_]+", "", art["title"].lower())[:28]
-                    if key in seen_titles:
-                        continue
-                    seen_titles.add(key)
-                    collected.append(art)
-                print(f"[OK] {cat_name} / {source_name}: {len(parsed)} items")
-            except Exception as e:
-                print(f"[WARN] {cat_name} / {source_name} failed: {e}")
+    sections = []
 
-        collected.sort(key=lambda x: x["published_at"], reverse=True)
-        categories.append({"name": cat_name, "items": collected[:MAX_PER_CATEGORY]})
+    # 1. 36氪今日热点前十
+    kr_items = fetch_36kr_hotlist(limit=10)
+    sections.append({"name": "36氪今日热点", "items": kr_items})
 
-    tz_cn = datetime.timezone(datetime.timedelta(hours=8))
-    now_cn = datetime.datetime.now(tz_cn).strftime("%Y-%m-%d %H:%M")
+    # 2~4. 全球 / AI / 深圳 24 小时热点
+    for spec in CATEGORY_SPECS:
+        candidates = collect_candidates(spec)
+        selected = curate_with_gemini(spec, candidates)
+        sections.append({"name": spec["name"], "items": selected})
+        if GEMINI_API_KEY:
+            time.sleep(1.5)
 
+    # 统一补全与润色文章梗概
+    enrich_summaries_with_gemini(sections)
+
+    now_cn = datetime.datetime.now(TZ_CN).strftime("%Y-%m-%d %H:%M")
     output = {
         "updated_at": now_cn,
-        "categories": categories,
+        "curated_by": GEMINI_MODEL if GEMINI_API_KEY else "rule-fallback",
+        "categories": clean_internal_fields(sections),
     }
+
     Path("data.json").write_text(
         json.dumps(output, ensure_ascii=False, indent=2), encoding="utf-8"
     )
-    print(f"Saved data.json at {now_cn} (CST)")
+    print(f"Saved data.json at {now_cn} (CST), curated_by={output['curated_by']}")
 
 
 if __name__ == "__main__":
