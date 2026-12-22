@@ -29,6 +29,28 @@ HEADERS = {
     "Accept-Language": "zh-CN,zh;q=0.9,ja;q=0.8,en;q=0.7",
 }
 
+WAF_SKIP_DOMAINS = (
+    "news.google.com/rss/articles/",
+    "36kr.com/",
+)
+
+WAF_BLOCK_KEYWORDS = (
+    "火山引擎",
+    "网络安全检测",
+    "安全验证",
+    "人机验证",
+    "访问验证",
+    "请耐心等待几秒",
+    "verify you are human",
+    "checking your browser",
+    "just a moment",
+    "enable javascript",
+    "access denied",
+    "attention required",
+    "cloudflare",
+    "captcha",
+)
+
 TZ_CN = datetime.timezone(datetime.timedelta(hours=8))
 NOW_UTC = datetime.datetime.now(datetime.timezone.utc)
 NOW_CN = NOW_UTC.astimezone(TZ_CN)
@@ -143,6 +165,13 @@ def strip_html(text: str) -> str:
     text = re.sub(r"<[^>]+>", " ", text)
     text = re.sub(r"\s+", " ", text).strip()
     return text
+
+
+def is_waf_or_block_text(text: str) -> bool:
+    if not text:
+        return False
+    low = text.lower()
+    return any(kw in low for kw in WAF_BLOCK_KEYWORDS)
 
 
 def parse_dt(date_str: str) -> datetime.datetime | None:
@@ -282,7 +311,7 @@ def fetch_36kr_hotlist(limit: int = 10) -> list[dict]:
                 link = link.split("?channel=")[0]
                 dt = parse_dt(row.get("publishTime") or "") or NOW_UTC
                 content = strip_html(row.get("content") or "")
-                if content.isdigit():
+                if content.isdigit() or is_waf_or_block_text(content):
                     content = ""
                 author = (row.get("author") or "").strip()
                 source_label = f"36氪 · {author}" if author and author != "36氪" else "36氪"
@@ -326,13 +355,16 @@ def fetch_36kr_hotlist(limit: int = 10) -> list[dict]:
                 else NOW_UTC
             )
             author = (mat.get("authorName") or "").strip()
+            summary = strip_html(mat.get("summary") or "")
+            if is_waf_or_block_text(summary):
+                summary = ""
             items.append(
                 {
                     "category": "36氪今日热点",
                     "rank": idx,
                     "source": f"36氪 · {author}" if author and author != "36氪" else "36氪",
                     "title": title,
-                    "summary": strip_html(mat.get("summary") or "")[:260],
+                    "summary": summary[:260],
                     "url": f"https://36kr.com/p/{item_id}",
                     "published_at": dt.isoformat(),
                 }
@@ -501,7 +533,8 @@ def collect_candidates(spec: dict) -> list[dict]:
 def fetch_article_excerpt(url: str, max_chars: int = 900) -> str:
     if not trafilatura or not url:
         return ""
-    if "news.google.com/rss/articles/" in url:
+    low_url = url.lower()
+    if any(dom in low_url for dom in WAF_SKIP_DOMAINS):
         return ""
     try:
         raw = http_get(url, timeout=8)
@@ -512,13 +545,15 @@ def fetch_article_excerpt(url: str, max_chars: int = 900) -> str:
         if not extracted:
             return ""
         cleaned = re.sub(r"\s+", " ", extracted).strip()
+        if is_waf_or_block_text(cleaned):
+            return ""
         return cleaned[:max_chars]
     except Exception:
         return ""
 
 
 # ---------------- Gemini API 调用 ----------------
-def call_gemini_json(prompt: str) -> dict | list | None:
+def call_gemini_json(prompt: str, max_retries: int = 3) -> dict | list | None:
     if not GEMINI_API_KEY:
         return None
     endpoint = (
@@ -531,30 +566,44 @@ def call_gemini_json(prompt: str) -> dict | list | None:
             "responseMimeType": "application/json",
         },
     }
-    try:
-        data = http_post_json(
-            endpoint,
-            payload,
-            timeout=60,
-            extra_headers={"x-goog-api-key": GEMINI_API_KEY},
-        )
-        candidates = data.get("candidates") or []
-        if not candidates:
+    retryable_codes = {429, 500, 502, 503, 504}
+    for attempt in range(1, max_retries + 1):
+        try:
+            data = http_post_json(
+                endpoint,
+                payload,
+                timeout=65,
+                extra_headers={"x-goog-api-key": GEMINI_API_KEY},
+            )
+            candidates = data.get("candidates") or []
+            if not candidates:
+                raise ValueError("Empty Gemini candidates")
+            parts = (candidates[0].get("content") or {}).get("parts") or []
+            text = "".join(p.get("text", "") for p in parts).strip()
+            if not text:
+                raise ValueError("Empty Gemini response text")
+            if text.startswith("```"):
+                text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text, flags=re.S)
+            return json.loads(text)
+        except urllib.error.HTTPError as e:
+            err_body = e.read().decode("utf-8", errors="ignore")[:300]
+            print(f"[WARN] Gemini HTTP {e.code} (attempt {attempt}/{max_retries}): {err_body}")
+            if e.code in retryable_codes and attempt < max_retries:
+                retry_after = e.headers.get("Retry-After") if e.headers else None
+                try:
+                    wait_s = max(float(retry_after), 3.0) if retry_after else (5.0 * (2 ** (attempt - 1)))
+                except ValueError:
+                    wait_s = 5.0 * (2 ** (attempt - 1))
+                time.sleep(min(wait_s, 30.0))
+                continue
             return None
-        parts = (candidates[0].get("content") or {}).get("parts") or []
-        text = "".join(p.get("text", "") for p in parts).strip()
-        if not text:
+        except Exception as e:
+            print(f"[WARN] Gemini call failed (attempt {attempt}/{max_retries}): {e}")
+            if attempt < max_retries:
+                time.sleep(3.0 * (2 ** (attempt - 1)))
+                continue
             return None
-        if text.startswith("```"):
-            text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text, flags=re.S)
-        return json.loads(text)
-    except urllib.error.HTTPError as e:
-        err_body = e.read().decode("utf-8", errors="ignore")[:300]
-        print(f"[WARN] Gemini HTTP {e.code}: {err_body}")
-        return None
-    except Exception as e:
-        print(f"[WARN] Gemini call failed: {e}")
-        return None
+    return None
 
 
 def curate_with_gemini(
@@ -646,12 +695,29 @@ def enrich_summaries_with_gemini(all_sections: list[dict]) -> None:
 
     need_enrich = []
     for sec_idx, sec in enumerate(all_sections):
+        is_36kr = sec["name"] == "36氪今日热点"
         for item_idx, item in enumerate(sec["items"]):
             raw_snip = item.get("_raw_snippet") or item.get("summary") or ""
-            if sec["name"] == "36氪今日热点" or len(item.get("summary") or "") < 35:
+            if is_waf_or_block_text(raw_snip):
+                raw_snip = ""
+                item["summary"] = ""
+
+            if is_36kr:
+                # 36氪原文页常触发火山引擎反爬拦截，直接基于热榜自带简介润色（不爬正文）
+                if len(raw_snip) > 95:
+                    need_enrich.append(
+                        {
+                            "key": f"{sec_idx}:{item_idx}",
+                            "title": item["title"],
+                            "material": raw_snip[:850],
+                        }
+                    )
+                continue
+
+            if len(item.get("summary") or "") < 35:
                 excerpt = fetch_article_excerpt(item["url"])
                 material = excerpt or raw_snip
-                if material:
+                if material and not is_waf_or_block_text(material):
                     need_enrich.append(
                         {
                             "key": f"{sec_idx}:{item_idx}",
@@ -666,13 +732,13 @@ def enrich_summaries_with_gemini(all_sections: list[dict]) -> None:
     prompt = f"""请根据每条新闻提供的真实正文片段（material），为其撰写一段 55~85 字的简体中文核心梗概。
 要求：
 1. 客观凝练，点出“谁/做了什么/核心影响或数据”，不要用“本文介绍了”“文章指出”等套话；外文素材须全部用流畅简体中文表达。
-2. 严禁编造 material 中未出现的事实。
+2. 严禁编造 material 中未出现的事实。如果 material 是验证码/安全检测/无法访问提示，请返回空字符串 ""。
 3. 严格返回 JSON 对象：{{"summaries": {{"key": "梗概文本"}}}}
 
 待处理新闻：
 {json.dumps(need_enrich, ensure_ascii=False)}
 """
-    time.sleep(1.5)
+    time.sleep(3.5)
     result = call_gemini_json(prompt)
     summaries = result.get("summaries") if isinstance(result, dict) else None
     if not isinstance(summaries, dict):
@@ -681,7 +747,7 @@ def enrich_summaries_with_gemini(all_sections: list[dict]) -> None:
     for sec_idx, sec in enumerate(all_sections):
         for item_idx, item in enumerate(sec["items"]):
             val = summaries.get(f"{sec_idx}:{item_idx}")
-            if isinstance(val, str) and val.strip():
+            if isinstance(val, str) and val.strip() and not is_waf_or_block_text(val):
                 item["summary"] = val.strip()
 
 
@@ -749,7 +815,7 @@ def main():
         sections.append({"name": spec["name"], "items": selected})
         selected_by_name[spec["name"]] = selected
         if GEMINI_API_KEY:
-            time.sleep(1.5)
+            time.sleep(3.5)
 
     enrich_summaries_with_gemini(sections)
     mark_new_and_reorder(sections, prev_edition)
