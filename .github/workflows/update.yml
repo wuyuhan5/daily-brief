@@ -20,7 +20,13 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Fetch latest news
+      - name: Install dependencies
+        run: pip install --quiet trafilatura
+
+      - name: Fetch and curate latest news
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
         run: python fetch.py
 
       - name: Commit and push updated data.json
