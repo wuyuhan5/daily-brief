@@ -26,7 +26,7 @@ HEADERS = {
         "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
         "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
     ),
-    "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
+    "Accept-Language": "zh-CN,zh;q=0.9,ja;q=0.8,en;q=0.7",
 }
 
 TZ_CN = datetime.timezone(datetime.timedelta(hours=8))
@@ -40,6 +40,8 @@ def gnews_search(query: str, lang: str = "zh") -> str:
     q = urllib.parse.quote(query)
     if lang == "en":
         return f"https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en"
+    if lang == "ja":
+        return f"https://news.google.com/rss/search?q={q}&hl=ja&gl=JP&ceid=JP:ja"
     return f"https://news.google.com/rss/search?q={q}&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
 
 
@@ -76,6 +78,24 @@ CATEGORY_SPECS = [
             ("Google News AI英文", gnews_search("AI OR LLM OR OpenAI OR Anthropic OR DeepMind OR NVIDIA when:1d", "en"), "rss"),
             ("Hacker News", "hn_ai", "hn"),
             ("TechCrunch AI", "https://techcrunch.com/category/artificial-intelligence/feed/", "rss"),
+        ],
+    },
+    {
+        "name": "日本24小时热点",
+        "target_count": 10,
+        "avoid_overlap_with": "全球24小时热点",
+        "criteria": (
+            "挑选过去24小时内日本最受关注的10条热点新闻"
+            "（涵盖日本社会民生、政经财经、科技产业、演艺娱乐、交通与天气灾害等各类热点；"
+            "但必须严格剔除所有体育类新闻，包括棒球/NPB/MLB、足球/J联赛、相扑、网球、羽毛球、花滑、奥运、运动员动态与比赛战报）。"
+            "同一事件若被多个日本媒体重复报道，请合并去重只保留信息最完整的一条。"
+            "所有日文标题和梗概必须统一翻译为自然、准确的简体中文。"
+        ),
+        "sources": [
+            ("Yahoo!日本", "https://news.yahoo.co.jp/rss/topics/top-picks.xml", "rss"),
+            ("Google News 日本头条", "https://news.google.com/rss?hl=ja&gl=JP&ceid=JP:ja", "rss"),
+            ("Google News 日本国内", "https://news.google.com/rss/headlines/section/topic/NATION?hl=ja&gl=JP&ceid=JP:ja", "rss"),
+            ("NHK", gnews_search("site:nhk.or.jp when:1d", "ja"), "rss"),
         ],
     },
     {
@@ -158,6 +178,10 @@ def clean_google_title(title: str, fallback_source: str) -> tuple[str, str]:
         parts = title.rsplit(" - ", 1)
         if 1 <= len(parts[1].strip()) <= 28:
             title, source = parts[0].strip(), parts[1].strip()
+    elif fallback_source == "NHK" and " - " in title:
+        parts = title.rsplit(" - ", 1)
+        if len(parts[1].strip()) <= 20:
+            title = parts[0].strip()
     return title, source
 
 
@@ -533,7 +557,9 @@ def call_gemini_json(prompt: str) -> dict | list | None:
         return None
 
 
-def curate_with_gemini(spec: dict, candidates: list[dict]) -> list[dict]:
+def curate_with_gemini(
+    spec: dict, candidates: list[dict], exclude_titles: list[str] | None = None
+) -> list[dict]:
     target = spec["target_count"]
     if not candidates:
         return []
@@ -557,6 +583,13 @@ def curate_with_gemini(spec: dict, candidates: list[dict]) -> list[dict]:
             row["snippet"] = art["summary"][:220]
         compact_list.append(row)
 
+    dedup_note = ""
+    if exclude_titles:
+        dedup_note = (
+            "\n4. 以下新闻已入选其他板块，请尽量避免重复选取相同事件：\n"
+            + "\n".join(f"   - {t}" for t in exclude_titles[:12])
+        )
+
     prompt = f"""你是资深中文新闻主编。请从下面的候选新闻列表中，为「{spec['name']}」板块筛选出最热点的 {target} 条新闻。
 
 筛选要求：
@@ -564,8 +597,8 @@ def curate_with_gemini(spec: dict, candidates: list[dict]) -> list[dict]:
 2. 严格按热度/重要性从高到低排序，输出正好 {min(target, len(candidates))} 条（如果有效候选不足则尽量选满）。
 3. 每条新闻输出：
    - id: 候选列表中的整数 id（必须原样对应，不可编造）
-   - title_zh: 简体中文标题（原文已是中文可保持或微调去冗余，英文必须准确翻译为流畅中文）
-   - summary_zh: 55~85字的简体中文核心梗概。只根据提供的 title 和 snippet 提炼客观事实，严禁编造未提及的数据或细节；如果该条目没有 snippet 且标题信息量极少，summary_zh 可返回空字符串 ""。
+   - title_zh: 简体中文标题（原文已是中文可保持或微调去冗余，英文或日文必须准确翻译为流畅简体中文）
+   - summary_zh: 55~85字的简体中文核心梗概。只根据提供的 title 和 snippet 提炼客观事实，严禁编造未提及的数据或细节；如果该条目没有 snippet 且标题信息量极少，summary_zh 可返回空字符串 ""。{dedup_note}
 
 严格返回 JSON 对象，格式如下：
 {{"selected": [{{"id": 0, "title_zh": "...", "summary_zh": "..."}}]}}
@@ -632,7 +665,7 @@ def enrich_summaries_with_gemini(all_sections: list[dict]) -> None:
 
     prompt = f"""请根据每条新闻提供的真实正文片段（material），为其撰写一段 55~85 字的简体中文核心梗概。
 要求：
-1. 客观凝练，点出“谁/做了什么/核心影响或数据”，不要用“本文介绍了”“文章指出”等套话。
+1. 客观凝练，点出“谁/做了什么/核心影响或数据”，不要用“本文介绍了”“文章指出”等套话；外文素材须全部用流畅简体中文表达。
 2. 严禁编造 material 中未出现的事实。
 3. 严格返回 JSON 对象：{{"summaries": {{"key": "梗概文本"}}}}
 
@@ -698,14 +731,23 @@ def main():
     prev_edition = next((e for e in existing_editions if e.get("id") != edition_id), None)
 
     sections = []
+    selected_by_name: dict[str, list[dict]] = {}
 
     kr_items = fetch_36kr_hotlist(limit=10)
     sections.append({"name": "36氪今日热点", "items": kr_items})
+    selected_by_name["36氪今日热点"] = kr_items
 
     for spec in CATEGORY_SPECS:
         candidates = collect_candidates(spec)
-        selected = curate_with_gemini(spec, candidates)
+        overlap_src = spec.get("avoid_overlap_with")
+        exclude_titles = (
+            [x["title"] for x in selected_by_name.get(overlap_src, [])]
+            if overlap_src
+            else None
+        )
+        selected = curate_with_gemini(spec, candidates, exclude_titles=exclude_titles)
         sections.append({"name": spec["name"], "items": selected})
+        selected_by_name[spec["name"]] = selected
         if GEMINI_API_KEY:
             time.sleep(1.5)
 
