@@ -1,0 +1,537 @@
+{
+  "updated_at": "2026-12-22 22:07",
+  "categories": [
+    {
+      "name": "AI与科技",
+      "items": [
+        {
+          "category": "AI与科技",
+          "source": "中国新闻网",
+          "title": "中国支持民企主动谋划发起人工智能等领域重大项目",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YTWFRQnlIZWNndnNyRnc1RXlUbjJTSW50bkVLUXhaZ05HMDlpNjI3NE1xVmt6YzJnbEJxMnVkalVDdDZ1ZWplYWpuQ2gwNElvLTdwT2tVb2NjcDRKVmFaMkx4MnlIOXJN?oc=5",
+          "published_at": "2026-12-22T13:54:42+00:00"
+        },
+        {
+          "category": "AI与科技",
+          "source": "cnBeta.COM",
+          "title": "得州议员提议：禁止人工智能模型结婚- AI 人工智能",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Gd0JTSkRTUktEajhwOHAyRkY4MDFWaFJOeTRKLWxUMjllemFkUl8zUXpiTkIxOHgyaE1rVnR3dVhUWDRlcTJqaWo3N3VpTXVzbWpPampTOUstbzEyZ3U3Zw?oc=5",
+          "published_at": "2026-12-22T13:54:00+00:00"
+        },
+        {
+          "category": "AI与科技",
+          "source": "搜狐网",
+          "title": "中国参与搭建具身智能“考场” 全球AI大模型同场竞技",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRXJRbWVPTzRtd1g4cmNTY2xLc2NyOTljZ3BLb3ZidENTeTVNenBCaUFMUTVVV0YwVFNPcWJ1OHlfN3AtSENzUkNqZ1l6Mk15MlE0UUNQT2U2UDQyQmFjZWVIdjdvWk54WXhJWE54TGljRTlkTGZpZnRCSnVjcFl4ZF9CZGVuOTNzdFE5bg?oc=5",
+          "published_at": "2026-12-22T13:47:02+00:00"
+        },
+        {
+          "category": "AI与科技",
+          "source": "手机新浪网",
+          "title": "得州议员提议：禁止人工智能模型结婚",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvWW5fRmJCaFFLQlF2bjdJbXF3cHFEOXRLUnFNSHdHY3BMOXlJUG5CTmRIT21qdFA5Zk11SktCYXVlZlFKajhZSFNNdw?oc=5",
+          "published_at": "2026-12-22T13:46:39+00:00"
+        },
+        {
+          "category": "AI与科技",
+          "source": "大河财立方",
+          "title": "山东省委经济工作会议：强化人工智能风险防范处置、加快中小金融机构改革化险",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBidm5HeWpSTzl1NDdjOWtMbV9TNWROcHlVZERpOEk2dDZIQVJtbUcwZlBuR1pMdGdWZ0dCTjR4RllRc3pzOTYxRUp3UFZnYUgtWWQ1aHpwdw?oc=5",
+          "published_at": "2026-12-22T13:41:23+00:00"
+        },
+        {
+          "category": "AI与科技",
+          "source": "https://guan.media/",
+          "title": "厦门广播电视集团与厦门市人工智能创新中心达成战略合作",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2Z0JGRG13Ry03Wk5DWEtJQmVKUGhVVi1sZmxDT0ZPeVhPVHZCZEJySkNNRWhlX0I0R2lEQlhtTGFDWjlMSUl5Wl9zek5uejVTTXhZ?oc=5",
+          "published_at": "2026-12-22T13:26:00+00:00"
+        },
+        {
+          "category": "AI与科技",
+          "source": "证券之星",
+          "title": "GPT-Ada炸场！通用大模型重塑机器人大脑，具身智能有了新变量",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VQy1CV3RaX3E3RmhmZEY1emtCLVM5RVZ4UGw4OWF1bWloWGJkZnZwVTkxOUVPTTh1aktiTW1rbElWX1ZfNVQ5aUtvSHlmeXpFVXBWcU5yLXRhSEg2eDdZTg?oc=5",
+          "published_at": "2026-12-22T13:04:43+00:00"
+        },
+        {
+          "category": "AI与科技",
+          "source": "36Kr",
+          "title": "大模型圣诞表演赛：新王轮流做，前沿能力分级卖，明年是应用大年？",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54WXNmeEs0SzRXTS0xUlJ1OTVwNGNMUHJNc1lpdV9Qem1TQXduVEJlN3hLTkdTUkY2dFZ6N3NhenZUSXJpOGFIUjloaFhyTGs?oc=5",
+          "published_at": "2026-12-22T13:00:32+00:00"
+        },
+        {
+          "category": "AI与科技",
+          "source": "手机新浪网",
+          "title": "你愿意付费使用AI吗？AI大模型付费能解决盈利难题吗",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdl90enpLTlVDRzhpTHRHX2hVV3BjTEEwd3RWUEtiR3p0SlZHc0JtaHBCRTRTVWRPZTc5YWNMOUpjOE1qdUp3NHdQNTZQTFRlYmp4YUg2N2twZVl3R245bkRzS3RPTGlyYWRSSmVZeVNRMzFzTVVSem9kVmpBME1sYVViNDVidw?oc=5",
+          "published_at": "2026-12-22T13:00:01+00:00"
+        },
+        {
+          "category": "AI与科技",
+          "source": "21财经",
+          "title": "中国信通院研判：不只降本增效，AI正重塑制造与互联网",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa2hhQ1JJSG9Bd1FXYnVnR1lkbFZremx4akZwMTdpa3NhLVhtZXNKM0FkZEhXVVl1bnhBdEo5SHp1WnBGOFRfcUtEaTYxRUhCXy1lUnZMZHkzOUlqZ29uVGZVWnMwNjR1NXZsNnhNOWVLMVFQSmhXYmdnSTdCS3hNWUdoY2NQMGRUUU5IYw?oc=5",
+          "published_at": "2026-12-22T12:53:00+00:00"
+        },
+        {
+          "category": "AI与科技",
+          "source": "联合早报",
+          "title": "人工智能缓冲电子与制造业下行冲击 我国五年经济年均增3.9%",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52bEN4S2plZzJHMVNqLWV2VmU2dXhlTFk2MTk3Y3NuNEFaOHpxZlhzYThrZG5YT1dXVXpXeUh1bktWbVdZUk1qYWtGN0F3RXdVbDhqRUV4VnEybFNfWThzRUx3Wi1mSVFsTmh2YTJGdlk?oc=5",
+          "published_at": "2026-12-22T12:49:34+00:00"
+        },
+        {
+          "category": "AI与科技",
+          "source": "发现报告",
+          "title": "经济合作与发展组织:《人工智能普及浅薄：全球经济AI调查|信息技术研报》",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92SGZ2bE5ENXRpUG9Ca0Vqb0thMmVlVHhaeUpWUHloeHpBQmxiT1hERFU1QVFqeUpmUWxXcmUzWnAxY3BYMmVyRk9hdVBMS1JW?oc=5",
+          "published_at": "2026-12-22T12:26:43+00:00"
+        },
+        {
+          "category": "AI与科技",
+          "source": "发现报告",
+          "title": "人工智能提示词编写与风险规避领域区分模块操作手册5.0｜投资分析",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wcWRVWkozWXNFTmlJMkFhT2FLdmZzaTVISXktYXpDTGJvYlN3Y1FwUEdzYUFDRURrR2ZZNVpSNFNTVG53RjJ1MkNkWUJxU2Fw?oc=5",
+          "published_at": "2026-12-22T12:26:29+00:00"
+        },
+        {
+          "category": "AI与科技",
+          "source": "北外新闻网",
+          "title": "上合组织国家人工智能赋能教育培训开班",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxdWozMzh4dld5Nnh4ZWp4dk1CdHFkZ1A1azVORktIR1pCM3VPZndKejlOVUFWX2tpeUlUMnA5MXNvMU9QMVdYSGVhOGx5WHE4eFotUnRSNmlrZw?oc=5",
+          "published_at": "2026-12-22T12:01:05+00:00"
+        },
+        {
+          "category": "AI与科技",
+          "source": "搜狐网",
+          "title": "北京邮电大学新任人工智能学院院长",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONnBvZEZqdzltMUx4bWdISHhEWDNtUG9IZzdzSE9sRXBIT1UtbFdrbzZlWnNNNzhENHRhSG1XRWFkNnJCLTA2bDRoY255Q2FZTjNCZDVoaDhwdkVsY2tpQnZic3diMkhkOFdVRmNlMEN6NU4zTl9LaUxyYnhWZkZKNWtTcXBmVVdIT1czdA?oc=5",
+          "published_at": "2026-12-22T11:50:26+00:00"
+        },
+        {
+          "category": "AI与科技",
+          "source": "华尔街日报中文网",
+          "title": "美国国会收紧AI芯片对华出口：需了解哪些要点",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNHN5ZlMzazlyUFdtc2JHeGk0Szd4RDJhMXlaejJRZFZXQTBURDRfU196c3NISmw2dGtoXzhRMVRKd3VnalByOWZ5RW9VbVZtVmJhVl9wZUJKUXNEQ0xOQTlsa2U2Mnc3SGV0NXUyTWRvNS1YbGpUcGUtT3RxNEZsV1E3c1pOZVBNaHdzeGdOd0VBRk9UY2pxT2ZHcU5YUzdHSXlYSExlQQ?oc=5",
+          "published_at": "2026-12-22T11:50:00+00:00"
+        }
+      ]
+    },
+    {
+      "name": "智能汽车",
+      "items": [
+        {
+          "category": "智能汽车",
+          "source": "新浪网",
+          "title": "特斯拉最具权势华人高管朱晓彤减持：套现超8000万",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNkwwVjJNNHFfWHIzUUk5YUw2RkxTWlhuRkYtQWhKUjY1NUJtc3lwQzVPdG94aGJybjVNSVBVUUlWODIzeFdEVmZvNHhXV1ZwZl8zSFVLQ3hXLUxkNmlOdlNtSU41WWlGSlR0eW5kTFRqenliSzFBV3F0RDNLanpZU3REZHU1V252Nlp6cUFDbzl4UEE?oc=5",
+          "published_at": "2026-12-22T14:01:00+00:00"
+        },
+        {
+          "category": "智能汽车",
+          "source": "京报网",
+          "title": "自动驾驶汽车产业发展联席会正式成立",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YTGZQVHVJU2NvYzFmbnRxTkk2bFBzSHpxV0N1OEpfeVhsdWRRdFRVU2pWT0JXZFVmTXJJbncwU255Z1ZFRC00anU0SFVEbEtwWVpZNS1GV1ZkcjJ5THc?oc=5",
+          "published_at": "2026-12-22T13:50:42+00:00"
+        },
+        {
+          "category": "智能汽车",
+          "source": "ThePaper.cn",
+          "title": "赛豆首款车型预售：豆包上车、赛力斯制造，AI汽车新合作模式有待市场验证",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MdVVIaVRDMUEyQVY4TFhGWDI5NkUwMm5nQmNJODc3eTFlTTVzT0JuQWtGQmVER0JMUDJjT3lua3g0eXFuSDMyRXB2RE9HZW45MTBnajBTWjcwZ2c4OTBUZQ?oc=5",
+          "published_at": "2026-12-22T13:10:43+00:00"
+        },
+        {
+          "category": "智能汽车",
+          "source": "汽车之家",
+          "title": "【视频】15万预算可入手！比亚迪海狮06建议直接选中配，16.89万值不值？",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40bk94TzlrbTlYc2NuOUlvTjVfdFNTbmNpcEtTY3RzUHlBLWo1VGtVYld1QkZQZHJwMTluRkJBb21GUFp4VTZGWTBrbGdZMXg5VjFIZEZyeFBLMEE?oc=5",
+          "published_at": "2026-12-22T13:09:28+00:00"
+        },
+        {
+          "category": "智能汽车",
+          "source": "新浪网",
+          "title": "辅助驾驶≠自动驾驶",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyYzhsclJwRGFQbnBTVW1KMDhrZTVMMElJaWUtSFkwQWJmRWd0alF4QU0yRkZhdXZZOVBPVV8xeFBDenV5eWxwLTdJYUZ5Sm9iVW9KVzRvOUppa1dISDhOR0ZrVERkQklrdUUxZU1la0xBUQ?oc=5",
+          "published_at": "2026-12-22T13:05:22+00:00"
+        },
+        {
+          "category": "智能汽车",
+          "source": "汽车之家",
+          "title": "【视频】搭建少年国际足球交流桥梁！比亚迪护航海选未来英国曼城行",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uOG1XQ1FLRW5iVUlmb195MzE3djRpckNRak45Y0Jqd2tiR25tZ1BLX0k0OHJHazFua2ViMVJkbXpCekh6aGZDdWJNWmpYUTJnTFA5bk1LdldueUQtS3JMVWpQQjhULWUwNnN3?oc=5",
+          "published_at": "2026-12-22T13:03:16+00:00"
+        },
+        {
+          "category": "智能汽车",
+          "source": "凤凰网汽车",
+          "title": "【网通社快报】加拿大车主测试2024款特斯拉Model 3两年行驶约5万公里后电池衰减约5%至6%",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9qMEpxdzRpeWdwNHVJVjM2MTZ5c0J6UUJob2E0VXF2RjkxNk9QaWRfWkJyM0w0YzJSVUxvU19QUXlHMWFvSlcwTV9SN3Q?oc=5",
+          "published_at": "2026-12-22T12:52:00+00:00"
+        },
+        {
+          "category": "智能汽车",
+          "source": "汽车之家",
+          "title": "【视频】26款比亚迪大汉EV选购指南，轻松搞定选择纠结症",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oTWxvU3liRlZwSWNCV0dqYmxnTU9FcHVMblVTY2hxLUtJNFhvM0hEWHdSRG92SDIySE1TZGF3S0szbmYtYUR5andJY25SaXRxOTIzTkl0d2tKZHM?oc=5",
+          "published_at": "2026-12-22T12:43:44+00:00"
+        },
+        {
+          "category": "智能汽车",
+          "source": "网通社汽车",
+          "title": "特斯拉推送4.64.0版手机应用，Cybercab反向召唤与自动泊车功能落地",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XM1N2S2hMVlc1WlllSDNMbjI4cFVZRm5OTE9qaUZqdWwzY181clVldnJfQ2VuaHFWRTlOWkZxcDRfN3BJbjduemt5ZG1kc1pPOEEtMjZVb01Vd05K?oc=5",
+          "published_at": "2026-12-22T12:43:10+00:00"
+        },
+        {
+          "category": "智能汽车",
+          "source": "新浪网",
+          "title": "通用 AI 开始挑战一切，自动驾驶还会怎样进化？",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNenl6dVlCaE5Cb3FsaDRWZjhCOHVyNTFwZ2pVT0ZEM2RBTldIellYcnFUYUVrSm9Kc2U4VHY5dEdSeklURC1hbzEwd3ZjWG5mZmtXWktFbzFST21kaGpBSl82SGpEejNZVFFpcm9SeVVkaUNkdDE1NG5VeVJ4ZWdZck9uaWpQYTE1cTRmSDJ4WQ?oc=5",
+          "published_at": "2026-12-22T12:27:00+00:00"
+        },
+        {
+          "category": "智能汽车",
+          "source": "21财经",
+          "title": "奕派与火山引擎达成战略合作，AI轿车计划2027年上半年发布",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcllweGJmYTBYX1lQMEhiaEFOdzJiTnRhYkM2YXUwVlJfak0wQmdOM1dIZlVwWVE3czdNT3o3M1lHVi1Mdnc1UEUwM09BcW5NVURWQ1V4NTdkeDZnY3d2MTJ4Q1cyVTNsLXF2VG9DN2lOdlpPSU45ODV3aC1FUTRuODBjSXFjajVFaEk4Qg?oc=5",
+          "published_at": "2026-12-22T12:21:00+00:00"
+        },
+        {
+          "category": "智能汽车",
+          "source": "新浪网",
+          "title": "比亚迪评估入局F1，吉利或借阿斯顿马丁抢先",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zSGgzSGk1QU5PekNTMkQwSFBsZFlSX0NnZXY1eEd5ODJnbVRyNkNZRkU1T3AwODF2b0NjLTY0ZnBpRE9KRnpESkJHOXhNRUE4UXk1VUF2cEU5eXFyY0FzSDJJelFsN3ZGQ3NUQ1N1bVNyTUE?oc=5",
+          "published_at": "2026-12-22T12:19:13+00:00"
+        },
+        {
+          "category": "智能汽车",
+          "source": "新浪新闻_手机新浪网",
+          "title": "马斯克：二手特斯拉价格快速上涨，配备AI4的Model S/X停产后售价或超新车价",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCM2lydmRMaDk1MGQyaEhfUE15LVJ4T09LNWY2UVhHRnVNMnAwSzkxLV9DTFk5M20tV1hNXy1MYTRpWGFfQUFETWV0SzEzemdBSkxjWm0wdWJlMWFXeTVWUzdmTUdDT3libTh6Rkp3dFNwZV9CU0NIVVFR?oc=5",
+          "published_at": "2026-12-22T12:16:00+00:00"
+        },
+        {
+          "category": "智能汽车",
+          "source": "汽车之家",
+          "title": "【视频】10万预算可入手，中配最热卖！比亚迪海狮05比元PLUS更香吗？",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50eGdzSjB1S2dNSWpVUTl4ZG5yTmd6dWNLQmFzaHNCZ09RZ05Ea0QzbmJoem91RmdqQk1rZzB3dTFBN2ZpZ3lLMWoxTW9ueUZJcElIcVlQZHUxN0FUVzlFSmtCYVJiLUZIMkNF?oc=5",
+          "published_at": "2026-12-22T12:09:03+00:00"
+        },
+        {
+          "category": "智能汽车",
+          "source": "凤凰网",
+          "title": "专家倡议：动力电池是新能源汽车心脏，应该“谁定义、谁兜底”",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5iVlNDMWwyUC1kX1hBQ2xveE9wbHlSOGd5SW9MR0JkYWpnOWdIeGtSYmNMTHJ5eThaUXBpbjVkcVBNTE02dnh6NGNEc3A?oc=5",
+          "published_at": "2026-12-22T12:05:33+00:00"
+        },
+        {
+          "category": "智能汽车",
+          "source": "手机新浪网",
+          "title": "新能源汽车电池更换要花8万？2026年3个维度说清换电还是换车+FAQ",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xWEVtOEY2TVFLZDNWdWVqZ0xfZElzTTg3Nml4OWNlRTR6ZjY4d1lhbmptaXowUGZJeHpDZHZvVnVzU3FwTC02NWVtMkJBYVAxamd6ZWR6SmhfdHB0Rklv?oc=5",
+          "published_at": "2026-12-22T11:41:52+00:00"
+        }
+      ]
+    },
+    {
+      "name": "深圳本地大事件",
+      "items": [
+        {
+          "category": "深圳本地大事件",
+          "source": "证券日报",
+          "title": "雄塑科技收购深圳芯源新材76%股权议案获股东会通过",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00ejVPd3lXN2xfX2lVR3c1RlpJX0tVc0VTUm5ObjZKWWNoTlc3Slcwa2QyMTN1c2N3Ylh5b2h5T3NoeC11bWJZRTV1aHp4OXlORlVuRVAzRDUtXzZIa0NKSEZMdjFKa1o1SGNv?oc=5",
+          "published_at": "2026-12-22T10:43:00+00:00"
+        },
+        {
+          "category": "深圳本地大事件",
+          "source": "移动支付网",
+          "title": "深圳市跨国公司本外币一体化资金池试点政策再升级",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BOUc3a0NJNnMwdnRLLTlQYWhzdDlxT3gzY2VCdnVLOUZucE5wNlJ2czlIM21mQUhpNjlPbW1tQWkxN0V1OHdzMEFiMThiWGVfR0w0Q2V3cVFKTTh1TDZtTExscw?oc=5",
+          "published_at": "2026-12-22T02:47:22+00:00"
+        },
+        {
+          "category": "深圳本地大事件",
+          "source": "凤凰网深圳",
+          "title": "凤凰网深圳财经早闻｜世行上调2026年中国经济增速预期",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5aOWxmSlQzNVQydUFfVUFYa2ZfdDk5ZWE4YXFQekN4U1Z4WGwzbm1ES3FiOUtKREl1VlN3ZFY2NGlZNkxBTmIyOGlR?oc=5",
+          "published_at": "2026-12-22T02:35:42+00:00"
+        },
+        {
+          "category": "深圳本地大事件",
+          "source": "人民日报",
+          "title": "深圳持续推动人工智能产业全链条发展（“十五五”开好局起好步）",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QaTJWUnBMSWZzLTdMSGtTNjJPZUdyVEwtbVdWcHFrZXU1WUJpNjA3WktIRnZPTXYxeTBNY1NhN3pTS1l3QVQ3MU1rb0R5bXBoZVVYYnFtenZGUWlCVWRVRm0yaTdKcFNFR3dPVGUtbWhWdjhQSUJkUU9BbC11SkE?oc=5",
+          "published_at": "2026-12-21T22:08:21+00:00"
+        },
+        {
+          "category": "深圳本地大事件",
+          "source": "中财网",
+          "title": "安信深圳科技LOF (167506): 关于安信中证深圳科技创新主题指数型证券投资基金（LOF）2026年香港圣诞节非港股通交易日暂停申购、赎回及定期定额投资业务- CFi.CN 中财网",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MR2JJY21nNU5kaHlncjdQYVpOMVFJcHpjZl83alZVY1hKMW1tR1JlZ2c0UG5YVXZRVkpPN1ZGV1RIWkxSMGZFZm5teDF6Ym1oRUZyT0FR?oc=5",
+          "published_at": "2026-12-21T14:33:15+00:00"
+        },
+        {
+          "category": "深圳本地大事件",
+          "source": "中财网",
+          "title": "安信深圳科技LOF (167506): 安信基金管理有限责任公司高级管理人员变更公告",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBibGw4bldmdWVPcVhkaDVLLTJLUkNxandqVVUwMmFGeFN6bUdQZHc1U0c5SURtU3QxQkxIRFpXb2ZOc2hLMWEycGVyd1o0S0EwN0pTZTBn?oc=5",
+          "published_at": "2026-12-21T14:28:13+00:00"
+        },
+        {
+          "category": "深圳本地大事件",
+          "source": "中财网",
+          "title": "安信深圳科技LOF (167506): 安信基金管理有限责任公司关于董事变更情况",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iQTFYN0c3cEVXc3FEYUtGU0JKaEYwdmpkWm9MRGVjaUNOY0FIVUwwZVhLRDRfajZQeEswWExNdXpSVUN5S0d2MFdNd0huY3JDbG4tNUZR?oc=5",
+          "published_at": "2026-12-21T14:28:10+00:00"
+        },
+        {
+          "category": "深圳本地大事件",
+          "source": "中国基金报",
+          "title": "深圳跨国公司本外币一体化资金池试点政策再升级！支持主办企业代境外成员企业与境内成员企业间本外币集中收付",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pY05UV3NZUTFsbk8yNUtUZm9OYVNQNUJiLU0zTkVuakdLUmtTY2JOTUdyQ3BZWmxla2JnU2Rhc2dGTzFZalJ1WUotdktzM08zMmdlanFiU2ducFBsWlhMTE8zaXU1MWdveWtzNzZ5eVN5WmJKeWJ0V0VB?oc=5",
+          "published_at": "2026-12-21T11:49:00+00:00"
+        },
+        {
+          "category": "深圳本地大事件",
+          "source": "证券之星",
+          "title": "奋达科技收深圳证监局责令改正决定，近1年无研报覆盖_公司新闻",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DQjByczFmZ2xsSGtIOVBlMGdFN243dUp1TFRETEhLbl9SM0RMRmNkazV1VkROa2xfV25yUmZoTExmQ0hqNGN4SG55RDZ1MFE1MDZlT01QWE14eEEzZUFXcExB?oc=5",
+          "published_at": "2026-12-21T11:01:05+00:00"
+        },
+        {
+          "category": "深圳本地大事件",
+          "source": "21财经",
+          "title": "21专访｜龚晓峰：APEC“满月”，深圳四大变化显现",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUjRVRVFKVXBiaUhPN245bUU0WlE5aWt2RkNpZUVfOGpEenJ5OXNFRVZwM2JyQ05QMTkwV3FkdnlzTWdLLTBZN1VNZDNHXzRwbm94aXE4eVRkVkV4UU5iVWlKU0k2N2x4c1haa3NYbjk0VUZYaUVlYkVqM3FiUlNtS3g3LXlJaUdPQmZaWg?oc=5",
+          "published_at": "2026-12-21T10:05:00+00:00"
+        },
+        {
+          "category": "深圳本地大事件",
+          "source": "21财经",
+          "title": "“像 2080 年的城市” 深圳这场科技嘉年华引海外期待",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS28zUDE3VnFiWE9VQ2ZVUUJNWEhKR2ZjYjk5Sk9FNkwxOW55NkFCRFNqQU1iUnVyVGNUbHhZbEFoRUx0ZDRUbnZrRHQ0TWN1NmNxM0xLQ1U2ZkcyUjBpNHQtX1RFQnRMQk1KRGRReVdma01OWE1CNnBpdmxSSDJFdWhOeU9GcmdrbXpITQ?oc=5",
+          "published_at": "2026-12-21T08:47:00+00:00"
+        },
+        {
+          "category": "深圳本地大事件",
+          "source": "美通社",
+          "title": "领跑具身智能，要务科技登榜RoboDojo 全球前三",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE50QWVCZGtfb082dEU0WU12Sl9qalZlSTItb18tc28wYURqd2s2azQ1VUotemNCcW90ZWc1Tmh1c0ZOWGNabHRmSkRfSEhSX3pTeW1UQlpnUQ?oc=5",
+          "published_at": "2026-12-21T07:42:00+00:00"
+        },
+        {
+          "category": "深圳本地大事件",
+          "source": "深圳政府在线",
+          "title": "深圳市住房和建设局关于公布深圳市工程建设领域科技计划项目验收通过名单（第十七批）的通知",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPcmQxdTBVdmFJLUFGLURuOFl5V3ppa0RmUy1uV1VDMjd0dzR5QlZVRVIzaVViZEtWZUtaQThSSTdpRUp2azlQbk9sWTBmUmhRMTlPcjFUd1VsWHczUm9fUkVhaEl2OHNjVEpFOHJwcklsME5id0hF?oc=5",
+          "published_at": "2026-12-21T06:20:56+00:00"
+        },
+        {
+          "category": "深圳本地大事件",
+          "source": "凤凰网深圳",
+          "title": "凤凰网深圳财经早闻｜养老金明年将适当提高",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tX2h2MW9JdndJaUZvN1FRRzZLWVdBSnUyMEpsT19zMU94VlFRZ0RHNWloYjB6YnlPVmRBWWhwZEFaaFJzbi1jcjZR?oc=5",
+          "published_at": "2026-12-21T02:38:58+00:00"
+        },
+        {
+          "category": "深圳本地大事件",
+          "source": "ThePaper.cn",
+          "title": "从岭南非遗到当代设计，深圳设计博物馆揭牌呈现五大展",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qeWs3anBveDF6MThxNWJ1U1R4QlBoeW4tbXRuY0lFTnJsUnNDMWFHc3Y0aXFZaVdxazlyLS1VRG8xNWk5SVZyVWUwX0NfN3JHeG5aWWlRblgwaXdIMXpmbQ?oc=5",
+          "published_at": "2026-12-20T14:46:58+00:00"
+        },
+        {
+          "category": "深圳本地大事件",
+          "source": "21财经",
+          "title": "“95后”涌入深圳拿“大结果”",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRzg3aEdFLXZOSU9tanlfRHF5UGFfMWVnUF9pMzYzVXZBcWpheG5OdnBVcVFPQW8zR1NaWUczNEljWVVKSk11OHpyV1ZjOWpFd2FELU4xVVdyZ3JaYVR4MVYzQUR2R0tMMFBfVnNnSWJKVnRWTjFscjZ6cXpPdjhXTEl5MkU3UDRoUXBSSg?oc=5",
+          "published_at": "2026-12-20T12:45:31+00:00"
+        }
+      ]
+    },
+    {
+      "name": "国际大事件",
+      "items": [
+        {
+          "category": "国际大事件",
+          "source": "手机新浪网",
+          "title": "美联储数据显示，12月21日美国有效联邦基金利率为4.14%，交易量为840亿美元；12月18日为4.14%，交易量为860亿美元。",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFYUhmeEpDV3ZXUkU3SXFjR3NpenE2eWEyWUI1VG1YM2IzYVZlZ1RWbXFSZ1A5bDJuZWtUMFRNSXVNa3FISGhta19DOA?oc=5",
+          "published_at": "2026-12-22T13:59:30+00:00"
+        },
+        {
+          "category": "国际大事件",
+          "source": "BBC中文",
+          "title": "BBC數據分析：霍爾木茲海峽船舶襲擊密度再創新高",
+          "summary": "據報在12月14日至20日期間，有13艘船隻在霍爾木茲海峽及波斯灣北部遇襲，其中大部分是運油輪。",
+          "url": "https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T13:57:59+00:00"
+        },
+        {
+          "category": "国际大事件",
+          "source": "36Kr",
+          "title": "产能，全部售罄，排到2035",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fbEdPWVY2ZEFhc0U4allJM0RKd093MnV5SnlwWkp1NGt1b3JHRVMwSkZ4SmNaX2FtUGc3d2ZqRWUxQkhqMHZLQ3hwamI1N2c?oc=5",
+          "published_at": "2026-12-22T13:45:42+00:00"
+        },
+        {
+          "category": "国际大事件",
+          "source": "东方财富",
+          "title": "中国半导体行业协会：全力支持政府采取一切必要措施 维护我国半导体产业合法权益",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKYjBrZmtNZ25HYnFRVVUwN3NpLXZTT2dzUXpySnlRUHNHSTJUZV9ZUG5EaWc5VW5waWVYMUJjdnY1eUVSZXR3NkFKWXFuVG5tUzNmdmlUOUVhVHprVnVCWQ?oc=5",
+          "published_at": "2026-12-22T13:38:10+00:00"
+        },
+        {
+          "category": "国际大事件",
+          "source": "Moomoo",
+          "title": "$三倍做空半导体ETF-Direxion (SOXS.US)$ 油价上了",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSzFrWGxoSVpuZ0oyNE5sWGZDT1dxTVNKNWJMNW53RVVfS0lfR0RIZ3FMdGFXZXRRM0VaaHVLTzZHdVpVYkdNVXN0TWpVUWMtWS1wY1hTYl9oMzByck1zUzhKbW1TUFlIRXVIZUlRUXRBU3A1MGxLOTV2MW9uZU5KSm9VQUh6djVLRDgwaTdFM01ybDNpMEFHMGk2ck1RTUk5ZkxkQWVSRS1nOEc0UVY2N29zTEJmTXVFQ2c?oc=5",
+          "published_at": "2026-12-22T13:16:56+00:00"
+        },
+        {
+          "category": "国际大事件",
+          "source": "手机新浪网",
+          "title": "超威半导体美股盘前跌超6%，现报474.57美元。",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBKc2R1WTBYbGdjQjAwdEliUEk4SVVReEluOXk5WWp3ek5uTFhmRTFTRDJKQmI1OFliekVtaTNkSGlGcW1NN3lFX0lNSQ?oc=5",
+          "published_at": "2026-12-22T13:03:28+00:00"
+        },
+        {
+          "category": "国际大事件",
+          "source": "亚洲日报",
+          "title": "半导体引领高增长，明年经常账户盈余预计达5600亿美元",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oWmdsbDNCcmY0Slo2dUU2YmplNE9CM3VuTkF2TVlzcU5aRFdMcDdpTTZUQUdUdURkQzhlNEdsclBka3psUVJuMlBQNXR5MGhGQ3c5bzhJOWNHQWM?oc=5",
+          "published_at": "2026-12-22T12:48:00+00:00"
+        },
+        {
+          "category": "国际大事件",
+          "source": "发现报告",
+          "title": "经济合作与发展组织:《人工智能普及浅薄：全球经济AI调查|信息技术研报》",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92SGZ2bE5ENXRpUG9Ca0Vqb0thMmVlVHhaeUpWUHloeHpBQmxiT1hERFU1QVFqeUpmUWxXcmUzWnAxY3BYMmVyRk9hdVBMS1JW?oc=5",
+          "published_at": "2026-12-22T12:26:43+00:00"
+        },
+        {
+          "category": "国际大事件",
+          "source": "金十数据",
+          "title": "美联储流动性改革踩刹车！华尔街减负希望落空，美债需求博弈浮出水面-市场参考",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hQ2pMa0hZVF9XWHloWUktOTJHX2tmOGM0OVZnTnVmc0NmcWdtVExkZ0FKZlhuakMyR1QzRU1NRFU4ZWUxUmVMSVh4M1JRN0U?oc=5",
+          "published_at": "2026-12-22T12:18:36+00:00"
+        },
+        {
+          "category": "国际大事件",
+          "source": "凤凰网科技",
+          "title": "半导体封装基板制造商IBIDEN：近十年产能已基本售罄",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fXzJkeUFPcEZjbjFnSDBCUGJiOEFYTnhIUzd1Q0VTTVBNMDMyRnpLUDNZX29ybjlyR09tY0k2X0s0MmNYNVctWkoxNDY?oc=5",
+          "published_at": "2026-12-22T11:57:48+00:00"
+        },
+        {
+          "category": "国际大事件",
+          "source": "凤凰网",
+          "title": "美半导体出口管制法案通过，日本设备商面临维保业务冲击",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94Z2pzNDl6dE91QTlsM1Z0UWNYTmNqYkk2UFdKblhOV0tnNmtvaV9sXzNCcDNDbFlfRm9pTXF3dDRUWWhCQnpmVUEtbXg3ZTllb2c?oc=5",
+          "published_at": "2026-12-22T11:51:41+00:00"
+        },
+        {
+          "category": "国际大事件",
+          "source": "证券之星",
+          "title": "12月22日港股半导体行业沽空数据盘点，中芯国际、华虹宏力、壁仞科技沽空金额位居行业前三-证券之星",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1Mk5jbUtWNnpOMERjdUlsZTNoTmgzcnVtWjA3NnZlQTFuYmc0M3lTb1EwYzJhcWhFRVBiaHpUcGxBMzBOWFllVkozenE0aUlkZDBZRXZFU29aOTF0Y3c?oc=5",
+          "published_at": "2026-12-22T11:06:30+00:00"
+        },
+        {
+          "category": "国际大事件",
+          "source": "FX168财经",
+          "title": "撑不住了：黄金又跳水失守3600关口！美联储最青睐指标来袭",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UT1JMTHVneFAyejZiSjVuVWhCVncxODFBTEsxM2tFelZXSm9JOV9FRWlmR0dnbHc4WXFXSXQxNElqOVVzYmhsRFlNRmZfR19raEc0SlNCU3NTMW9WX3FWOTdTUDN1MUN2SndwOA?oc=5",
+          "published_at": "2026-12-22T11:06:27+00:00"
+        },
+        {
+          "category": "国际大事件",
+          "source": "21财经",
+          "title": "美国收紧半导体管制，恐慌情绪释放后或有反弹机遇——科技板块大跌点评",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSlhpeVNadUU0LTNtYlExRmVXbWd6V3JWYmVqalFRWDVTaDRhMXJ4OS02ZGNRNVJGc2xORGh0TTJrWlNWODJGcWNXRnJXUWdkUTZXemxCTWNaWWl0cFZxRE9oWlVtbDFvWE1jdVM0NkhIWGJUcndMVVo0Y0tXYWZUTE9ZbFNVcXlkNkpSVw?oc=5",
+          "published_at": "2026-12-22T10:31:00+00:00"
+        },
+        {
+          "category": "国际大事件",
+          "source": "证券时报",
+          "title": "三星电子下半年绩效奖金揭晓：半导体部门最高发100%月薪，手机部门奖金仅25%月薪",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qekxBYjY0WEN5ek9YbXNtM041UDY5engtVmZVVEF5eVd0NG0wTERuOVRIQkQ1a200YXljZUVIQWItOTNfLVZsNDZUM05EelR2d2E5Umd6STJtZ2Y2RGc?oc=5",
+          "published_at": "2026-12-22T10:04:00+00:00"
+        },
+        {
+          "category": "国际大事件",
+          "source": "DoNews",
+          "title": "智程半导体完成科创板上市辅导",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yQ0dzUnJyR3VtVnB4emlkNUpzZ1dIMFA4VzhiVlkwNUMyNHdyZFBrZ3BacTk0dnBQeFJNZ0lWR1oxZFMyblR5MEEtWnZDZm1YellqM182OWJ3eFVSN3c?oc=5",
+          "published_at": "2026-12-22T09:58:28+00:00"
+        }
+      ]
+    }
+  ]
+}
