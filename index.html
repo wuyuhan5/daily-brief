@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Brief</title>
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --surface: #ffffff;
+      --surface-hover: #fafafa;
+      --nav-bg: rgba(245, 245, 247, 0.78);
+      --text: #1d1d1f;
+      --text-secondary: #6e6e73;
+      --text-muted: #86868b;
+      --border: rgba(0, 0, 0, 0.07);
+      --pill-bg: rgba(0, 0, 0, 0.05);
+      --pill-active-bg: #1d1d1f;
+      --pill-active-text: #ffffff;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.03), 0 8px 24px rgba(0, 0, 0, 0.03);
+      --shadow-hover: 0 2px 6px rgba(0, 0, 0, 0.04), 0 14px 32px rgba(0, 0, 0, 0.06);
+      --radius: 18px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --surface: #161617;
+        --surface-hover: #1d1d1f;
+        --nav-bg: rgba(0, 0, 0, 0.72);
+        --text: #f5f5f7;
+        --text-secondary: #a1a1a6;
+        --text-muted: #6e6e73;
+        --border: rgba(255, 255, 255, 0.1);
+        --pill-bg: rgba(255, 255, 255, 0.08);
+        --pill-active-bg: #f5f5f7;
+        --pill-active-text: #000000;
+        --shadow: 0 0 0 1px rgba(255, 255, 255, 0.06);
+        --shadow-hover: 0 0 0 1px rgba(255, 255, 255, 0.16);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
+        "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.5;
+    }
+
+    /* Sticky Frosted Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--nav-bg);
+      backdrop-filter: saturate(180%) blur(20px);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 18px 24px 14px;
+    }
+
+    .top-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .brand h1 {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+    }
+
+    .updated {
+      font-size: 12px;
+      color: var(--text-muted);
+      letter-spacing: 0.01em;
+    }
+
+    .search-box {
+      position: relative;
+      width: 220px;
+      flex-shrink: 0;
+    }
+
+    .search-box input {
+      width: 100%;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 13px;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .search-box input::placeholder {
+      color: var(--text-muted);
+    }
+
+    .search-box input:focus {
+      border-color: var(--text-secondary);
+    }
+
+    nav.tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding-bottom: 2px;
+    }
+
+    nav.tabs::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tab {
+      border: none;
+      background: var(--pill-bg);
+      color: var(--text-secondary);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+
+    .tab:hover {
+      color: var(--text);
+    }
+
+    .tab.active {
+      background: var(--pill-active-bg);
+      color: var(--pill-active-text);
+    }
+
+    /* Main Content */
+    main {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 28px 24px 72px;
+    }
+
+    .section {
+      margin-bottom: 44px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 16px;
+      padding: 0 2px;
+    }
+
+    .section-title {
+      font-size: 20px;
+      font-weight: 650;
+      letter-spacing: -0.02em;
+    }
+
+    .section-count {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      background: var(--surface-hover);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .source {
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+
+    .card-title {
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.48;
+      letter-spacing: -0.01em;
+    }
+
+    .card-summary {
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: var(--text-secondary);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .empty {
+      text-align: center;
+      color: var(--text-muted);
+      padding: 64px 20px;
+      font-size: 14px;
+    }
+
+    footer {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 20px 24px 48px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    @media (max-width: 720px) {
+      .header-inner {
+        padding: 14px 16px 12px;
+      }
+      .top-row {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+        margin-bottom: 12px;
+      }
+      .search-box {
+        width: 100%;
+      }
+      main {
+        padding: 20px 16px 56px;
+      }
+      .grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+      .card {
+        padding: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="top-row">
+        <div class="brand">
+          <h1>Daily Brief</h1>
+          <span class="updated" id="updatedAt">加载中…</span>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索关键词…" />
+        </div>
+      </div>
+      <nav class="tabs" id="tabs"></nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <div class="empty">正在载入今日简报…</div>
+  </main>
+
+  <footer>
+    <span>Personal Daily Brief</span>
+    <span>每日 07:30 自动更新</span>
+  </footer>
+
+  <script>
+    let allData = null;
+    let activeTab = "全部";
+    let keyword = "";
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function formatTime(iso) {
+      if (!iso) return "";
+      const date = new Date(iso);
+      if (Number.isNaN(date.getTime())) return "";
+      const now = Date.now();
+      const diffMin = Math.floor((now - date.getTime()) / 60000);
+      if (diffMin >= 0 && diffMin < 60) return `${Math.max(1, diffMin)} 分钟前`;
+      const diffHr = Math.floor(diffMin / 60);
+      if (diffHr >= 0 && diffHr < 24) return `${diffHr} 小时前`;
+      return `${date.getMonth() + 1}月${date.getDate()}日`;
+    }
+
+    function renderTabs() {
+      const tabsEl = document.getElementById("tabs");
+      const names = ["全部", ...allData.categories.map((c) => c.name)];
+      tabsEl.innerHTML = names
+        .map(
+          (name) =>
+            `<button class="tab ${name === activeTab ? "active" : ""}" data-tab="${escapeHtml(name)}">${escapeHtml(name)}</button>`
+        )
+        .join("");
+
+      tabsEl.querySelectorAll(".tab").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeTab = btn.dataset.tab;
+          renderTabs();
+          renderContent();
+        });
+      });
+    }
+
+    function renderContent() {
+      const container = document.getElementById("content");
+      const q = keyword.trim().toLowerCase();
+
+      const visibleCats = allData.categories
+        .filter((cat) => activeTab === "全部" || cat.name === activeTab)
+        .map((cat) => ({
+          name: cat.name,
+          items: cat.items.filter((item) => {
+            if (!q) return true;
+            return (
+              item.title.toLowerCase().includes(q) ||
+              (item.summary || "").toLowerCase().includes(q) ||
+              (item.source || "").toLowerCase().includes(q)
+            );
+          }),
+        }))
+        .filter((cat) => cat.items.length > 0);
+
+      if (visibleCats.length === 0) {
+        container.innerHTML = `<div class="empty">没有找到匹配的内容</div>`;
+        return;
+      }
+
+      container.innerHTML = visibleCats
+        .map(
+          (cat) => `
+          <section class="section">
+            <div class="section-header">
+              <h2 class="section-title">${escapeHtml(cat.name)}</h2>
+              <span class="section-count">${cat.items.length} 条</span>
+            </div>
+            <div class="grid">
+              ${cat.items
+                .map(
+                  (item) => `
+                <a class="card" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">
+                  <div>
+                    <div class="card-meta" style="margin-bottom: 8px;">
+                      <span class="source">${escapeHtml(item.source)}</span>
+                      <span>${escapeHtml(formatTime(item.published_at))}</span>
+                    </div>
+                    <div class="card-title">${escapeHtml(item.title)}</div>
+                  </div>
+                  ${
+                    item.summary
+                      ? `<div class="card-summary">${escapeHtml(item.summary)}</div>`
+                      : ""
+                  }
+                </a>
+              `
+                )
+                .join("")}
+            </div>
+          </section>
+        `
+        )
+        .join("");
+    }
+
+    async function init() {
+      try {
+        const res = await fetch("./data.json?t=" + Date.now());
+        if (!res.ok) throw new Error("data.json missing");
+        allData = await res.json();
+        document.getElementById("updatedAt").textContent = `更新于 ${allData.updated_at}`;
+        renderTabs();
+        renderContent();
+      } catch (e) {
+        document.getElementById("updatedAt").textContent = "等待首次抓取";
+        document.getElementById("content").innerHTML =
+          `<div class="empty">还没有生成 data.json。请先在 GitHub 仓库的 Actions 页面手动运行一次更新任务。</div>`;
+      }
+    }
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      keyword = e.target.value;
+      if (allData) renderContent();
+    });
+
+    init();
+  </script>
+</body>
+</html>
