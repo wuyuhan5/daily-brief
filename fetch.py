@@ -185,7 +185,6 @@ def fetch_36kr_hotlist(limit: int = 10) -> list[dict]:
                 link = link.split("?channel=")[0]
                 dt = parse_dt(row.get("publishTime") or "") or NOW_UTC
                 content = strip_html(row.get("content") or "")
-                # 部分早期接口数据 content 可能是纯数字 ID，需过滤
                 if content.isdigit():
                     content = ""
                 author = (row.get("author") or "").strip()
@@ -391,7 +390,6 @@ def collect_candidates(spec: dict) -> list[dict]:
         except Exception as e:
             print(f"[WARN] {cat_name} / {source_name} failed: {e}")
 
-    # 优先严格保留 24 小时内新闻；若不足目标数量再放宽到 36 小时
     fresh_24 = [x for x in all_items if x.get("_dt") and x["_dt"] >= CUTOFF_24H]
     if len(fresh_24) >= spec["target_count"]:
         pool = fresh_24
@@ -400,16 +398,14 @@ def collect_candidates(spec: dict) -> list[dict]:
         if len(pool) < spec["target_count"]:
             pool = all_items
 
-    # 按来源内排名优先 + 发布时间排序，最多保留 48 条候选交给 Gemini
     pool.sort(key=lambda x: (x.get("feed_rank", 99), -(x["_dt"].timestamp() if x.get("_dt") else 0)))
     return pool[:48]
 
 
-# ---------------- 原文片段抽取（为摘要提供真实素材） ----------------
+# ---------------- 原文片段抽取 ----------------
 def fetch_article_excerpt(url: str, max_chars: int = 900) -> str:
     if not trafilatura or not url:
         return ""
-    # Google News 加密跳转页经常无法直接用普通 HTTP 解开，跳过避免浪费时间
     if "news.google.com/rss/articles/" in url:
         return ""
     try:
@@ -454,7 +450,6 @@ def call_gemini_json(prompt: str) -> dict | list | None:
         text = "".join(p.get("text", "") for p in parts).strip()
         if not text:
             return None
-        # 兼容偶发的 markdown 代码块包裹
         if text.startswith("```"):
             text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text, flags=re.S)
         return json.loads(text)
@@ -542,7 +537,6 @@ def curate_with_gemini(spec: dict, candidates: list[dict]) -> list[dict]:
 
 
 def enrich_summaries_with_gemini(all_sections: list[dict]) -> None:
-    """对缺乏摘要（或36氪原始简介较粗糙）的最终入选新闻，抓原文片段后统一用 Gemini 生成高质量中文梗概。"""
     if not GEMINI_API_KEY:
         return
 
@@ -550,7 +544,6 @@ def enrich_summaries_with_gemini(all_sections: list[dict]) -> None:
     for sec_idx, sec in enumerate(all_sections):
         for item_idx, item in enumerate(sec["items"]):
             raw_snip = item.get("_raw_snippet") or item.get("summary") or ""
-            # 36氪热榜统一润色；其他板块若缺少摘要或过短，尝试抓取原文片段补全
             if sec["name"] == "36氪今日热点" or len(item.get("summary") or "") < 35:
                 excerpt = fetch_article_excerpt(item["url"])
                 material = excerpt or raw_snip
@@ -630,11 +623,9 @@ def clean_internal_fields(sections: list[dict]) -> list[dict]:
 def main():
     sections = []
 
-    # 1. 36氪今日热点前十
     kr_items = fetch_36kr_hotlist(limit=10)
     sections.append({"name": "36氪今日热点", "items": kr_items})
 
-    # 2~4. 全球 / AI / 深圳 24 小时热点
     for spec in CATEGORY_SPECS:
         candidates = collect_candidates(spec)
         selected = curate_with_gemini(spec, candidates)
@@ -642,7 +633,6 @@ def main():
         if GEMINI_API_KEY:
             time.sleep(1.5)
 
-    # 统一补全与润色文章梗概
     enrich_summaries_with_gemini(sections)
 
     now_cn = datetime.datetime.now(TZ_CN).strftime("%Y-%m-%d %H:%M")
