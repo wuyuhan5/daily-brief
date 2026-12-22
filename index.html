@@ -20,6 +20,8 @@
       --rank-bg: rgba(0, 0, 0, 0.06);
       --rank-top-bg: #1d1d1f;
       --rank-top-text: #ffffff;
+      --new-bg: rgba(0, 113, 227, 0.12);
+      --new-text: #0066cc;
       --shadow: 0 1px 2px rgba(0, 0, 0, 0.03), 0 8px 24px rgba(0, 0, 0, 0.03);
       --shadow-hover: 0 2px 6px rgba(0, 0, 0, 0.04), 0 14px 32px rgba(0, 0, 0, 0.06);
       --radius: 18px;
@@ -41,6 +43,8 @@
         --rank-bg: rgba(255, 255, 255, 0.1);
         --rank-top-bg: #f5f5f7;
         --rank-top-text: #000000;
+        --new-bg: rgba(41, 151, 255, 0.2);
+        --new-text: #5ac8fa;
         --shadow: 0 0 0 1px rgba(255, 255, 255, 0.06);
         --shadow-hover: 0 0 0 1px rgba(255, 255, 255, 0.16);
       }
@@ -79,7 +83,7 @@
 
     .top-row {
       display: flex;
-      align-items: baseline;
+      align-items: center;
       justify-content: space-between;
       gap: 16px;
       margin-bottom: 14px;
@@ -104,9 +108,47 @@
       letter-spacing: 0.01em;
     }
 
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .edition-switch {
+      display: inline-flex;
+      background: var(--pill-bg);
+      padding: 3px;
+      border-radius: 999px;
+      gap: 2px;
+    }
+
+    .edition-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 12px;
+      font-weight: 500;
+      padding: 4px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+
+    .edition-btn:hover {
+      color: var(--text);
+    }
+
+    .edition-btn.active {
+      background: var(--surface);
+      color: var(--text);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    }
+
     .search-box {
       position: relative;
-      width: 220px;
+      width: 200px;
       flex-shrink: 0;
     }
 
@@ -233,7 +275,7 @@
     .meta-left {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
       min-width: 0;
     }
 
@@ -255,6 +297,19 @@
     .rank-badge.top3 {
       background: var(--rank-top-bg);
       color: var(--rank-top-text);
+    }
+
+    .new-badge {
+      display: inline-flex;
+      align-items: center;
+      height: 19px;
+      padding: 0 6px;
+      border-radius: 5px;
+      font-size: 11px;
+      font-weight: 600;
+      background: var(--new-bg);
+      color: var(--new-text);
+      flex-shrink: 0;
     }
 
     .source {
@@ -312,6 +367,13 @@
         gap: 10px;
         margin-bottom: 12px;
       }
+      .top-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .edition-switch {
+        align-self: flex-start;
+      }
       .search-box {
         width: 100%;
       }
@@ -336,8 +398,11 @@
           <h1>Daily Brief</h1>
           <span class="updated" id="updatedAt">加载中…</span>
         </div>
-        <div class="search-box">
-          <input type="search" id="searchInput" placeholder="搜索关键词…" />
+        <div class="top-actions">
+          <div class="edition-switch" id="editionSwitch" style="display: none;"></div>
+          <div class="search-box">
+            <input type="search" id="searchInput" placeholder="搜索关键词…" />
+          </div>
         </div>
       </div>
       <nav class="tabs" id="tabs"></nav>
@@ -350,11 +415,12 @@
 
   <footer>
     <span>Personal Daily Brief · Gemini 精选与梗概</span>
-    <span>每日 07:30 自动更新</span>
+    <span>每日 10:00 / 21:00 自动更新</span>
   </footer>
 
   <script>
-    let allData = null;
+    let editions = [];
+    let activeEditionIdx = 0;
     let activeTab = "全部";
     let keyword = "";
 
@@ -378,9 +444,48 @@
       return `${date.getMonth() + 1}月${date.getDate()}日`;
     }
 
+    function getCurrentEdition() {
+      return editions[activeEditionIdx] || editions[0];
+    }
+
+    function renderEditionSwitch() {
+      const el = document.getElementById("editionSwitch");
+      if (editions.length <= 1) {
+        el.style.display = "none";
+        return;
+      }
+      el.style.display = "inline-flex";
+      el.innerHTML = editions
+        .map(
+          (ed, idx) =>
+            `<button class="edition-btn ${idx === activeEditionIdx ? "active" : ""}" data-idx="${idx}">${escapeHtml(ed.label || (idx === 0 ? "最新一期" : "上一期"))}</button>`
+        )
+        .join("");
+
+      el.querySelectorAll(".edition-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeEditionIdx = Number(btn.dataset.idx);
+          activeTab = "全部";
+          renderEditionSwitch();
+          updateMetaHeader();
+          renderTabs();
+          renderContent();
+        });
+      });
+    }
+
+    function updateMetaHeader() {
+      const ed = getCurrentEdition();
+      if (!ed) return;
+      const prefix = ed.label ? `${ed.label} · ` : "";
+      document.getElementById("updatedAt").textContent = `${prefix}更新于 ${ed.updated_at}`;
+    }
+
     function renderTabs() {
+      const ed = getCurrentEdition();
+      if (!ed) return;
       const tabsEl = document.getElementById("tabs");
-      const names = ["全部", ...allData.categories.map((c) => c.name)];
+      const names = ["全部", ...ed.categories.map((c) => c.name)];
       tabsEl.innerHTML = names
         .map(
           (name) =>
@@ -398,10 +503,12 @@
     }
 
     function renderContent() {
+      const ed = getCurrentEdition();
+      if (!ed) return;
       const container = document.getElementById("content");
       const q = keyword.trim().toLowerCase();
 
-      const visibleCats = allData.categories
+      const visibleCats = ed.categories
         .filter((cat) => activeTab === "全部" || cat.name === activeTab)
         .map((cat) => ({
           name: cat.name,
@@ -442,6 +549,11 @@
                             ? `<span class="rank-badge ${item.rank <= 3 ? "top3" : ""}">#${escapeHtml(item.rank)}</span>`
                             : ""
                         }
+                        ${
+                          item.is_new && activeEditionIdx === 0
+                            ? `<span class="new-badge">新</span>`
+                            : ""
+                        }
                         <span class="source">${escapeHtml(item.source)}</span>
                       </div>
                       <span>${escapeHtml(formatTime(item.published_at))}</span>
@@ -468,8 +580,22 @@
       try {
         const res = await fetch("./data.json?t=" + Date.now());
         if (!res.ok) throw new Error("data.json missing");
-        allData = await res.json();
-        document.getElementById("updatedAt").textContent = `更新于 ${allData.updated_at}`;
+        const raw = await res.json();
+        if (Array.isArray(raw.editions) && raw.editions.length > 0) {
+          editions = raw.editions;
+        } else {
+          editions = [
+            {
+              id: "latest",
+              label: raw.edition_label || "最新一期",
+              updated_at: raw.updated_at || "",
+              categories: raw.categories || [],
+            },
+          ];
+        }
+        activeEditionIdx = 0;
+        renderEditionSwitch();
+        updateMetaHeader();
         renderTabs();
         renderContent();
       } catch (e) {
@@ -481,7 +607,7 @@
 
     document.getElementById("searchInput").addEventListener("input", (e) => {
       keyword = e.target.value;
-      if (allData) renderContent();
+      if (editions.length > 0) renderContent();
     });
 
     init();
