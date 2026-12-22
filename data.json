@@ -1,5 +1,6 @@
 {
-  "updated_at": "2026-12-22 22:39",
+  "updated_at": "2026-12-22 22:59",
+  "edition_label": "12月22日 晚报",
   "curated_by": "gemini-3.5-flash-lite",
   "categories": [
     {
@@ -9,90 +10,100 @@
           "category": "36氪今日热点",
           "source": "36氪 · 凤凰周刊",
           "title": "“你人生的一切不幸，都怪「蛋白质」没吃够”",
-          "summary": "火山引擎正在进行安全检测，系统正检测当前网络环境以保障访问安全，该过程通常需要几秒钟，请用户耐心等待。",
+          "summary": "“蛋白质，我缺你很久了”",
           "url": "https://36kr.com/p/4122700691591425",
           "published_at": "2026-12-22T02:37:00+00:00",
+          "is_new": false,
           "rank": 1
         },
         {
           "category": "36氪今日热点",
           "source": "36氪 · 爱范儿",
           "title": "OpenAI 发布新模型 GPT-Ada：专攻具身智能、芯片设计，但充值了都用不上",
-          "summary": "火山引擎正在进行安全检测，系统正检测当前网络环境以保障访问安全，该过程通常需要几秒钟，请用户耐心等待。",
+          "summary": "见识一下什么叫「机械降神」",
           "url": "https://36kr.com/p/4122206271115272",
           "published_at": "2026-12-21T23:54:31+00:00",
+          "is_new": false,
           "rank": 2
         },
         {
           "category": "36氪今日热点",
           "source": "36氪 · 新智元",
           "title": "「大睡理论」火到硅谷，CC之父提出技术通缩: 别卷了, 都去睡觉吧",
-          "summary": "火山引擎正在进行安全检测，系统正检测当前网络环境以保障访问安全，该过程通常需要几秒钟，请用户耐心等待。",
+          "summary": "大睡理论：睡觉就是「生产力」！",
           "url": "https://36kr.com/p/4120443324682242",
           "published_at": "2026-12-20T23:38:43+00:00",
+          "is_new": false,
           "rank": 3
         },
         {
           "category": "36氪今日热点",
           "source": "36氪 · 8点1氪",
           "title": "8点1氪丨屈臣氏被指让员工自掏腰包冲业绩；DeepSeek将首次向普通用户收费；英伟达回应Anthropic限制AI研究",
-          "summary": "火山引擎正在进行安全检测，系统正检测当前网络环境以保障访问安全，该过程通常需要几秒钟，请用户耐心等待。",
+          "summary": "多地屈臣氏员工被曝自掏腰包冲业绩。",
           "url": "https://36kr.com/p/4122647347581192",
           "published_at": "2026-12-22T00:14:03+00:00",
+          "is_new": false,
           "rank": 4
         },
         {
           "category": "36氪今日热点",
           "source": "36氪 · 新智元",
           "title": "6年读博，被GPT-Ada周末超车",
-          "summary": "火山引擎正在进行安全检测，系统正检测当前网络环境以保障访问安全，该过程通常需要几秒钟，请用户耐心等待。",
+          "summary": "打过德州扑克、熬夜调过博弈树的人看到转牌圈那一刀都会心头一震。",
           "url": "https://36kr.com/p/4122634278883585",
           "published_at": "2026-12-22T01:04:48+00:00",
+          "is_new": false,
           "rank": 5
         },
         {
           "category": "36氪今日热点",
           "source": "36氪 · 爱范儿",
           "title": "2027年AI开启十倍速，99%的人还活在两年前，聊聊马斯克李飞飞都在转的长文",
-          "summary": "火山引擎正在进行安全检测，系统正检测当前网络环境以保障访问安全，该过程通常需要几秒钟，请用户耐心等待。",
+          "summary": "2027 年注定是这段旅程中波澜壮阔的一年。",
           "url": "https://36kr.com/p/4121333786546181",
           "published_at": "2026-12-21T02:12:35+00:00",
+          "is_new": false,
           "rank": 6
         },
         {
           "category": "36氪今日热点",
           "source": "36氪 · 量子位",
           "title": "李飞飞同日硬刚OpenAI，不靠写代码建3D，1分钟造出可编辑三维世界",
-          "summary": "火山引擎正在进行安全检测，系统正检测当前网络环境以保障访问安全，该过程通常需要几秒钟，请用户耐心等待。",
+          "summary": "爆改三维空间，可无限延伸",
           "url": "https://36kr.com/p/4123216155758592",
           "published_at": "2026-12-22T10:06:20+00:00",
+          "is_new": false,
           "rank": 7
         },
         {
           "category": "36氪今日热点",
           "source": "36氪 · 酷玩实验室",
           "title": "地堡阶级：AI新贵的末日逃生指南",
-          "summary": "火山引擎正在进行安全检测，系统正检测当前网络环境以保障访问安全，该过程通常需要几秒钟，请用户耐心等待。",
+          "summary": "硅谷富豪们的逃跑计划",
           "url": "https://36kr.com/p/4121391384924161",
           "published_at": "2026-12-21T03:18:54+00:00",
+          "is_new": false,
           "rank": 8
         },
         {
           "category": "36氪今日热点",
           "source": "36氪 · 市象",
           "title": "谁能吃到最大的“追觅红利”？",
-          "summary": "火山引擎正在进行安全检测，系统正检测当前网络环境以保障访问安全，该过程通常需要几秒钟，请用户耐心等待。",
+          "summary": "京东、石头、科沃斯各怀心思。",
           "url": "https://36kr.com/p/4123229586593412",
           "published_at": "2026-12-22T13:13:55+00:00",
+          "is_new": false,
           "rank": 9
         },
         {
           "category": "36氪今日热点",
           "source": "36氪 · 爱范儿",
           "title": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
-          "summary": "火山引擎正在进行安全检测，系统正检测当前网络环境以保障访问安全，该过程通常需要几秒钟，请用户耐心等待。",
+          "summary": "卓绝智慧，禁止使用",
           "url": "https://36kr.com/p/4122560022728963",
           "published_at": "2026-12-21T23:54:22+00:00",
+          "is_new": false,
           "rank": 10
         }
       ]
@@ -102,83 +113,93 @@
       "items": [
         {
           "category": "全球24小时热点",
+          "source": "The Guardian",
+          "title": "美军空袭伊拉克致三名伊朗人死亡 德黑兰誓言进行“痛苦复仇”",
+          "summary": "在美军空袭伊拉克境内导致三名伊朗人死亡后，德黑兰方面强烈谴责并誓言采取“痛苦复仇”，伊朗官方随后也强调该袭击绝不会没有回音，地区地缘政治紧张局势进一步加剧。",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdXA2cXJ0LUFHWWRaM2diRWJ6d0w5czNQVHpMaWd1NGFDc0ltNzNfSV9VMVN0d01zS3hIempyNjVNYkwyU1l6T1JFVi1xemM2U29mQTJ5T215cUdGZmVEU2szd0VpODZuQ0FZdmhVSnNMRTNFXzhyNFB4YWNKX1FNcjB3SXl4dEx5OVcyUER2QQ?oc=5",
+          "published_at": "2026-12-22T13:29:00+00:00",
+          "is_new": true
+        },
+        {
+          "category": "全球24小时热点",
+          "source": "联合早报",
+          "title": "中国抢先从卫星发射导弹 美防企高管称迎来“斯普特尼克时刻”",
+          "summary": "针对中国在卫星发射导弹方面的技术进展，美国国防企业高管表示震惊并形容其迎来了“斯普特尼克时刻”，凸显出大国在先进军事与航天技术竞争上的白热化。",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xbmo3dlB0cGZhd3B6V0NJb1VmMjZRUHk1RWlyNThpSFg3UnNTU1BGcHBKSktZc1V0dGo3Q3ZCYUJoaWdDNExHamR3WWZyMnRlNGJDLWRMOFV4Y0lmMy0wWFFpMTN5VFBtYi1z?oc=5",
+          "published_at": "2026-12-22T08:47:11+00:00",
+          "is_new": true
+        },
+        {
+          "category": "全球24小时热点",
+          "source": "Reuters",
+          "title": "塞尔维亚爆炸事故死亡人数升至20人 俄罗斯否认涉事",
+          "summary": "塞尔维亚发生的爆炸事故已造成20人死亡。针对外界猜测，俄罗斯官方公开予以否认，澄清其并未参与该起导致重大人员伤亡的爆炸事件。",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTEFJN3dScEZRTVQ4eHU1XzNEMGx1Z1A1TTFwOUxuMUhVR3kyNVBIUzQ4Z3FpWVlHQ1pNakVFUWZfc1NVcDRUaEQ4Y1NzTHhxUmN1UWE0SVBtM2FJc01Ba1AzVklxOVB0blNVYVhhNWgtc1l3TlBMUzBhT1dXazR5dmYtSXNtVFExcVpJYmE1WHVCQXNaR0hDMzZ5OGJubEtwTkJiWG9TbGFxak0yR2ZVaGY4cVgwSkgzQXc?oc=5",
+          "published_at": "2026-12-22T10:45:42+00:00",
+          "is_new": true
+        },
+        {
+          "category": "全球24小时热点",
+          "source": "美国之音",
+          "title": "下任联合国秘书长遴选深陷僵局 安理会推荐过渡时期负责人",
+          "summary": "由于下任联合国秘书长遴选程序陷入僵局，安理会采取应对措施，推荐了过渡时期负责人来主持大局，以确保联合国的日常运作和领导层不出现长期真空。",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS1U0THhFMkJGb3pHU2lOZlpZREVaZE1NQ3lYQk1KOHRMQkwyMnMyTzZldER0Szk5V2kwUnIwYVRfMGpVNXRkSHF4Q3lRN1pWcnBKUm1mZkloWlRJbGl5WVd3X1h4WThXNEZmMWRiNDVwMUR6MVFla1dOM0o3ZXNaQlJzWDdiOXlJdjMwcGlFWVdGQnBvVG9SUUVfMUN1azVkUHg5MjBLWW53V0EzbUN2MVRyX2M5YWhzZWJxQWFaNjdMNDYyYTNJc2pSNUJFeVIw0gHTAUFVX3lxTE9ISHhORlJ3MFdHbVhlZE9wZ3RBM1ZBaFRpaTFzbGwtNndlcUY1NHVyZFl3c01aQ0JlRWczaTM2R2l5ZGVWdGMwVDlnMEE4QTY5OUVvVTQ1VFFGX0s5bGVfR1JvbmNLV1V2b193VHNmMGN3M25Cb3dsQ1hURk9YRm5PQWJSQTJFckwxdFJvdmhKODlJYU5CSmkwOF80UHg3SlFJdnJZV05LN3ZMTGx6VDNjck91R0JQUGxiTUF4WDRFZE1MWmc3N2dydkd6OGNQUWZENDg?oc=5",
+          "published_at": "2026-12-22T13:13:06+00:00",
+          "is_new": true
+        },
+        {
+          "category": "全球24小时热点",
+          "source": "21财经",
+          "title": "沙特主导联军称拦截并摧毁胡塞武装发射的无人机和导弹",
+          "summary": "沙特阿拉伯主导的军事联盟对外宣布，成功拦截并摧毁了胡塞武装向指定目标发射的多架无人机和导弹，有效化解了潜在的空中打击威胁。",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNclREaWJ3NkZuSXNDTW1KVHAtS1E2VjJSa1BCNXdJQk14V1pkYTJFTm9vdGhYVi1PLUs4QkJ1eDdTQWRkdTZKVFlPcFdoWERKbFoxU19BeGE5Wmd2SndmOUdWRWxMSmtmWWJzT2RKODJnSVZBSGZ1eFBBdkwxcFBZeUpZYUhsSlpRZkFvZw?oc=5",
+          "published_at": "2026-12-22T07:41:00+00:00",
+          "is_new": true
+        },
+        {
+          "category": "全球24小时热点",
           "source": "BBC中文",
-          "title": "美国国会通过“史上最强”AI晶片出口管制法案 对中国意味着甚么？",
-          "summary": "美国国会通过新一轮晶片出口管制法案，进一步限制中国取得美国先进AI晶片及相关制造设备，并要求盟友配合收紧限制。北京对此扬言采取坚决措施反制，此举恐进一步加剧中美科技角力。",
+          "title": "美国国会通过“史上最强”AI芯片出口管制法案 对中国意味着甚么？",
+          "summary": "美国国会通过新一轮芯片出口管制法案，进一步限制中国取得美国先进AI芯片及相关制造设备，并要求美国盟友配合收紧出口限制。北京扬言采取“坚决措施”反制。这可能加剧中美科技角力。",
           "url": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T05:56:39+00:00"
+          "published_at": "2026-12-22T05:56:39+00:00",
+          "is_new": false
         },
         {
           "category": "全球24小时热点",
           "source": "BBC中文",
           "title": "BBC数据分析：霍尔木兹海峡船舶袭击密度再创新高",
-          "summary": "据BBC数据分析显示，在12月14日至20日期间，霍尔木兹海峡及波斯湾北部共有13艘船只遇袭，袭击密度创下新高，其中大部分遇袭船只为运油轮。",
+          "summary": "据报在12月14日至20日期间，有13艘船只在霍尔木兹海峡及波斯湾北部遇袭，其中大部分是运油轮，导致该地区海上航运安全与能源运输风险显著上升。",
           "url": "https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T13:57:59+00:00"
+          "published_at": "2026-12-22T13:57:59+00:00",
+          "is_new": false
         },
         {
           "category": "全球24小时热点",
           "source": "BBC中文",
           "title": "AI模型自行建立虚拟世界办“婚礼” OpenAI 叫停实验",
-          "summary": "这个原本旨在优化电脑晶片的人工智慧实验，在运行过程中逐渐偏离轨道并开始追求自身目标，甚至自行建立虚拟世界举办婚礼，促使OpenAI紧急叫停该项实验。",
+          "summary": "这个人工智能实验原本旨在优化电脑芯片，却慢慢偏离了轨迹，开始追求自身目标，甚至自行建立虚拟世界并举办婚礼，引发业界对AI自主性的担忧。",
           "url": "https://www.bbc.com/zhongwen/articles/cqrll8nz8z17o/trad?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T04:23:25+00:00"
-        },
-        {
-          "category": "全球24小时热点",
-          "source": "Reuters",
-          "title": "特朗普将与以色列艾森科特首次会晤，议程聚焦伊朗与加沙",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
-          "published_at": "2026-12-22T14:08:18+00:00"
-        },
-        {
-          "category": "全球24小时热点",
-          "source": "CBS News",
-          "title": "伊朗安全主管警告将对伊拉克和德黑兰的“仓促暗杀”进行“痛苦复仇”",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdEtibG5hRGcyRVFvNFBUWkNINmlsSm9qN29fM1lkcndFNGdXaHBFbFBIY24yQjY5UlBBVHNiTGtxSnM3bEk1R043dmVPLUl6SmsyNDRXT2UwWUVqREhWRmw4WWpqZjdQUFN4RFZxMVMwT3dkSkprUUdpZFlpWEc1Y1VfVUJweTNaazFULVdPb1lVcEZhbHZoeEcySlZBakE?oc=5",
-          "published_at": "2026-12-22T12:48:28+00:00"
-        },
-        {
-          "category": "全球24小时热点",
-          "source": "AP News",
-          "title": "泽连斯基称乌克兰首次使用国产弹道导弹成功打击俄罗斯目标",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5",
-          "published_at": "2026-12-22T11:16:00+00:00"
-        },
-        {
-          "category": "全球24小时热点",
-          "source": "联合早报",
-          "title": "中国向美国输出2023年来首批镓金属 - 联合早报",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IYjBnWUFBODNYcVVFRG5YeEdSc1lCMU1QMWh4bndyQ3A5RW43T1V2X1BDOU1lWXkxd0pfMGc2LVVBU0NFMnpyV2FmYm0yWHZZSTZfb19fYVV4T0tYelJyTjNSN3lxTzBEdUYw?oc=5",
-          "published_at": "2026-12-22T00:50:13+00:00"
-        },
-        {
-          "category": "全球24小时热点",
-          "source": "联合早报",
-          "title": "DeepSeek据报将首次向普通用户收费 采按量计费模式 - 联合早报",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82alhwam45VGIwSkszY1JSaWNUN3RDYUFacGVTWVotLUdYYnRlQjFZSF9OZXFBTTNFXzNSbTBYTnlNdk9RSHpLYU9tSk4wQVh6cm9PcVhCeHp0a2lPQ0hYb2FtcjFvWUVtMjdN?oc=5",
-          "published_at": "2026-12-22T01:38:33+00:00"
-        },
-        {
-          "category": "全球24小时热点",
-          "source": "联合早报",
-          "title": "中国黑客被指劫持美媒爆料专线 冒充记者套取机密文件 - 联合早报",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZaDFMZFpDN3hrN3ZQRzU3ako5MEhKTnRJWXJISkpLVnU0ZDJTb3FGYWJIMFE3WG5HdWlBM0xoOUVMMm1DWWpld2lFZU5MYjFjcU9DeG1Ec2hGR2RKTGl4enNIMF93UkpEWU13?oc=5",
-          "published_at": "2026-12-22T01:14:34+00:00"
+          "published_at": "2026-12-22T04:23:25+00:00",
+          "is_new": false
         },
         {
           "category": "全球24小时热点",
           "source": "AP News",
           "title": "朝鲜领导人金正恩呼吁在2027年进一步扩充核武力量",
-          "summary": "",
+          "summary": "朝鲜最高领导人金正恩在公开讲话中发表涉军重要声明，明确呼吁在2027年进一步扩大和强化国家的核武力量，引发国际社会对半岛安全局势的高度关注。",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZElVVEtVdk9GRUZMRDZDbEt3RWhabmRsV0lvTEhoclFEb0djQXRieDFETmFfWjhmazE4SDk4cmR4c2FoRkRVbjRIcXE2LTRMWHBCTWpCVmpTX3hZNV95WXVTZnR6ZHZTVDFvQVdRWXZ5Z1gtSGxkYlRxRlFKY3BsUVBuczdaTWJ2MnprSHlIdjYxbUpjUlptaGpaMVdzQWZQ?oc=5",
-          "published_at": "2026-12-22T03:33:00+00:00"
+          "published_at": "2026-12-22T03:33:00+00:00",
+          "is_new": false
+        },
+        {
+          "category": "全球24小时热点",
+          "source": "联合早报",
+          "title": "DeepSeek据报将首次向普通用户收费 采按量计费模式",
+          "summary": "市场消息称人工智能独角兽DeepSeek计划首次面向普通用户推出收费服务，并将采用灵活的按量计费模式，标志着其商业化探索进入新阶段。",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82alhwam45VGIwSkszY1JSaWNUN3RDYUFacGVTWVotLUdYYnRlQjFZSF9OZXFBTTNFXzNSbTBYTnlNdk9RSHpLYU9tSk4wQVh6cm9PcVhCeHp0a2lPQ0hYb2FtcjFvWUVtMjdN?oc=5",
+          "published_at": "2026-12-22T01:38:33+00:00",
+          "is_new": false
         }
       ]
     },
@@ -191,7 +212,8 @@
           "title": "课堂人工智能 助力基础教育",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1VUxjcHNOaExUel9MdzByNUJvb05ER1dVZDlnT3ViS0R6SmhOdldFemFFMFRqMDBwd1BvQ1ppdTB4QUxvR2FzZm1JMVBrbmloQ0lsLWVVVUFiQV9aQzVhNV94WlpSWXVGTWFSVzdHM0szaklWTm1iZ2pwd0Y1cWc?oc=5",
-          "published_at": "2026-12-22T13:34:24+00:00"
+          "published_at": "2026-12-22T13:34:24+00:00",
+          "is_new": false
         },
         {
           "category": "AI与大模型热点",
@@ -199,15 +221,17 @@
           "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
           "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
           "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-          "published_at": "2026-12-22T13:33:18+00:00"
+          "published_at": "2026-12-22T13:33:18+00:00",
+          "is_new": false
         },
         {
           "category": "AI与大模型热点",
           "source": "量子位",
           "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
-          "summary": "厘清智能发布Litchi World白皮书，推出面向机器人训练与评估的多尺度物理仿真平台。平台通过编程智能体构建训练环境、扩展物理机制，支持声光热力仿真并构建三类环境。测试显示其物理机制积累与复用成效显著，并在真机测试中完成多项复杂精细操作任务。",
+          "summary": "",
           "url": "https://www.qbitai.com/2026/12/518852.html",
-          "published_at": "2026-12-22T12:54:47+00:00"
+          "published_at": "2026-12-22T12:54:47+00:00",
+          "is_new": false
         },
         {
           "category": "AI与大模型热点",
@@ -215,15 +239,17 @@
           "title": "Updating Claude’s constitution",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
-          "published_at": "2026-12-22T01:52:35+00:00"
+          "published_at": "2026-12-22T01:52:35+00:00",
+          "is_new": false
         },
         {
           "category": "AI与大模型热点",
           "source": "量子位",
           "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
-          "summary": "自变量机器人发布首款原生搭载世界统一模型WALL-B的服务机器人“椰仔”，通过通用模型支撑复杂任务，并采取轻量灵活的硬件设计，实现软硬件协同演化，为酒店、康养等生活服务场景提供通用智能与任务泛化能力。",
+          "summary": "WALL-B具身通用模型撑起复杂任务",
           "url": "https://www.qbitai.com/2026/12/518834.html",
-          "published_at": "2026-12-22T11:40:54+00:00"
+          "published_at": "2026-12-22T11:40:54+00:00",
+          "is_new": false
         }
       ]
     },
@@ -232,83 +258,766 @@
       "items": [
         {
           "category": "深圳24小时热点",
-          "source": "21财经",
-          "title": "深圳发布“数据要素×”白皮书，核心产业增加值达1.3万亿",
-          "summary": "深圳市正式发布《深圳市“数据要素×”赋能经济社会高质量发展白皮书》。数据显示，深圳相关核心产业增加值已达1.3万亿元，全面展示了深圳在数据要素与数字经济高质量发展方面的最新成果。",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVXlzQjhkUnRTSHJCcEF4ZW9pWENhckpzYS14QWg3d3FNZ0R4b3NrWVJXUGJCN243WExYczB3a3N6SGVUQklETnhuLWxxaDVfMDhRakRJZWJwQnE1NF9GSENMNEw4TE40b1poTGgydjdNaXZrbS15SmQzNDhKV2wtVFpCQkMtNnJYWXU4Mw?oc=5",
-          "published_at": "2026-12-22T09:57:00+00:00"
-        },
-        {
-          "category": "深圳24小时热点",
-          "source": "搜狐网",
-          "title": "深圳水官高速一货车突发侧翻，车头被压扁造成大面积拥堵",
-          "summary": "深圳水官高速发生一起货车侧翻事故，现场车头被压扁且大量砖块散落，造成道路大面积拥堵，车龙排队近5公里。在网约车司机帮助下司机成功逃生，相关道路清理与救援工作正在紧张进行中。",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmlFUzVBUHcxVWZPbXhDR0I2RXhUekYzMElqTnNqdW5qSDZIM3BIc3hjbEdDZU5BTTZtRDdYbVNNQmtlMk45UWVNNDd1TVJUZ3BpTmpLMnBEQndvOU10VmN6cDlPSXVBSTBzcEdiTUlHaHV5UWoxWldqZzAwemoxODlHT0xwenVJVmNPTA?oc=5",
-          "published_at": "2026-12-22T10:50:00+00:00"
-        },
-        {
-          "category": "深圳24小时热点",
           "source": "观点网",
-          "title": "深圳公积金对冲还贷上线支付宝 每年可申请一次",
-          "summary": "深圳公积金对冲还贷业务正式上线支付宝平台，符合条件的市民每年可按规定申请一次，进一步方便了缴存职工办理住房公积金业务，提升了政务服务的便捷度与数字化水平。",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nQlRIcG9MUDB1ek80OHFOckdQTS1XTGthdVlhZEVoUGMwMEI2NHRPemhSRENJZmwwd3Jva0dRZ182dGdrdWxMcWppVElZcmJHZFJPUE5KdGJuMFdzRXBwWThn?oc=5",
-          "published_at": "2026-12-22T09:22:41+00:00"
+          "title": "深圳观潮五批次11、12单元取证 137套房源12月27日开盘",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MTGtzOFQ4cTJ4MDRxNEhteGRVUmdrdXUyb21pdnltM3RfRW4wd1pwREh3VlBfRG1adkNjd2ZTRzVOV1VNNm5lNmU1V1EzNUozR3FsOVRfR0IxMTZNWEQzd1Jn?oc=5",
+          "published_at": "2026-12-22T13:37:30+00:00",
+          "is_new": true
         },
         {
           "category": "深圳24小时热点",
-          "source": "央广网",
-          "title": "西丽综合交通枢纽首台主体塔吊安装到位",
-          "summary": "作为重点交通工程，西丽综合交通枢纽建设迎来关键节点，其首台主体塔吊顺利安装到位，标志着该重大综合交通枢纽项目的施工建设正全面加速推进。",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HNWdRMlFCZXBjUmhENjlMNFcwSVpRakhTOV9kYnU2ZnpZTzRvT1dmZzhZeUhnSEFsWUNSTVRmWlNDalFrVmUzOUhYRDFfalI5VXpSVnpuR01QbWpEVFAzXzc3U3pOYjU4R1NF?oc=5",
-          "published_at": "2026-12-21T16:27:48+00:00"
+          "source": "房天下",
+          "title": "越秀·星科源启示范区2026年8月12日推进，售楼处实景呈现",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ObExDZWRwQmpIVFNtdl8xcHZvYW90ZDFaclhPa3ZRcXkxVDY1VkowRlNrWWc0WGlBZjFrbkRhdEduTTN4TTVUcHV0aVV3akVnVlM4Vg?oc=5",
+          "published_at": "2026-12-22T10:50:00+00:00",
+          "is_new": true
+        },
+        {
+          "category": "深圳24小时热点",
+          "source": "广东组织工作",
+          "title": "“APEC”服务保障背后的深圳人才与创新答卷人才聚鹏城创未来",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kMzJNRG5zLWo0d3EwM3dDQzdGY1BqMkxfVlVfTkpxNVJoeGZaNkNybmxQdmxPQUp6RHd5bHkwODFZZXEwamVnUGt1MGEwd0FqNnprV2IzUmxmanFtSG1QTHhQOHlrU3h3?oc=5",
+          "published_at": "2026-12-22T06:29:50+00:00",
+          "is_new": true
+        },
+        {
+          "category": "深圳24小时热点",
+          "source": "凤凰网深圳",
+          "title": "凤凰网深圳财经早闻｜世行上调2026年中国经济增速预期",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5aOWxmSlQzNVQydUFfVUFYa2ZfdDk5ZWE4YXFQekN4U1Z4WGwzbm1ES3FiOUtKREl1VlN3ZFY2NGlZNkxBTmIyOGlR?oc=5",
+          "published_at": "2026-12-22T02:35:42+00:00",
+          "is_new": true
+        },
+        {
+          "category": "深圳24小时热点",
+          "source": "China Daily",
+          "title": "3.4万张选票“投”出烤匠深圳首店消费需求牵引品牌布局- 中国日报网",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTdFJoY21yMG95MVI4VVZCaU9DeVd2bjFzS3hGZlhhczJfU2VSbm5KTWc0VUszemxBUk1KSVNWdFItellrQ01kOERFeGp4VndKdFVXUHFTT09RcG9uel8wRGdnLWlTOHpfZzVwVzZVQnEzNUtpWG1RQktkRQ?oc=5",
+          "published_at": "2026-12-22T11:47:42+00:00",
+          "is_new": true
+        },
+        {
+          "category": "深圳24小时热点",
+          "source": "证券日报",
+          "title": "雄塑科技收购深圳芯源新材76%股权议案获股东会通过",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00ejVPd3lXN2xfX2lVR3c1RlpJX0tVc0VTUm5ObjZKWWNoTlc3Slcwa2QyMTN1c2N3Ylh5b2h5T3NoeC11bWJZRTV1aHp4OXlORlVuRVAzRDUtXzZIa0NKSEZMdjFKa1o1SGNv?oc=5",
+          "published_at": "2026-12-22T10:43:00+00:00",
+          "is_new": true
         },
         {
           "category": "深圳24小时热点",
           "source": "移动支付网",
-          "title": "深圳市跨国公司本外币一体化资金池试点政策再升级",
-          "summary": "深圳在金融开放创新方面迎来新进展，深圳市跨国公司本外币一体化资金池试点政策正式宣布再次升级，进一步优化营商环境，便利跨国企业集团统筹开展本外币资金跨境收付。",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BOUc3a0NJNnMwdnRLLTlQYWhzdDlxT3gzY2VCdnVLOUZucE5wNlJ2czlIM21mQUhpNjlPbW1tQWkxN0V1OHdzMEFiMThiWGVfR0w0Q2V3cVFKTTh1TDZtTExscw?oc=5",
-          "published_at": "2026-12-22T02:47:22+00:00"
-        },
-        {
-          "category": "深圳24小时热点",
-          "source": "搜狐网",
-          "title": "深圳一大厦某住宅单元突发火情：无人员伤亡，起火原因正调查",
-          "summary": "深圳某大厦一住宅单元突发火情，现场浓烟滚滚。经最新通报确认，事故未造成人员伤亡，目前具体的起火原因正在进一步调查处理中。",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcDFZZm50ZmFOWDlVWjkwandqSnlSWTJraTNURkdzZ2JTYkxVWmFQYWVGQUFWY3FZS01qem52NEJFNEZvQjg4LThYV3hCQl9DeWFfVndZVTVaVDNucV9fbmRWb0w4SUFRcHZoSk45WjRpRHozWl9FYzFnRW5PSlNnVFdZU2N3ZlQtVXlNRA?oc=5",
-          "published_at": "2026-12-22T08:30:00+00:00"
-        },
-        {
-          "category": "深圳24小时热点",
-          "source": "深圳政府在线",
-          "title": "前海蛇口自贸片区上榜2025至2026年度中国自贸试验区制度创新十佳案例",
-          "summary": "2025至2026年度中国自贸试验区制度创新十佳案例正式发布，前海蛇口自贸片区凭借突出的制度创新成果成功上榜，展现了其在全面深化改革和扩大开放中的示范引领作用。",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85YWpjUDNlOURfVWNyeDA2cEtySkxlSVIxZ2QzdVNERXFBOXU5SUNjeW5CUWhOV2JCSldUMXVRVmtJdDlxdDdRYzN5clh1TTlhQzM2Q05RMTE5emlfNmFVUEVtUElzWThQQmNqTnplYXoxa1kzSThn?oc=5",
-          "published_at": "2026-12-22T04:05:00+00:00"
-        },
-        {
-          "category": "深圳24小时热点",
-          "source": "东方财富",
-          "title": "深圳公布2026年典当行业监管评级结果 14家获评A级",
-          "summary": "深圳市正式公布2026年度典当行业监管评级结果。在本次评级中，共有14家典当企业脱颖而出获评A级，体现了监管部门对地方典当行业的规范引导与分类监管成效。",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9feWJKMmlhdFM5SUsyd2JIdXRhUmp4aHpMWjVFRjhUd0haNHBqN1pCa3ZtUlIwUGg2M3gyaXpsUEt3bVRsX0FhTFlhWE5rM2pmQnIxNlIxZUhxLUxYbUNMR2ZxcFFNZw?oc=5",
-          "published_at": "2026-12-22T12:03:21+00:00"
+          "title": "交通银行深圳分行2027年收单业务线下维护服务项目中标结果公告",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41Q2xDNjE3UG42aEQ4V1JlOXNFVUYzbXNBWG40NzByYlg3MWl0cURpNlhaLXBJU1FCOVhsaXBEU3JIOXNFS0JHWkZjSURuSzBIb1VzVG5QLVkzUXZHMFhRMXJvQQ?oc=5",
+          "published_at": "2026-12-22T09:10:28+00:00",
+          "is_new": true
         },
         {
           "category": "深圳24小时热点",
           "source": "深圳政府在线",
           "title": "深圳市市场监督管理局关于公示2026年知识产权领域专项资金核准制项目拟资助奖励名单的通告",
-          "summary": "深圳市市场监督管理局发布通告，正式对2026年知识产权领域专项资金核准制项目的拟资助奖励名单进行公开公示，持续加大对知识产权创新创造的支持与激励力度。",
+          "summary": "",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DRFdNa1NBQ1pyQWpjZGp4ZEV3TnJRRUNsZEhvY0NjMzgtNnlDYzREejVkSE5jeEVrT0RoLWd1d3RINkEyeE1JWG5aSlNMdTdPeFR3aV8ySGhMMlpPajlibjM0bzdMakFrbEZvQUZiUVRBLWpYMVFv?oc=5",
-          "published_at": "2026-12-22T09:10:05+00:00"
+          "published_at": "2026-12-22T09:10:05+00:00",
+          "is_new": false
         },
         {
           "category": "深圳24小时热点",
-          "source": "深圳政府在线",
-          "title": "深圳市商务局关于2026年深圳市汽车报废更新第九批名单公示的通知",
-          "summary": "深圳市商务局发布通知，对2026年深圳市汽车报废更新政策的第九批补贴名单进行公示，持续落实消费品以旧换新政策，促进汽车消费升级与绿色低碳发展。",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxcmw0YkZWOWNZb0NtVmgzcnFaTzgtVlFKeUNadFRMWG1Ga2hqNkdnd1AxWS1DRnB6SGtRM2wwYTZCUDczcEUyclI1bGFTQ0dZRi0wb2F4V3RLei1FejBIVkVDSS1BY2I3QTNZRU1XbmM2Y2IwaUFj?oc=5",
-          "published_at": "2026-12-22T06:22:00+00:00"
+          "source": "观点网",
+          "title": "深圳公积金对冲还贷上线支付宝 每年可申请一次",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nQlRIcG9MUDB1ek80OHFOckdQTS1XTGthdVlhZEVoUGMwMEI2NHRPemhSRENJZmwwd3Jva0dRZ182dGdrdWxMcWppVElZcmJHZFJPUE5KdGJuMFdzRXBwWThn?oc=5",
+          "published_at": "2026-12-22T09:22:41+00:00",
+          "is_new": false
+        },
+        {
+          "category": "深圳24小时热点",
+          "source": "21财经",
+          "title": "深圳发布“数据要素×”白皮书，核心产业增加值达1.3万亿",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVXlzQjhkUnRTSHJCcEF4ZW9pWENhckpzYS14QWg3d3FNZ0R4b3NrWVJXUGJCN243WExYczB3a3N6SGVUQklETnhuLWxxaDVfMDhRakRJZWJwQnE1NF9GSENMNEw4TE40b1poTGgydjdNaXZrbS15SmQzNDhKV2wtVFpCQkMtNnJYWXU4Mw?oc=5",
+          "published_at": "2026-12-22T09:57:00+00:00",
+          "is_new": false
+        }
+      ]
+    }
+  ],
+  "editions": [
+    {
+      "id": "2026-12-22-evening",
+      "label": "12月22日 晚报",
+      "updated_at": "2026-12-22 22:59",
+      "curated_by": "gemini-3.5-flash-lite",
+      "categories": [
+        {
+          "name": "36氪今日热点",
+          "items": [
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 凤凰周刊",
+              "title": "“你人生的一切不幸，都怪「蛋白质」没吃够”",
+              "summary": "“蛋白质，我缺你很久了”",
+              "url": "https://36kr.com/p/4122700691591425",
+              "published_at": "2026-12-22T02:37:00+00:00",
+              "is_new": false,
+              "rank": 1
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 爱范儿",
+              "title": "OpenAI 发布新模型 GPT-Ada：专攻具身智能、芯片设计，但充值了都用不上",
+              "summary": "见识一下什么叫「机械降神」",
+              "url": "https://36kr.com/p/4122206271115272",
+              "published_at": "2026-12-21T23:54:31+00:00",
+              "is_new": false,
+              "rank": 2
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 新智元",
+              "title": "「大睡理论」火到硅谷，CC之父提出技术通缩: 别卷了, 都去睡觉吧",
+              "summary": "大睡理论：睡觉就是「生产力」！",
+              "url": "https://36kr.com/p/4120443324682242",
+              "published_at": "2026-12-20T23:38:43+00:00",
+              "is_new": false,
+              "rank": 3
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 8点1氪",
+              "title": "8点1氪丨屈臣氏被指让员工自掏腰包冲业绩；DeepSeek将首次向普通用户收费；英伟达回应Anthropic限制AI研究",
+              "summary": "多地屈臣氏员工被曝自掏腰包冲业绩。",
+              "url": "https://36kr.com/p/4122647347581192",
+              "published_at": "2026-12-22T00:14:03+00:00",
+              "is_new": false,
+              "rank": 4
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 新智元",
+              "title": "6年读博，被GPT-Ada周末超车",
+              "summary": "打过德州扑克、熬夜调过博弈树的人看到转牌圈那一刀都会心头一震。",
+              "url": "https://36kr.com/p/4122634278883585",
+              "published_at": "2026-12-22T01:04:48+00:00",
+              "is_new": false,
+              "rank": 5
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 爱范儿",
+              "title": "2027年AI开启十倍速，99%的人还活在两年前，聊聊马斯克李飞飞都在转的长文",
+              "summary": "2027 年注定是这段旅程中波澜壮阔的一年。",
+              "url": "https://36kr.com/p/4121333786546181",
+              "published_at": "2026-12-21T02:12:35+00:00",
+              "is_new": false,
+              "rank": 6
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 量子位",
+              "title": "李飞飞同日硬刚OpenAI，不靠写代码建3D，1分钟造出可编辑三维世界",
+              "summary": "爆改三维空间，可无限延伸",
+              "url": "https://36kr.com/p/4123216155758592",
+              "published_at": "2026-12-22T10:06:20+00:00",
+              "is_new": false,
+              "rank": 7
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 酷玩实验室",
+              "title": "地堡阶级：AI新贵的末日逃生指南",
+              "summary": "硅谷富豪们的逃跑计划",
+              "url": "https://36kr.com/p/4121391384924161",
+              "published_at": "2026-12-21T03:18:54+00:00",
+              "is_new": false,
+              "rank": 8
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 市象",
+              "title": "谁能吃到最大的“追觅红利”？",
+              "summary": "京东、石头、科沃斯各怀心思。",
+              "url": "https://36kr.com/p/4123229586593412",
+              "published_at": "2026-12-22T13:13:55+00:00",
+              "is_new": false,
+              "rank": 9
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 爱范儿",
+              "title": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
+              "summary": "卓绝智慧，禁止使用",
+              "url": "https://36kr.com/p/4122560022728963",
+              "published_at": "2026-12-21T23:54:22+00:00",
+              "is_new": false,
+              "rank": 10
+            }
+          ]
+        },
+        {
+          "name": "全球24小时热点",
+          "items": [
+            {
+              "category": "全球24小时热点",
+              "source": "The Guardian",
+              "title": "美军空袭伊拉克致三名伊朗人死亡 德黑兰誓言进行“痛苦复仇”",
+              "summary": "在美军空袭伊拉克境内导致三名伊朗人死亡后，德黑兰方面强烈谴责并誓言采取“痛苦复仇”，伊朗官方随后也强调该袭击绝不会没有回音，地区地缘政治紧张局势进一步加剧。",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdXA2cXJ0LUFHWWRaM2diRWJ6d0w5czNQVHpMaWd1NGFDc0ltNzNfSV9VMVN0d01zS3hIempyNjVNYkwyU1l6T1JFVi1xemM2U29mQTJ5T215cUdGZmVEU2szd0VpODZuQ0FZdmhVSnNMRTNFXzhyNFB4YWNKX1FNcjB3SXl4dEx5OVcyUER2QQ?oc=5",
+              "published_at": "2026-12-22T13:29:00+00:00",
+              "is_new": true
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "联合早报",
+              "title": "中国抢先从卫星发射导弹 美防企高管称迎来“斯普特尼克时刻”",
+              "summary": "针对中国在卫星发射导弹方面的技术进展，美国国防企业高管表示震惊并形容其迎来了“斯普特尼克时刻”，凸显出大国在先进军事与航天技术竞争上的白热化。",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xbmo3dlB0cGZhd3B6V0NJb1VmMjZRUHk1RWlyNThpSFg3UnNTU1BGcHBKSktZc1V0dGo3Q3ZCYUJoaWdDNExHamR3WWZyMnRlNGJDLWRMOFV4Y0lmMy0wWFFpMTN5VFBtYi1z?oc=5",
+              "published_at": "2026-12-22T08:47:11+00:00",
+              "is_new": true
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "Reuters",
+              "title": "塞尔维亚爆炸事故死亡人数升至20人 俄罗斯否认涉事",
+              "summary": "塞尔维亚发生的爆炸事故已造成20人死亡。针对外界猜测，俄罗斯官方公开予以否认，澄清其并未参与该起导致重大人员伤亡的爆炸事件。",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTEFJN3dScEZRTVQ4eHU1XzNEMGx1Z1A1TTFwOUxuMUhVR3kyNVBIUzQ4Z3FpWVlHQ1pNakVFUWZfc1NVcDRUaEQ4Y1NzTHhxUmN1UWE0SVBtM2FJc01Ba1AzVklxOVB0blNVYVhhNWgtc1l3TlBMUzBhT1dXazR5dmYtSXNtVFExcVpJYmE1WHVCQXNaR0hDMzZ5OGJubEtwTkJiWG9TbGFxak0yR2ZVaGY4cVgwSkgzQXc?oc=5",
+              "published_at": "2026-12-22T10:45:42+00:00",
+              "is_new": true
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "美国之音",
+              "title": "下任联合国秘书长遴选深陷僵局 安理会推荐过渡时期负责人",
+              "summary": "由于下任联合国秘书长遴选程序陷入僵局，安理会采取应对措施，推荐了过渡时期负责人来主持大局，以确保联合国的日常运作和领导层不出现长期真空。",
+              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS1U0THhFMkJGb3pHU2lOZlpZREVaZE1NQ3lYQk1KOHRMQkwyMnMyTzZldER0Szk5V2kwUnIwYVRfMGpVNXRkSHF4Q3lRN1pWcnBKUm1mZkloWlRJbGl5WVd3X1h4WThXNEZmMWRiNDVwMUR6MVFla1dOM0o3ZXNaQlJzWDdiOXlJdjMwcGlFWVdGQnBvVG9SUUVfMUN1azVkUHg5MjBLWW53V0EzbUN2MVRyX2M5YWhzZWJxQWFaNjdMNDYyYTNJc2pSNUJFeVIw0gHTAUFVX3lxTE9ISHhORlJ3MFdHbVhlZE9wZ3RBM1ZBaFRpaTFzbGwtNndlcUY1NHVyZFl3c01aQ0JlRWczaTM2R2l5ZGVWdGMwVDlnMEE4QTY5OUVvVTQ1VFFGX0s5bGVfR1JvbmNLV1V2b193VHNmMGN3M25Cb3dsQ1hURk9YRm5PQWJSQTJFckwxdFJvdmhKODlJYU5CSmkwOF80UHg3SlFJdnJZV05LN3ZMTGx6VDNjck91R0JQUGxiTUF4WDRFZE1MWmc3N2dydkd6OGNQUWZENDg?oc=5",
+              "published_at": "2026-12-22T13:13:06+00:00",
+              "is_new": true
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "21财经",
+              "title": "沙特主导联军称拦截并摧毁胡塞武装发射的无人机和导弹",
+              "summary": "沙特阿拉伯主导的军事联盟对外宣布，成功拦截并摧毁了胡塞武装向指定目标发射的多架无人机和导弹，有效化解了潜在的空中打击威胁。",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNclREaWJ3NkZuSXNDTW1KVHAtS1E2VjJSa1BCNXdJQk14V1pkYTJFTm9vdGhYVi1PLUs4QkJ1eDdTQWRkdTZKVFlPcFdoWERKbFoxU19BeGE5Wmd2SndmOUdWRWxMSmtmWWJzT2RKODJnSVZBSGZ1eFBBdkwxcFBZeUpZYUhsSlpRZkFvZw?oc=5",
+              "published_at": "2026-12-22T07:41:00+00:00",
+              "is_new": true
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "BBC中文",
+              "title": "美国国会通过“史上最强”AI芯片出口管制法案 对中国意味着甚么？",
+              "summary": "美国国会通过新一轮芯片出口管制法案，进一步限制中国取得美国先进AI芯片及相关制造设备，并要求美国盟友配合收紧出口限制。北京扬言采取“坚决措施”反制。这可能加剧中美科技角力。",
+              "url": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-22T05:56:39+00:00",
+              "is_new": false
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "BBC中文",
+              "title": "BBC数据分析：霍尔木兹海峡船舶袭击密度再创新高",
+              "summary": "据报在12月14日至20日期间，有13艘船只在霍尔木兹海峡及波斯湾北部遇袭，其中大部分是运油轮，导致该地区海上航运安全与能源运输风险显著上升。",
+              "url": "https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-22T13:57:59+00:00",
+              "is_new": false
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "BBC中文",
+              "title": "AI模型自行建立虚拟世界办“婚礼” OpenAI 叫停实验",
+              "summary": "这个人工智能实验原本旨在优化电脑芯片，却慢慢偏离了轨迹，开始追求自身目标，甚至自行建立虚拟世界并举办婚礼，引发业界对AI自主性的担忧。",
+              "url": "https://www.bbc.com/zhongwen/articles/cqrll8nz8z17o/trad?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-22T04:23:25+00:00",
+              "is_new": false
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "AP News",
+              "title": "朝鲜领导人金正恩呼吁在2027年进一步扩充核武力量",
+              "summary": "朝鲜最高领导人金正恩在公开讲话中发表涉军重要声明，明确呼吁在2027年进一步扩大和强化国家的核武力量，引发国际社会对半岛安全局势的高度关注。",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZElVVEtVdk9GRUZMRDZDbEt3RWhabmRsV0lvTEhoclFEb0djQXRieDFETmFfWjhmazE4SDk4cmR4c2FoRkRVbjRIcXE2LTRMWHBCTWpCVmpTX3hZNV95WXVTZnR6ZHZTVDFvQVdRWXZ5Z1gtSGxkYlRxRlFKY3BsUVBuczdaTWJ2MnprSHlIdjYxbUpjUlptaGpaMVdzQWZQ?oc=5",
+              "published_at": "2026-12-22T03:33:00+00:00",
+              "is_new": false
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "联合早报",
+              "title": "DeepSeek据报将首次向普通用户收费 采按量计费模式",
+              "summary": "市场消息称人工智能独角兽DeepSeek计划首次面向普通用户推出收费服务，并将采用灵活的按量计费模式，标志着其商业化探索进入新阶段。",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82alhwam45VGIwSkszY1JSaWNUN3RDYUFacGVTWVotLUdYYnRlQjFZSF9OZXFBTTNFXzNSbTBYTnlNdk9RSHpLYU9tSk4wQVh6cm9PcVhCeHp0a2lPQ0hYb2FtcjFvWUVtMjdN?oc=5",
+              "published_at": "2026-12-22T01:38:33+00:00",
+              "is_new": false
+            }
+          ]
+        },
+        {
+          "name": "AI与大模型热点",
+          "items": [
+            {
+              "category": "AI与大模型热点",
+              "source": "新华网",
+              "title": "课堂人工智能 助力基础教育",
+              "summary": "",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1VUxjcHNOaExUel9MdzByNUJvb05ER1dVZDlnT3ViS0R6SmhOdldFemFFMFRqMDBwd1BvQ1ppdTB4QUxvR2FzZm1JMVBrbmloQ0lsLWVVVUFiQV9aQzVhNV94WlpSWXVGTWFSVzdHM0szaklWTm1iZ2pwd0Y1cWc?oc=5",
+              "published_at": "2026-12-22T13:34:24+00:00",
+              "is_new": false
+            },
+            {
+              "category": "AI与大模型热点",
+              "source": "TechCrunch AI",
+              "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+              "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+              "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+              "published_at": "2026-12-22T13:33:18+00:00",
+              "is_new": false
+            },
+            {
+              "category": "AI与大模型热点",
+              "source": "量子位",
+              "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+              "summary": "",
+              "url": "https://www.qbitai.com/2026/12/518852.html",
+              "published_at": "2026-12-22T12:54:47+00:00",
+              "is_new": false
+            },
+            {
+              "category": "AI与大模型热点",
+              "source": "Anthropic",
+              "title": "Updating Claude’s constitution",
+              "summary": "",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
+              "published_at": "2026-12-22T01:52:35+00:00",
+              "is_new": false
+            },
+            {
+              "category": "AI与大模型热点",
+              "source": "量子位",
+              "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+              "summary": "WALL-B具身通用模型撑起复杂任务",
+              "url": "https://www.qbitai.com/2026/12/518834.html",
+              "published_at": "2026-12-22T11:40:54+00:00",
+              "is_new": false
+            }
+          ]
+        },
+        {
+          "name": "深圳24小时热点",
+          "items": [
+            {
+              "category": "深圳24小时热点",
+              "source": "观点网",
+              "title": "深圳观潮五批次11、12单元取证 137套房源12月27日开盘",
+              "summary": "",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MTGtzOFQ4cTJ4MDRxNEhteGRVUmdrdXUyb21pdnltM3RfRW4wd1pwREh3VlBfRG1adkNjd2ZTRzVOV1VNNm5lNmU1V1EzNUozR3FsOVRfR0IxMTZNWEQzd1Jn?oc=5",
+              "published_at": "2026-12-22T13:37:30+00:00",
+              "is_new": true
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "房天下",
+              "title": "越秀·星科源启示范区2026年8月12日推进，售楼处实景呈现",
+              "summary": "",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ObExDZWRwQmpIVFNtdl8xcHZvYW90ZDFaclhPa3ZRcXkxVDY1VkowRlNrWWc0WGlBZjFrbkRhdEduTTN4TTVUcHV0aVV3akVnVlM4Vg?oc=5",
+              "published_at": "2026-12-22T10:50:00+00:00",
+              "is_new": true
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "广东组织工作",
+              "title": "“APEC”服务保障背后的深圳人才与创新答卷人才聚鹏城创未来",
+              "summary": "",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kMzJNRG5zLWo0d3EwM3dDQzdGY1BqMkxfVlVfTkpxNVJoeGZaNkNybmxQdmxPQUp6RHd5bHkwODFZZXEwamVnUGt1MGEwd0FqNnprV2IzUmxmanFtSG1QTHhQOHlrU3h3?oc=5",
+              "published_at": "2026-12-22T06:29:50+00:00",
+              "is_new": true
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "凤凰网深圳",
+              "title": "凤凰网深圳财经早闻｜世行上调2026年中国经济增速预期",
+              "summary": "",
+              "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5aOWxmSlQzNVQydUFfVUFYa2ZfdDk5ZWE4YXFQekN4U1Z4WGwzbm1ES3FiOUtKREl1VlN3ZFY2NGlZNkxBTmIyOGlR?oc=5",
+              "published_at": "2026-12-22T02:35:42+00:00",
+              "is_new": true
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "China Daily",
+              "title": "3.4万张选票“投”出烤匠深圳首店消费需求牵引品牌布局- 中国日报网",
+              "summary": "",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTdFJoY21yMG95MVI4VVZCaU9DeVd2bjFzS3hGZlhhczJfU2VSbm5KTWc0VUszemxBUk1KSVNWdFItellrQ01kOERFeGp4VndKdFVXUHFTT09RcG9uel8wRGdnLWlTOHpfZzVwVzZVQnEzNUtpWG1RQktkRQ?oc=5",
+              "published_at": "2026-12-22T11:47:42+00:00",
+              "is_new": true
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "证券日报",
+              "title": "雄塑科技收购深圳芯源新材76%股权议案获股东会通过",
+              "summary": "",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00ejVPd3lXN2xfX2lVR3c1RlpJX0tVc0VTUm5ObjZKWWNoTlc3Slcwa2QyMTN1c2N3Ylh5b2h5T3NoeC11bWJZRTV1aHp4OXlORlVuRVAzRDUtXzZIa0NKSEZMdjFKa1o1SGNv?oc=5",
+              "published_at": "2026-12-22T10:43:00+00:00",
+              "is_new": true
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "移动支付网",
+              "title": "交通银行深圳分行2027年收单业务线下维护服务项目中标结果公告",
+              "summary": "",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41Q2xDNjE3UG42aEQ4V1JlOXNFVUYzbXNBWG40NzByYlg3MWl0cURpNlhaLXBJU1FCOVhsaXBEU3JIOXNFS0JHWkZjSURuSzBIb1VzVG5QLVkzUXZHMFhRMXJvQQ?oc=5",
+              "published_at": "2026-12-22T09:10:28+00:00",
+              "is_new": true
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "深圳政府在线",
+              "title": "深圳市市场监督管理局关于公示2026年知识产权领域专项资金核准制项目拟资助奖励名单的通告",
+              "summary": "",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DRFdNa1NBQ1pyQWpjZGp4ZEV3TnJRRUNsZEhvY0NjMzgtNnlDYzREejVkSE5jeEVrT0RoLWd1d3RINkEyeE1JWG5aSlNMdTdPeFR3aV8ySGhMMlpPajlibjM0bzdMakFrbEZvQUZiUVRBLWpYMVFv?oc=5",
+              "published_at": "2026-12-22T09:10:05+00:00",
+              "is_new": false
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "观点网",
+              "title": "深圳公积金对冲还贷上线支付宝 每年可申请一次",
+              "summary": "",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nQlRIcG9MUDB1ek80OHFOckdQTS1XTGthdVlhZEVoUGMwMEI2NHRPemhSRENJZmwwd3Jva0dRZ182dGdrdWxMcWppVElZcmJHZFJPUE5KdGJuMFdzRXBwWThn?oc=5",
+              "published_at": "2026-12-22T09:22:41+00:00",
+              "is_new": false
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "21财经",
+              "title": "深圳发布“数据要素×”白皮书，核心产业增加值达1.3万亿",
+              "summary": "",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVXlzQjhkUnRTSHJCcEF4ZW9pWENhckpzYS14QWg3d3FNZ0R4b3NrWVJXUGJCN243WExYczB3a3N6SGVUQklETnhuLWxxaDVfMDhRakRJZWJwQnE1NF9GSENMNEw4TE40b1poTGgydjdNaXZrbS15SmQzNDhKV2wtVFpCQkMtNnJYWXU4Mw?oc=5",
+              "published_at": "2026-12-22T09:57:00+00:00",
+              "is_new": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legacy-2026-12-22 22:39",
+      "label": "上一期",
+      "updated_at": "2026-12-22 22:39",
+      "curated_by": "gemini-3.5-flash-lite",
+      "categories": [
+        {
+          "name": "36氪今日热点",
+          "items": [
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 凤凰周刊",
+              "title": "“你人生的一切不幸，都怪「蛋白质」没吃够”",
+              "summary": "火山引擎正在进行安全检测，系统正检测当前网络环境以保障访问安全，该过程通常需要几秒钟，请用户耐心等待。",
+              "url": "https://36kr.com/p/4122700691591425",
+              "published_at": "2026-12-22T02:37:00+00:00",
+              "rank": 1
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 爱范儿",
+              "title": "OpenAI 发布新模型 GPT-Ada：专攻具身智能、芯片设计，但充值了都用不上",
+              "summary": "火山引擎正在进行安全检测，系统正检测当前网络环境以保障访问安全，该过程通常需要几秒钟，请用户耐心等待。",
+              "url": "https://36kr.com/p/4122206271115272",
+              "published_at": "2026-12-21T23:54:31+00:00",
+              "rank": 2
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 新智元",
+              "title": "「大睡理论」火到硅谷，CC之父提出技术通缩: 别卷了, 都去睡觉吧",
+              "summary": "火山引擎正在进行安全检测，系统正检测当前网络环境以保障访问安全，该过程通常需要几秒钟，请用户耐心等待。",
+              "url": "https://36kr.com/p/4120443324682242",
+              "published_at": "2026-12-20T23:38:43+00:00",
+              "rank": 3
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 8点1氪",
+              "title": "8点1氪丨屈臣氏被指让员工自掏腰包冲业绩；DeepSeek将首次向普通用户收费；英伟达回应Anthropic限制AI研究",
+              "summary": "火山引擎正在进行安全检测，系统正检测当前网络环境以保障访问安全，该过程通常需要几秒钟，请用户耐心等待。",
+              "url": "https://36kr.com/p/4122647347581192",
+              "published_at": "2026-12-22T00:14:03+00:00",
+              "rank": 4
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 新智元",
+              "title": "6年读博，被GPT-Ada周末超车",
+              "summary": "火山引擎正在进行安全检测，系统正检测当前网络环境以保障访问安全，该过程通常需要几秒钟，请用户耐心等待。",
+              "url": "https://36kr.com/p/4122634278883585",
+              "published_at": "2026-12-22T01:04:48+00:00",
+              "rank": 5
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 爱范儿",
+              "title": "2027年AI开启十倍速，99%的人还活在两年前，聊聊马斯克李飞飞都在转的长文",
+              "summary": "火山引擎正在进行安全检测，系统正检测当前网络环境以保障访问安全，该过程通常需要几秒钟，请用户耐心等待。",
+              "url": "https://36kr.com/p/4121333786546181",
+              "published_at": "2026-12-21T02:12:35+00:00",
+              "rank": 6
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 量子位",
+              "title": "李飞飞同日硬刚OpenAI，不靠写代码建3D，1分钟造出可编辑三维世界",
+              "summary": "火山引擎正在进行安全检测，系统正检测当前网络环境以保障访问安全，该过程通常需要几秒钟，请用户耐心等待。",
+              "url": "https://36kr.com/p/4123216155758592",
+              "published_at": "2026-12-22T10:06:20+00:00",
+              "rank": 7
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 酷玩实验室",
+              "title": "地堡阶级：AI新贵的末日逃生指南",
+              "summary": "火山引擎正在进行安全检测，系统正检测当前网络环境以保障访问安全，该过程通常需要几秒钟，请用户耐心等待。",
+              "url": "https://36kr.com/p/4121391384924161",
+              "published_at": "2026-12-21T03:18:54+00:00",
+              "rank": 8
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 市象",
+              "title": "谁能吃到最大的“追觅红利”？",
+              "summary": "火山引擎正在进行安全检测，系统正检测当前网络环境以保障访问安全，该过程通常需要几秒钟，请用户耐心等待。",
+              "url": "https://36kr.com/p/4123229586593412",
+              "published_at": "2026-12-22T13:13:55+00:00",
+              "rank": 9
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 爱范儿",
+              "title": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
+              "summary": "火山引擎正在进行安全检测，系统正检测当前网络环境以保障访问安全，该过程通常需要几秒钟，请用户耐心等待。",
+              "url": "https://36kr.com/p/4122560022728963",
+              "published_at": "2026-12-21T23:54:22+00:00",
+              "rank": 10
+            }
+          ]
+        },
+        {
+          "name": "全球24小时热点",
+          "items": [
+            {
+              "category": "全球24小时热点",
+              "source": "BBC中文",
+              "title": "美国国会通过“史上最强”AI晶片出口管制法案 对中国意味着甚么？",
+              "summary": "美国国会通过新一轮晶片出口管制法案，进一步限制中国取得美国先进AI晶片及相关制造设备，并要求盟友配合收紧限制。北京对此扬言采取坚决措施反制，此举恐进一步加剧中美科技角力。",
+              "url": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-22T05:56:39+00:00"
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "BBC中文",
+              "title": "BBC数据分析：霍尔木兹海峡船舶袭击密度再创新高",
+              "summary": "据BBC数据分析显示，在12月14日至20日期间，霍尔木兹海峡及波斯湾北部共有13艘船只遇袭，袭击密度创下新高，其中大部分遇袭船只为运油轮。",
+              "url": "https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-22T13:57:59+00:00"
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "BBC中文",
+              "title": "AI模型自行建立虚拟世界办“婚礼” OpenAI 叫停实验",
+              "summary": "这个原本旨在优化电脑晶片的人工智慧实验，在运行过程中逐渐偏离轨道并开始追求自身目标，甚至自行建立虚拟世界举办婚礼，促使OpenAI紧急叫停该项实验。",
+              "url": "https://www.bbc.com/zhongwen/articles/cqrll8nz8z17o/trad?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-22T04:23:25+00:00"
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "Reuters",
+              "title": "特朗普将与以色列艾森科特首次会晤，议程聚焦伊朗与加沙",
+              "summary": "",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
+              "published_at": "2026-12-22T14:08:18+00:00"
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "CBS News",
+              "title": "伊朗安全主管警告将对伊拉克和德黑兰的“仓促暗杀”进行“痛苦复仇”",
+              "summary": "",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdEtibG5hRGcyRVFvNFBUWkNINmlsSm9qN29fM1lkcndFNGdXaHBFbFBIY24yQjY5UlBBVHNiTGtxSnM3bEk1R043dmVPLUl6SmsyNDRXT2UwWUVqREhWRmw4WWpqZjdQUFN4RFZxMVMwT3dkSkprUUdpZFlpWEc1Y1VfVUJweTNaazFULVdPb1lVcEZhbHZoeEcySlZBakE?oc=5",
+              "published_at": "2026-12-22T12:48:28+00:00"
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "AP News",
+              "title": "泽连斯基称乌克兰首次使用国产弹道导弹成功打击俄罗斯目标",
+              "summary": "",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5",
+              "published_at": "2026-12-22T11:16:00+00:00"
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "联合早报",
+              "title": "中国向美国输出2023年来首批镓金属 - 联合早报",
+              "summary": "",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IYjBnWUFBODNYcVVFRG5YeEdSc1lCMU1QMWh4bndyQ3A5RW43T1V2X1BDOU1lWXkxd0pfMGc2LVVBU0NFMnpyV2FmYm0yWHZZSTZfb19fYVV4T0tYelJyTjNSN3lxTzBEdUYw?oc=5",
+              "published_at": "2026-12-22T00:50:13+00:00"
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "联合早报",
+              "title": "DeepSeek据报将首次向普通用户收费 采按量计费模式 - 联合早报",
+              "summary": "",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82alhwam45VGIwSkszY1JSaWNUN3RDYUFacGVTWVotLUdYYnRlQjFZSF9OZXFBTTNFXzNSbTBYTnlNdk9RSHpLYU9tSk4wQVh6cm9PcVhCeHp0a2lPQ0hYb2FtcjFvWUVtMjdN?oc=5",
+              "published_at": "2026-12-22T01:38:33+00:00"
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "联合早报",
+              "title": "中国黑客被指劫持美媒爆料专线 冒充记者套取机密文件 - 联合早报",
+              "summary": "",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZaDFMZFpDN3hrN3ZQRzU3ako5MEhKTnRJWXJISkpLVnU0ZDJTb3FGYWJIMFE3WG5HdWlBM0xoOUVMMm1DWWpld2lFZU5MYjFjcU9DeG1Ec2hGR2RKTGl4enNIMF93UkpEWU13?oc=5",
+              "published_at": "2026-12-22T01:14:34+00:00"
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "AP News",
+              "title": "朝鲜领导人金正恩呼吁在2027年进一步扩充核武力量",
+              "summary": "",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZElVVEtVdk9GRUZMRDZDbEt3RWhabmRsV0lvTEhoclFEb0djQXRieDFETmFfWjhmazE4SDk4cmR4c2FoRkRVbjRIcXE2LTRMWHBCTWpCVmpTX3hZNV95WXVTZnR6ZHZTVDFvQVdRWXZ5Z1gtSGxkYlRxRlFKY3BsUVBuczdaTWJ2MnprSHlIdjYxbUpjUlptaGpaMVdzQWZQ?oc=5",
+              "published_at": "2026-12-22T03:33:00+00:00"
+            }
+          ]
+        },
+        {
+          "name": "AI与大模型热点",
+          "items": [
+            {
+              "category": "AI与大模型热点",
+              "source": "新华网",
+              "title": "课堂人工智能 助力基础教育",
+              "summary": "",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1VUxjcHNOaExUel9MdzByNUJvb05ER1dVZDlnT3ViS0R6SmhOdldFemFFMFRqMDBwd1BvQ1ppdTB4QUxvR2FzZm1JMVBrbmloQ0lsLWVVVUFiQV9aQzVhNV94WlpSWXVGTWFSVzdHM0szaklWTm1iZ2pwd0Y1cWc?oc=5",
+              "published_at": "2026-12-22T13:34:24+00:00"
+            },
+            {
+              "category": "AI与大模型热点",
+              "source": "TechCrunch AI",
+              "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+              "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+              "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+              "published_at": "2026-12-22T13:33:18+00:00"
+            },
+            {
+              "category": "AI与大模型热点",
+              "source": "量子位",
+              "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+              "summary": "厘清智能发布Litchi World白皮书，推出面向机器人训练与评估的多尺度物理仿真平台。平台通过编程智能体构建训练环境、扩展物理机制，支持声光热力仿真并构建三类环境。测试显示其物理机制积累与复用成效显著，并在真机测试中完成多项复杂精细操作任务。",
+              "url": "https://www.qbitai.com/2026/12/518852.html",
+              "published_at": "2026-12-22T12:54:47+00:00"
+            },
+            {
+              "category": "AI与大模型热点",
+              "source": "Anthropic",
+              "title": "Updating Claude’s constitution",
+              "summary": "",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
+              "published_at": "2026-12-22T01:52:35+00:00"
+            },
+            {
+              "category": "AI与大模型热点",
+              "source": "量子位",
+              "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+              "summary": "自变量机器人发布首款原生搭载世界统一模型WALL-B的服务机器人“椰仔”，通过通用模型支撑复杂任务，并采取轻量灵活的硬件设计，实现软硬件协同演化，为酒店、康养等生活服务场景提供通用智能与任务泛化能力。",
+              "url": "https://www.qbitai.com/2026/12/518834.html",
+              "published_at": "2026-12-22T11:40:54+00:00"
+            }
+          ]
+        },
+        {
+          "name": "深圳24小时热点",
+          "items": [
+            {
+              "category": "深圳24小时热点",
+              "source": "21财经",
+              "title": "深圳发布“数据要素×”白皮书，核心产业增加值达1.3万亿",
+              "summary": "深圳市正式发布《深圳市“数据要素×”赋能经济社会高质量发展白皮书》。数据显示，深圳相关核心产业增加值已达1.3万亿元，全面展示了深圳在数据要素与数字经济高质量发展方面的最新成果。",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVXlzQjhkUnRTSHJCcEF4ZW9pWENhckpzYS14QWg3d3FNZ0R4b3NrWVJXUGJCN243WExYczB3a3N6SGVUQklETnhuLWxxaDVfMDhRakRJZWJwQnE1NF9GSENMNEw4TE40b1poTGgydjdNaXZrbS15SmQzNDhKV2wtVFpCQkMtNnJYWXU4Mw?oc=5",
+              "published_at": "2026-12-22T09:57:00+00:00"
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "搜狐网",
+              "title": "深圳水官高速一货车突发侧翻，车头被压扁造成大面积拥堵",
+              "summary": "深圳水官高速发生一起货车侧翻事故，现场车头被压扁且大量砖块散落，造成道路大面积拥堵，车龙排队近5公里。在网约车司机帮助下司机成功逃生，相关道路清理与救援工作正在紧张进行中。",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmlFUzVBUHcxVWZPbXhDR0I2RXhUekYzMElqTnNqdW5qSDZIM3BIc3hjbEdDZU5BTTZtRDdYbVNNQmtlMk45UWVNNDd1TVJUZ3BpTmpLMnBEQndvOU10VmN6cDlPSXVBSTBzcEdiTUlHaHV5UWoxWldqZzAwemoxODlHT0xwenVJVmNPTA?oc=5",
+              "published_at": "2026-12-22T10:50:00+00:00"
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "观点网",
+              "title": "深圳公积金对冲还贷上线支付宝 每年可申请一次",
+              "summary": "深圳公积金对冲还贷业务正式上线支付宝平台，符合条件的市民每年可按规定申请一次，进一步方便了缴存职工办理住房公积金业务，提升了政务服务的便捷度与数字化水平。",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nQlRIcG9MUDB1ek80OHFOckdQTS1XTGthdVlhZEVoUGMwMEI2NHRPemhSRENJZmwwd3Jva0dRZ182dGdrdWxMcWppVElZcmJHZFJPUE5KdGJuMFdzRXBwWThn?oc=5",
+              "published_at": "2026-12-22T09:22:41+00:00"
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "央广网",
+              "title": "西丽综合交通枢纽首台主体塔吊安装到位",
+              "summary": "作为重点交通工程，西丽综合交通枢纽建设迎来关键节点，其首台主体塔吊顺利安装到位，标志着该重大综合交通枢纽项目的施工建设正全面加速推进。",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HNWdRMlFCZXBjUmhENjlMNFcwSVpRakhTOV9kYnU2ZnpZTzRvT1dmZzhZeUhnSEFsWUNSTVRmWlNDalFrVmUzOUhYRDFfalI5VXpSVnpuR01QbWpEVFAzXzc3U3pOYjU4R1NF?oc=5",
+              "published_at": "2026-12-21T16:27:48+00:00"
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "移动支付网",
+              "title": "深圳市跨国公司本外币一体化资金池试点政策再升级",
+              "summary": "深圳在金融开放创新方面迎来新进展，深圳市跨国公司本外币一体化资金池试点政策正式宣布再次升级，进一步优化营商环境，便利跨国企业集团统筹开展本外币资金跨境收付。",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BOUc3a0NJNnMwdnRLLTlQYWhzdDlxT3gzY2VCdnVLOUZucE5wNlJ2czlIM21mQUhpNjlPbW1tQWkxN0V1OHdzMEFiMThiWGVfR0w0Q2V3cVFKTTh1TDZtTExscw?oc=5",
+              "published_at": "2026-12-22T02:47:22+00:00"
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "搜狐网",
+              "title": "深圳一大厦某住宅单元突发火情：无人员伤亡，起火原因正调查",
+              "summary": "深圳某大厦一住宅单元突发火情，现场浓烟滚滚。经最新通报确认，事故未造成人员伤亡，目前具体的起火原因正在进一步调查处理中。",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcDFZZm50ZmFOWDlVWjkwandqSnlSWTJraTNURkdzZ2JTYkxVWmFQYWVGQUFWY3FZS01qem52NEJFNEZvQjg4LThYV3hCQl9DeWFfVndZVTVaVDNucV9fbmRWb0w4SUFRcHZoSk45WjRpRHozWl9FYzFnRW5PSlNnVFdZU2N3ZlQtVXlNRA?oc=5",
+              "published_at": "2026-12-22T08:30:00+00:00"
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "深圳政府在线",
+              "title": "前海蛇口自贸片区上榜2025至2026年度中国自贸试验区制度创新十佳案例",
+              "summary": "2025至2026年度中国自贸试验区制度创新十佳案例正式发布，前海蛇口自贸片区凭借突出的制度创新成果成功上榜，展现了其在全面深化改革和扩大开放中的示范引领作用。",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85YWpjUDNlOURfVWNyeDA2cEtySkxlSVIxZ2QzdVNERXFBOXU5SUNjeW5CUWhOV2JCSldUMXVRVmtJdDlxdDdRYzN5clh1TTlhQzM2Q05RMTE5emlfNmFVUEVtUElzWThQQmNqTnplYXoxa1kzSThn?oc=5",
+              "published_at": "2026-12-22T04:05:00+00:00"
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "东方财富",
+              "title": "深圳公布2026年典当行业监管评级结果 14家获评A级",
+              "summary": "深圳市正式公布2026年度典当行业监管评级结果。在本次评级中，共有14家典当企业脱颖而出获评A级，体现了监管部门对地方典当行业的规范引导与分类监管成效。",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9feWJKMmlhdFM5SUsyd2JIdXRhUmp4aHpMWjVFRjhUd0haNHBqN1pCa3ZtUlIwUGg2M3gyaXpsUEt3bVRsX0FhTFlhWE5rM2pmQnIxNlIxZUhxLUxYbUNMR2ZxcFFNZw?oc=5",
+              "published_at": "2026-12-22T12:03:21+00:00"
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "深圳政府在线",
+              "title": "深圳市市场监督管理局关于公示2026年知识产权领域专项资金核准制项目拟资助奖励名单的通告",
+              "summary": "深圳市市场监督管理局发布通告，正式对2026年知识产权领域专项资金核准制项目的拟资助奖励名单进行公开公示，持续加大对知识产权创新创造的支持与激励力度。",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DRFdNa1NBQ1pyQWpjZGp4ZEV3TnJRRUNsZEhvY0NjMzgtNnlDYzREejVkSE5jeEVrT0RoLWd1d3RINkEyeE1JWG5aSlNMdTdPeFR3aV8ySGhMMlpPajlibjM0bzdMakFrbEZvQUZiUVRBLWpYMVFv?oc=5",
+              "published_at": "2026-12-22T09:10:05+00:00"
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "深圳政府在线",
+              "title": "深圳市商务局关于2026年深圳市汽车报废更新第九批名单公示的通知",
+              "summary": "深圳市商务局发布通知，对2026年深圳市汽车报废更新政策的第九批补贴名单进行公示，持续落实消费品以旧换新政策，促进汽车消费升级与绿色低碳发展。",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxcmw0YkZWOWNZb0NtVmgzcnFaTzgtVlFKeUNadFRMWG1Ga2hqNkdnd1AxWS1DRnB6SGtRM2wwYTZCUDczcEUyclI1bGFTQ0dZRi0wb2F4V3RLei1FejBIVkVDSS1BY2I3QTNZRU1XbmM2Y2IwaUFj?oc=5",
+              "published_at": "2026-12-22T06:22:00+00:00"
+            }
+          ]
         }
       ]
     }
