@@ -19,6 +19,7 @@ except ImportError:
 # ---------------- 配置区 ----------------
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite").strip() or "gemini-3.5-flash-lite"
+DATA_PATH = Path("data.json")
 
 HEADERS = {
     "User-Agent": (
@@ -30,6 +31,7 @@ HEADERS = {
 
 TZ_CN = datetime.timezone(datetime.timedelta(hours=8))
 NOW_UTC = datetime.datetime.now(datetime.timezone.utc)
+NOW_CN = NOW_UTC.astimezone(TZ_CN)
 CUTOFF_24H = NOW_UTC - datetime.timedelta(hours=24)
 CUTOFF_36H = NOW_UTC - datetime.timedelta(hours=36)
 
@@ -163,9 +165,80 @@ def norm_title_key(title: str) -> str:
     return re.sub(r"[\W_]+", "", title.lower())[:28]
 
 
+# ---------------- 早晚报版本与历史对比 ----------------
+def get_current_edition_meta(now_cn: datetime.datetime) -> tuple[str, str]:
+    slot = "morning" if now_cn.hour < 15 else "evening"
+    slot_cn = "早报" if slot == "morning" else "晚报"
+    edition_id = f"{now_cn.strftime('%Y-%m-%d')}-{slot}"
+    edition_label = f"{now_cn.month}月{now_cn.day}日 {slot_cn}"
+    return edition_id, edition_label
+
+
+def load_previous_editions(path: Path) -> list[dict]:
+    if not path.exists():
+        return []
+    try:
+        raw = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+
+    if isinstance(raw.get("editions"), list) and raw["editions"]:
+        return [e for e in raw["editions"] if isinstance(e, dict) and e.get("categories")]
+
+    if isinstance(raw.get("categories"), list) and raw["categories"]:
+        updated = raw.get("updated_at") or ""
+        return [
+            {
+                "id": f"legacy-{updated}",
+                "label": "上一期",
+                "updated_at": updated,
+                "curated_by": raw.get("curated_by") or "",
+                "categories": raw["categories"],
+            }
+        ]
+    return []
+
+
+def build_seen_lookup(prev_edition: dict | None) -> tuple[set[str], set[str]]:
+    seen_urls: set[str] = set()
+    seen_titles: set[str] = set()
+    if not prev_edition:
+        return seen_urls, seen_titles
+    for cat in prev_edition.get("categories") or []:
+        for item in cat.get("items") or []:
+            u = (item.get("url") or "").strip()
+            t = norm_title_key(item.get("title") or "")
+            if u:
+                seen_urls.add(u)
+            if t:
+                seen_titles.add(t)
+    return seen_urls, seen_titles
+
+
+def mark_new_and_reorder(sections: list[dict], prev_edition: dict | None) -> None:
+    if not prev_edition:
+        for sec in sections:
+            for item in sec["items"]:
+                item["is_new"] = False
+        return
+
+    seen_urls, seen_titles = build_seen_lookup(prev_edition)
+    for sec in sections:
+        for item in sec["items"]:
+            url = (item.get("url") or "").strip()
+            tkey = norm_title_key(item.get("title") or "")
+            is_seen = (url in seen_urls) or (bool(tkey) and tkey in seen_titles)
+            item["is_new"] = not is_seen
+
+        if sec["name"] != "36氪今日热点":
+            new_items = [x for x in sec["items"] if x.get("is_new")]
+            old_items = [x for x in sec["items"] if not x.get("is_new")]
+            sec["items"] = new_items + old_items
+
+
 # ---------------- 36氪热榜抓取 ----------------
 def fetch_36kr_hotlist(limit: int = 10) -> list[dict]:
-    today_cn = datetime.datetime.now(TZ_CN).date()
+    today_cn = NOW_CN.date()
     for delta in (0, 1):
         date_str = (today_cn - datetime.timedelta(days=delta)).isoformat()
         url = f"https://openclaw.36krcdn.com/media/hotlist/{date_str}/24h_hot_list.json"
@@ -206,7 +279,6 @@ def fetch_36kr_hotlist(limit: int = 10) -> list[dict]:
         except Exception as e:
             print(f"[WARN] 36kr openclaw {date_str} failed: {e}")
 
-    # 兜底 1：36氪网关热榜接口
     try:
         gw_url = "https://gateway.36kr.com/api/mis/nav/home/nav/rank/hot"
         body = {
@@ -247,7 +319,6 @@ def fetch_36kr_hotlist(limit: int = 10) -> list[dict]:
     except Exception as e:
         print(f"[WARN] 36kr gateway fallback failed: {e}")
 
-    # 兜底 2：官方 RSS
     try:
         raw = http_get("https://36kr.com/feed", timeout=20)
         parsed = parse_rss(raw, "36氪", "36氪今日热点")[:limit]
@@ -612,6 +683,7 @@ def clean_internal_fields(sections: list[dict]) -> list[dict]:
                 "summary": it.get("summary") or "",
                 "url": it["url"],
                 "published_at": it.get("published_at") or NOW_UTC.isoformat(),
+                "is_new": bool(it.get("is_new", False)),
             }
             if "rank" in it:
                 entry["rank"] = it["rank"]
@@ -621,6 +693,10 @@ def clean_internal_fields(sections: list[dict]) -> list[dict]:
 
 
 def main():
+    edition_id, edition_label = get_current_edition_meta(NOW_CN)
+    existing_editions = load_previous_editions(DATA_PATH)
+    prev_edition = next((e for e in existing_editions if e.get("id") != edition_id), None)
+
     sections = []
 
     kr_items = fetch_36kr_hotlist(limit=10)
@@ -634,18 +710,36 @@ def main():
             time.sleep(1.5)
 
     enrich_summaries_with_gemini(sections)
+    mark_new_and_reorder(sections, prev_edition)
 
-    now_cn = datetime.datetime.now(TZ_CN).strftime("%Y-%m-%d %H:%M")
-    output = {
-        "updated_at": now_cn,
-        "curated_by": GEMINI_MODEL if GEMINI_API_KEY else "rule-fallback",
-        "categories": clean_internal_fields(sections),
+    now_cn_str = NOW_CN.strftime("%Y-%m-%d %H:%M")
+    curated_by = GEMINI_MODEL if GEMINI_API_KEY else "rule-fallback"
+    clean_sections = clean_internal_fields(sections)
+
+    current_edition = {
+        "id": edition_id,
+        "label": edition_label,
+        "updated_at": now_cn_str,
+        "curated_by": curated_by,
+        "categories": clean_sections,
     }
 
-    Path("data.json").write_text(
+    editions = [current_edition]
+    if prev_edition:
+        editions.append(prev_edition)
+
+    output = {
+        "updated_at": now_cn_str,
+        "edition_label": edition_label,
+        "curated_by": curated_by,
+        "categories": clean_sections,
+        "editions": editions,
+    }
+
+    DATA_PATH.write_text(
         json.dumps(output, ensure_ascii=False, indent=2), encoding="utf-8"
     )
-    print(f"Saved data.json at {now_cn} (CST), curated_by={output['curated_by']}")
+    print(f"Saved data.json ({edition_label}) at {now_cn_str} (CST), curated_by={curated_by}")
 
 
 if __name__ == "__main__":
