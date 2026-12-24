@@ -291,47 +291,7 @@ def mark_new_and_reorder(sections: list[dict], prev_edition: dict | None) -> Non
 
 # ---------------- 36氪热榜抓取 ----------------
 def fetch_36kr_hotlist(limit: int = 10) -> list[dict]:
-    today_cn = NOW_CN.date()
-    for delta in (0, 1):
-        date_str = (today_cn - datetime.timedelta(days=delta)).isoformat()
-        url = f"https://openclaw.36krcdn.com/media/hotlist/{date_str}/24h_hot_list.json"
-        try:
-            raw = http_get(url, timeout=15)
-            payload = json.loads(raw.decode("utf-8"))
-            rows = payload.get("data") or []
-            if not rows:
-                continue
-            rows.sort(key=lambda x: x.get("rank", 999))
-            items = []
-            for idx, row in enumerate(rows[:limit], start=1):
-                title = (row.get("title") or "").strip()
-                link = (row.get("url") or "").strip()
-                if not title or not link:
-                    continue
-                link = link.split("?channel=")[0]
-                dt = parse_dt(row.get("publishTime") or "") or NOW_UTC
-                content = strip_html(row.get("content") or "")
-                if content.isdigit() or is_waf_or_block_text(content):
-                    content = ""
-                author = (row.get("author") or "").strip()
-                source_label = f"36氪 · {author}" if author and author != "36氪" else "36氪"
-                items.append(
-                    {
-                        "category": "36氪今日热点",
-                        "rank": int(row.get("rank") or idx),
-                        "source": source_label,
-                        "title": title,
-                        "summary": content[:260],
-                        "url": link,
-                        "published_at": dt.isoformat(),
-                    }
-                )
-            if items:
-                print(f"[OK] 36氪今日热点 (openclaw {date_str}): {len(items)} items")
-                return items
-        except Exception as e:
-            print(f"[WARN] 36kr openclaw {date_str} failed: {e}")
-
+    # 第一优先：36氪移动端实时 24 小时热榜接口
     try:
         gw_url = "https://gateway.36kr.com/api/mis/nav/home/nav/rank/hot"
         body = {
@@ -370,10 +330,52 @@ def fetch_36kr_hotlist(limit: int = 10) -> list[dict]:
                 }
             )
         if items:
-            print(f"[OK] 36氪今日热点 (gateway fallback): {len(items)} items")
+            print(f"[OK] 36氪今日热点 (gateway realtime): {len(items)} items")
             return items
     except Exception as e:
-        print(f"[WARN] 36kr gateway fallback failed: {e}")
+        print(f"[WARN] 36kr gateway realtime failed: {e}")
+
+    # 第二兜底：36氪按日 24 小时热榜静态快照
+    today_cn = NOW_CN.date()
+    for delta in (0, 1):
+        date_str = (today_cn - datetime.timedelta(days=delta)).isoformat()
+        url = f"https://openclaw.36krcdn.com/media/hotlist/{date_str}/24h_hot_list.json"
+        try:
+            raw = http_get(url, timeout=15)
+            payload = json.loads(raw.decode("utf-8"))
+            rows = payload.get("data") or []
+            if not rows:
+                continue
+            rows.sort(key=lambda x: x.get("rank", 999))
+            items = []
+            for idx, row in enumerate(rows[:limit], start=1):
+                title = (row.get("title") or "").strip()
+                link = (row.get("url") or "").strip()
+                if not title or not link:
+                    continue
+                link = link.split("?channel=")[0]
+                dt = parse_dt(row.get("publishTime") or "") or NOW_UTC
+                content = strip_html(row.get("content") or "")
+                if content.isdigit() or is_waf_or_block_text(content):
+                    content = ""
+                author = (row.get("author") or "").strip()
+                source_label = f"36氪 · {author}" if author and author != "36氪" else "36氪"
+                items.append(
+                    {
+                        "category": "36氪今日热点",
+                        "rank": int(row.get("rank") or idx),
+                        "source": source_label,
+                        "title": title,
+                        "summary": content[:260],
+                        "url": link,
+                        "published_at": dt.isoformat(),
+                    }
+                )
+            if items:
+                print(f"[OK] 36氪今日热点 (openclaw fallback {date_str}): {len(items)} items")
+                return items
+        except Exception as e:
+            print(f"[WARN] 36kr openclaw fallback {date_str} failed: {e}")
 
     try:
         raw = http_get("https://36kr.com/feed", timeout=20)
