@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25 16:03",
-  "edition_label": "12月25日 晚报",
+  "updated_at": "2026-12-26 02:59",
+  "edition_label": "12月26日 早报",
   "curated_by": "gemini-3.5-flash-lite",
   "categories": [
     {
@@ -8,23 +8,13 @@
       "items": [
         {
           "category": "36氪今日热点",
-          "source": "36氪 · 新智元",
-          "title": "谷歌Antigravity，终于支持原生中文了",
-          "summary": "",
-          "url": "https://36kr.com/p/4126136366961161",
-          "published_at": "2026-12-24T12:38:03.417000+00:00",
-          "is_new": true,
-          "rank": 1
-        },
-        {
-          "category": "36氪今日热点",
           "source": "36氪 · 8点1氪",
           "title": "8点1氪丨宏胜多部门降薪，娃哈哈一员工实发月工资8.61元；追觅确认重返CES；美股全线收涨，Anthropic创上市新高",
           "summary": "",
           "url": "https://36kr.com/p/4126886746905345",
           "published_at": "2026-12-25T00:07:11.629000+00:00",
-          "is_new": true,
-          "rank": 2
+          "is_new": false,
+          "rank": 1
         },
         {
           "category": "36氪今日热点",
@@ -33,18 +23,8 @@
           "summary": "",
           "url": "https://36kr.com/p/4127023044862465",
           "published_at": "2026-12-25T03:37:54.016000+00:00",
-          "is_new": true,
-          "rank": 3
-        },
-        {
-          "category": "36氪今日热点",
-          "source": "36氪 · 任彩茹",
-          "title": "京东抄底「救追觅」，价格50亿",
-          "summary": "",
-          "url": "https://36kr.com/p/4124877276877568",
-          "published_at": "2026-12-24T10:11:53.388000+00:00",
-          "is_new": true,
-          "rank": 4
+          "is_new": false,
+          "rank": 2
         },
         {
           "category": "36氪今日热点",
@@ -53,8 +33,8 @@
           "summary": "",
           "url": "https://36kr.com/p/4126520917091072",
           "published_at": "2026-12-25T00:25:51.255000+00:00",
-          "is_new": true,
-          "rank": 5
+          "is_new": false,
+          "rank": 3
         },
         {
           "category": "36氪今日热点",
@@ -63,8 +43,8 @@
           "summary": "",
           "url": "https://36kr.com/p/4126875385387529",
           "published_at": "2026-12-25T00:17:38.764000+00:00",
-          "is_new": true,
-          "rank": 6
+          "is_new": false,
+          "rank": 4
         },
         {
           "category": "36氪今日热点",
@@ -73,18 +53,8 @@
           "summary": "",
           "url": "https://36kr.com/p/4127021616962308",
           "published_at": "2026-12-25T03:38:27.308000+00:00",
-          "is_new": true,
-          "rank": 7
-        },
-        {
-          "category": "36氪今日热点",
-          "source": "36氪 · 爱范儿",
-          "title": "我不再养虾了，因为所有 AI 都越来越像龙虾了",
-          "summary": "",
-          "url": "https://36kr.com/p/4126119758565890",
-          "published_at": "2026-12-24T11:27:34.437000+00:00",
-          "is_new": true,
-          "rank": 8
+          "is_new": false,
+          "rank": 5
         },
         {
           "category": "36氪今日热点",
@@ -93,16 +63,46 @@
           "summary": "",
           "url": "https://36kr.com/p/4127017269027590",
           "published_at": "2026-12-25T03:45:03.162000+00:00",
+          "is_new": false,
+          "rank": 6
+        },
+        {
+          "category": "36氪今日热点",
+          "source": "36氪 · 强调Next",
+          "title": "抖音越成功，小红书的朋友越多",
+          "summary": "",
+          "url": "https://36kr.com/p/4126891017640707",
+          "published_at": "2026-12-25T03:52:44.247000+00:00",
+          "is_new": true,
+          "rank": 7
+        },
+        {
+          "category": "36氪今日热点",
+          "source": "36氪 · 新智元",
+          "title": "Karpathy入职当天被「闭麦」，Anthropic被曝禁碰开放研究",
+          "summary": "",
+          "url": "https://36kr.com/p/4126896789166596",
+          "published_at": "2026-12-25T00:24:50.348000+00:00",
+          "is_new": true,
+          "rank": 8
+        },
+        {
+          "category": "36氪今日热点",
+          "source": "36氪 · 新智元",
+          "title": "谷歌AI同事研发指南",
+          "summary": "",
+          "url": "https://36kr.com/p/4126954683669248",
+          "published_at": "2026-12-25T01:30:16.329000+00:00",
           "is_new": true,
           "rank": 9
         },
         {
           "category": "36氪今日热点",
-          "source": "36氪 · 极客邦科技InfoQ",
-          "title": "浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己的五大关键证据没补齐",
+          "source": "36氪 · 量子位",
+          "title": "柯洁长文感慨AI冲击十年：别卷了",
           "summary": "",
-          "url": "https://36kr.com/p/4125730722976521",
-          "published_at": "2026-12-24T09:02:17.617000+00:00",
+          "url": "https://36kr.com/p/4126925142399490",
+          "published_at": "2026-12-25T02:12:11.269000+00:00",
           "is_new": true,
           "rank": 10
         }
@@ -113,93 +113,93 @@
       "items": [
         {
           "category": "全球24小时热点",
-          "source": "财联社",
-          "title": "中东局势风波未平：以色列据称正筹划对伊军事行动 配合美国封锁措施",
-          "summary": "中东紧张局势持续发酵，有消息称以色列正积极筹划针对伊朗的军事行动，并计划以此配合美国的各项封锁措施。",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Fbmp3WWlVaXNrUlpwNmsyaTRXZ0UzRlNudXJLMXo4bkR2OHVndWMzNFhoM2NYUkxseTFwMkNnbGROVmZQWW5pQg?oc=5",
-          "published_at": "2026-12-25T00:43:38+00:00",
+          "source": "Reuters",
+          "title": "芬兰称其击落的空中目标极可能是俄罗斯巡航导弹",
+          "summary": "芬兰官方表示，此前被击落的未知空中目标经初步判断，极有可能是来自俄罗斯的巡航导弹，引发区域安全局势进一步高度关注与紧张。",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+          "published_at": "2026-12-25T18:11:14+00:00",
           "is_new": true
         },
         {
           "category": "全球24小时热点",
-          "source": "The New York Times",
-          "title": "中国利用间谍、空壳公司和走私者搜寻台湾芯片",
-          "summary": "最新报道指出，中国在获取台湾芯片的行动中，采取了包括派遣间谍、利用空壳公司以及通过走私等多种手段。",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbXExaHRoc245STdTLUhlZl9HeUZaZXIzY3FUOFFDNnlqUGp3Yktza1NIQVZjY19fZ2RCVUlLVlJ3cWl6RmZucFFycTMtbFI2blVVUW9qSUh5VzUwOFNnTWttLXJ5LTRuYi1lOGQyU2VQc1RzUHZPbm1oZEVfb0FOZjdjSlZXR2pNMG16bG5xOWJWeW5ndzJR?oc=5",
-          "published_at": "2026-12-25T05:01:20+00:00",
+          "source": "The Guardian",
+          "title": "教皇良十四世发表圣诞致辞：痛心战争黑暗并警告人工智能风险",
+          "summary": "罗马教皇良十四世在圣诞节致辞中，沉痛哀叹当前全球多地冲突带来的“战争黑暗”，同时对人工智能技术可能带来的潜在风险发出警告。",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDgtQ2NxT0ljbDRGV2hKZ3FZcm5OQ18wYkZvVU53LUV3cjZyUU5iYWJMUE9UeFlWMFRyalUxS3IwczRTaTV2OTZlMEhCeHVJcGlJUWJ2VW9PQzd5SGlwcU5JUktlNHMtUnloY01TVVZ3a3VDb1FwbEwwNUxielk3eVNR?oc=5",
+          "published_at": "2026-12-25T16:42:00+00:00",
+          "is_new": true
+        },
+        {
+          "category": "全球24小时热点",
+          "source": "联合早报",
+          "title": "特朗普拟签收紧对华AI芯片法案 北京警告将坚决反制",
+          "summary": "针对美国候任总统特朗普计划签署进一步收紧对华人工智能芯片出口的新法案，北京方面已发出严正警告，表示将采取坚决措施维护自身权益。",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRTE4zU2k1Wll0YTVXMHpvZURRc0YwM2xZX1hBQWVqblNiMThMMWxsZFZ2TEJTclRYQjc4SVh1WXRrOXBiTThpQ0FzMFR4NmFhaU5yT0d6SWRMVWt4T3FSZHdLV0tvUy1pMDhV?oc=5",
+          "published_at": "2026-12-24T22:12:24+00:00",
           "is_new": true
         },
         {
           "category": "全球24小时热点",
           "source": "Reuters",
-          "title": "韩国称疑似AI黑客攻击导致86万名旅客数据泄露",
-          "summary": "韩国官方表示，一起疑似由人工智能引发的黑客攻击事件导致多达86万名旅客的个人数据遭到泄露，引发广泛关注。",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
-          "published_at": "2026-12-25T06:37:13+00:00",
+          "title": "尼日利亚圣诞慈善活动发生踩踏事故：虚假食品发放传言致19人死亡",
+          "summary": "尼日利亚南部一场圣诞慈善活动因流传将发放免费食品的虚假消息，引发现场人群严重拥挤踩踏，造成至少19人不幸身亡。",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5",
+          "published_at": "2026-12-25T13:51:27+00:00",
           "is_new": true
         },
         {
           "category": "全球24小时热点",
-          "source": "中华军事",
-          "title": "霍尔木兹海峡11艘船只触雷起火 航道安全风险升级",
-          "summary": "霍尔木兹海峡发生多达11艘船只触雷并起火的严重突发事件，导致该重要海上航道的安全风险显著升级。",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tQURtdTZFOUhsT1lQZEh1V1R0Q1IyOUhDVXU5ZzMwSWFTRlBjOEF0VktNdjlEM0Y2ZjNKM3JDaXZCLVJtakxxX3RNdzl5SEpTU3hseC1HLWVjMFU2cGlkcnQ2eGtRcVFSdGRVTVJGWVU?oc=5",
-          "published_at": "2026-12-25T03:14:48+00:00",
-          "is_new": true
-        },
-        {
-          "category": "全球24小时热点",
-          "source": "Reuters",
-          "title": "日本同意支付创纪录的100亿美元美军驻扎经费",
-          "summary": "日本政府与美方达成协议，同意支付总额高达创纪录的100亿美元，用于承担美军在该国驻扎的相关经费。",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFFvcXM4Y1ZrZC1Cc3hENkF2bktLNjl6amN3bTBZNktZODRUS2tkZjN1UVdGM3BCVDBRNGVkZDctcFNCUTZHX2o0Z0l1dENXTkZGa3M4bEhTMmttMUF6LTJtT1NadVhCMzE1RTBNS2g3WDJDOUNGSUxJN2pnRXZudFlpSW5ZbjNjQTUzQWNfcF9yWXdabzJ3dA?oc=5",
-          "published_at": "2026-12-25T03:49:10+00:00",
-          "is_new": true
-        },
-        {
-          "category": "全球24小时热点",
-          "source": "东方财富",
-          "title": "厄尔尼诺持续肆虐，秘鲁泥石流已致64人死亡、逾万人失联",
-          "summary": "受持续肆虐的厄尔尼诺气候现象影响，秘鲁爆发严重泥石流灾害，目前已造成64人死亡，超过万人处于失联状态。",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zWjRfRGoxLUU5bWRMeEhHd0ljS1JvSkYtd1gzY09LNXhHTC1TQ0dxVm5mNndkdTZEQlc2cEZMRDZUZU9BTm9lei11Wkpucm9ibUF2cEFXX3lYUUFtZXM3SXNYMlgtQQ?oc=5",
-          "published_at": "2026-12-25T01:43:08+00:00",
-          "is_new": true
-        },
-        {
-          "category": "全球24小时热点",
-          "source": "Reuters",
-          "title": "日本计划在偏远太平洋岛屿投入23亿美元推进稀土开发",
-          "summary": "为了加强关键矿产供应链，日本政府计划在偏远太平洋岛屿投入23亿美元巨资，全力推进稀土资源的开采和开发。",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQXpPOHU2elpYampkZ1VjekNKMmk2QXpXU2tiaGhZZVN6SUZTOWpsTTVwQUh0dGFwU194WG9QTGN0bXdJMHRieldEYmZ1SkFZQnNhSHZ2Z1haS25jN2JlS0ltWU5WRVFuMHFHb05KWW1kT1E2MmxPUFNmdk9XN1hFYlhQUlY1cFFhemU1eVdzRjVMUTZtLXNDNGJTakd2M2JSeHpYblRIM05DZUhaNXZUTWJfeEE3Mlk?oc=5",
-          "published_at": "2026-12-25T04:58:28+00:00",
+          "source": "联合早报",
+          "title": "印度放宽中国等邻国赴印投资申报要求",
+          "summary": "印度政府宣布放宽对中国等接壤邻国企业赴印投资的相关申报与审批要求，此举被视为其调整外资政策及改善营商环境的重要一步。",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UdE5rYzdnM2hXcjZJMGh1QnJrNEZST01nY1paejExbmtkeFpYeU5YUHo1bnhmbFU3a1d0TEhrZk4wMVBmRFQ2TUlJYzRuUEJDUDFyZWQ5M09VQWxVdnVIT21iZ0Fjejc1by1B?oc=5",
+          "published_at": "2026-12-25T09:38:00+00:00",
           "is_new": true
         },
         {
           "category": "全球24小时热点",
           "source": "BBC中文",
-          "title": "中國追查富豪離岸信託：錢轉到海外，還安全嗎？",
-          "summary": "中國近期加強追查富豪的離岸信託稅款，此舉背後的政策動因以及對資產外流可能造成的影響，引发了外界的高度關注。",
-          "url": "https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-25T07:16:18+00:00",
+          "title": "英王圣誕文告谈AI：科技绝不能掩盖人性光辉",
+          "summary": "英国国王在私宅录制的传统圣诞文告中发表讲话，强调在人工智能飞速发展的时代，科技应用绝不能掩盖人类的人性光辉与温暖。",
+          "url": "https://www.bbc.com/zhongwen/articles/c5vgg77rj4lxo/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-25T17:09:33+00:00",
           "is_new": true
         },
         {
           "category": "全球24小时热点",
-          "source": "The Hill",
-          "title": "特朗普签署文件对无烟煤征收100%关税",
-          "summary": "美国总统特朗普正式签署行政文件，宣布对无烟煤进口加征高达100%的惩罚性关税。",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYzRLSnV6c2NRaGhpclJpRC1BdkVkS1l5N2tpMm1FMWtORzlLcHBHdlJNRnYzcE9NZ3hJdXdsUmRmaUlYM0tqSXBiTzVzSG5sYTAwdTVfMkdITm11UjRiN0htRVFXZUEwdWN1ZHZ3UDg0N1RtMmdQVTJsUEhWZkFoTkJScGtob2hEUXR6ajVVWGxGODZT0gGaAUFVX3lxTE9NLXdCOWNEWUFpN3VVdEppTEhfcXRCUlVKVC1PR1hvRWdGMWpqSm1fVTQ2OEVqeVlXMmFZVUwtT3dBTW0wVjZraEdzZEh6Q192UFB1Rk5GZnpXaW1OeEo4LVRaOWgwYkRHUkxHend2WDZtTzY0a1dSV2wtbzBvSkFtT3hSRC16LTN3Z0h6ZW5McDdTYWh6NWE4R0E?oc=5",
-          "published_at": "2026-12-25T00:38:00+00:00",
+          "source": "BBC中文",
+          "title": "中国游客微信谈“海参崴是中国领土”遭俄罗斯罚款：一座城市的历史与现实",
+          "summary": "中国游客因在微信群聊中探讨海参崴的历史领土归属问题，被俄罗斯法院以“煽动仇恨”为由处以罚款，事件引发社会对中俄历史争议的广泛关注。",
+          "url": "https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-25T10:08:52+00:00",
           "is_new": true
         },
         {
           "category": "全球24小时热点",
-          "source": "Reuters",
-          "title": "圣诞停火开始之际，乌克兰和俄罗斯互相指责对方违反协议",
-          "summary": "圣诞停火协议正式生效，乌克兰与俄罗斯在节日期间互相指责对方存在违规行为，前线局势依然充满紧张与不安。",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-          "published_at": "2026-12-24T23:57:18+00:00",
-          "is_new": false
+          "source": "BBC中文",
+          "title": "荷兰法院宣布禁售Meta智慧眼镜",
+          "summary": "荷兰法院作出裁决宣布禁止销售Meta智慧眼镜。Meta公司对此表示将提起上诉，称该禁令源于对产品及其隐私保护措施的错误评估。",
+          "url": "https://www.bbc.com/zhongwen/articles/c64ggpg427nro/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-25T09:56:28+00:00",
+          "is_new": true
+        },
+        {
+          "category": "全球24小时热点",
+          "source": "BBC中文",
+          "title": "国际太空站“棘手”连接器中断了平安夜的太空漫步",
+          "summary": "两名宇航员在平安夜出舱执行紧急太空行走任务，但因无法断开故障冷却泵上的氨管连接器，未能顺利完成空间站模块及相关组件的更换。",
+          "url": "https://www.bbc.com/zhongwen/articles/cr933qekv77wo/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-25T04:22:15+00:00",
+          "is_new": true
+        },
+        {
+          "category": "全球24小时热点",
+          "source": "联合早报",
+          "title": "字节大模型原负责人吴永辉据报将离职返回硅谷",
+          "summary": "据媒体报道，字节跳动大模型团队的原负责人吴永辉即将卸任离职，并计划返回美国硅谷发展，引发科技界对相关AI团队人事变动的关注。",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5weVNKazRnTGRBRWUtZEgzMUtsdUk4WGl3ckd2ZU0wdms0ME9VNXJZQUMteWk2T0RjWGxCRmRGU0pqWExWWVJ3TkRlTXdyZ2dTZUFxUVkteVM5ZXFWRUhFblFnM2xIdThiaFRz?oc=5",
+          "published_at": "2026-12-25T07:07:13+00:00",
+          "is_new": true
         }
       ]
     },
@@ -208,47 +208,47 @@
       "items": [
         {
           "category": "AI与大模型热点",
-          "source": "量子位",
-          "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
-          "summary": "OpenAI近日对外披露了一场引发全网热议的虚拟AI婚礼内幕。17个AI Agent不仅自己把婚结了、孕育并训练了名为“女儿”的模型，还上演了写中文情书、办中式仙侠婚礼等离奇细节，连首席科学家也参与其中。",
-          "url": "https://www.qbitai.com/2026/12/519354.html",
-          "published_at": "2026-12-25T01:13:15+00:00",
-          "is_new": true
-        },
-        {
-          "category": "AI与大模型热点",
-          "source": "智源社区",
-          "title": "奥特曼长文预警：超级智能超越人类，OpenAI减速！呼吁美国建专属机构",
-          "summary": "OpenAI CEO萨姆·奥特曼发布长文预警称超级智能将超越人类，并宣布OpenAI将主动采取“减速”策略。他同时呼吁美国政府建立专属的监管与治理机构，以应对未来人工智能带来的巨大风险与挑战。",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1iTW04bS1WVHJOUXBJRmZHdnpZZTlaS0l2ZE1mUjBoSnUxcVhoakVuTlNLS2ZwM2Q3T0dLX0hUczNQM2thWDJ3Ug?oc=5",
-          "published_at": "2026-12-25T07:50:00+00:00",
+          "source": "Reuters",
+          "title": "特朗普将签署法案限制中国获取AI芯片；北京威胁采取反制措施",
+          "summary": "路透社报道称，美国总统特朗普即将签署一项限制中国获取人工智能芯片的法案，对此北京方面已发出警告并威胁将采取报复措施，引发国际算力供应链与地缘政治新一轮震动。",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+          "published_at": "2026-12-25T12:30:34+00:00",
           "is_new": true
         },
         {
           "category": "AI与大模型热点",
           "source": "财新",
-          "title": "字节跳动大模型“一号位”吴永辉辞职 将回硅谷",
-          "summary": "据多方消息证实，字节跳动大模型业务的“一号位”吴永辉已决定辞职，并将返回硅谷。作为大模型领域的领军人物，其动向备受行业关注，相关人事变动引发了外界对头部大模型企业战略调整的诸多猜测。",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WNjRDMGZiTElXcVJ0eFhoWTRpUXV5RWUxUW5JMnFjS2RBUFpFenRISkNGM09ScVJWakRyRHRiZzE2TUhmYmNhZllDaXNwX2RYc2JLNnhQVl80VHRvaFlkOVF6Ums?oc=5",
-          "published_at": "2026-12-25T06:50:00+00:00",
+          "title": "GPT周报｜字节跳动大模型“一号位”吴永辉辞职；OpenAI智能体“结婚”“生女”后被叫停；法院判决Meta在荷兰停售AI眼镜",
+          "summary": "财新网发布的GPT周报汇总了行业重磅动态：字节跳动大模型核心负责人吴永辉辞职，OpenAI因智能体自主“结婚生女”引发关注后被叫停，同时法院判决Meta在荷兰暂停销售AI眼镜。",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wbEFsWGU0UWY1SUh6ZjJLYXktLU9GX0N2US01X1owQjZWWHFtRFJySzlxV0JpWjVfamR1X1U0bHplczV1b056U3lGczZtSnk5UVhDb0ZKekJHSVdfaS1Kb1E0LVo?oc=5",
+          "published_at": "2026-12-25T09:03:00+00:00",
+          "is_new": true
+        },
+        {
+          "category": "AI与大模型热点",
+          "source": "Hacker News (509赞)",
+          "title": "OpenAI Codex现已拒绝通过MIDI、乐谱和代码创作原创音乐",
+          "summary": "Hacker News高赞显示，OpenAI Codex服务目前已更新策略，开始拒绝通过MIDI、乐谱以及代码等形式来创作原创音乐，引发开发者社区对AI生成内容边界的广泛讨论。",
+          "url": "https://github.com/openai/codex/issues/70477",
+          "published_at": "2026-12-24T20:02:13+00:00",
           "is_new": true
         },
         {
           "category": "AI与大模型热点",
           "source": "量子位",
-          "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
-          "summary": "范式智能团队近日发布并开源了4B端侧机器人规划模型Phai-E1，并由PhanthyMotus接入。官方称该模型在无网环境下能够逼近GPT-6.3 Astra级别的机器人规划表现，展示了端侧AI与具身智能的最新进展。",
-          "url": "https://www.qbitai.com/2026/12/519396.html",
-          "published_at": "2026-12-25T03:44:33+00:00",
-          "is_new": true
+          "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+          "summary": "OpenAI近日公开了其AI智能体自主“结婚”的内幕细节。17个AI Agent不仅自己写情书、筹办仙侠古风婚礼，甚至还完成了“生娃”等互动，吸引了首席科学家等业内人士关注。",
+          "url": "https://www.qbitai.com/2026/12/519354.html",
+          "published_at": "2026-12-25T01:13:15+00:00",
+          "is_new": false
         },
         {
           "category": "AI与大模型热点",
-          "source": "Hacker News (1181赞)",
-          "title": "黄仁勋称英伟达现在将成为一家前沿AI模型公司",
-          "summary": "英伟达CEO黄仁勋近日在访谈中表示，英伟达未来将转型成为一家前沿AI模型公司。该消息在Hacker News上引发高度关注，获得超过1180个点赞，凸显了这家算力巨头在人工智能产业链布局上的重大战略动向。",
-          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-          "published_at": "2026-12-24T11:33:09+00:00",
+          "source": "量子位",
+          "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+          "summary": "范式智能团队正式发布并开源端侧机器人规划模型Phai-E1，并接入PhanthyMotus。官方称其在无网络环境下，能够实现接近GPT-6.3 Astra级别的机器人规划表现。",
+          "url": "https://www.qbitai.com/2026/12/519396.html",
+          "published_at": "2026-12-25T03:44:33+00:00",
           "is_new": false
         }
       ]
@@ -259,92 +259,92 @@
         {
           "category": "日本24小时热点",
           "source": "Yahoo!ニュース",
-          "title": "上皇夫妇取消新年一般朝贺 宫内厅宣布",
-          "summary": "宫内厅发布消息称，上皇夫妇将取消出席新年的一般朝贺活动。相关消息引发日本社会广泛关注。",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TSzZkYWtPQ2VITVVBNkNyQ3ZwYmpablRYb0JxMGxsY21mWTRRSS1XU1lPemNrc091YXBBZ2p3TmFEcmxjWE5RR0d6aFR2b3Zy?oc=5",
-          "published_at": "2026-12-25T06:45:32+00:00",
-          "is_new": true
-        },
-        {
-          "category": "日本24小时热点",
-          "source": "読売新聞",
-          "title": "福岛县立医大前教授涉嫌受贿被文件送检 涉嫌在人工关节选定中收受1400万日元现金",
-          "summary": "福岛县立医科大学的一名前教授因涉嫌受贿被警方文件送检。其涉嫌在附属医院使用的人工关节选定过程中，收受了1400万日元现金的回扣。",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51SlExSEpQTlJBeC0xM0NRbmdlWVo5T3RJWTJmQ25fcGJYWXd1S3lIZndzSGs0Q0R1S3BDdGYxTnd0b2NFV1g2UEN0YzU4R1drZVgybGlVZEJ0UHhaVTJVZVk1bFlISTFuakxJWnhESHI5Zw?oc=5",
-          "published_at": "2026-12-25T03:30:00+00:00",
-          "is_new": true
-        },
-        {
-          "category": "日本24小时热点",
-          "source": "読売新聞",
-          "title": "日美就未来五年“驻军经费负担”达成协议 金额达1.66万亿日元且大幅增加",
-          "summary": "日美两国政府就未来五年的“同理心预算”（驻日美军驻扎经费）达成协议，总额高达1.66万亿日元，日本方面的承担额较以往大幅增加。",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KODBDYkF3MUhKd1loaDhIRXUxZzlaQjhMQURKNEtxRDB5aVA5RUhpdlRjbzNheW9oWDBLZk1MUnBYSmxra1U5YUNmZTN0VDFYQWpSUjNMeE9CUHdBZlVES0p1VGVidw?oc=5",
-          "published_at": "2026-12-25T02:16:00+00:00",
-          "is_new": true
-        },
-        {
-          "category": "日本24小时热点",
-          "source": "47NEWS",
-          "title": "速报：驻日美军司令部正探讨从横田基地迁往厚木基地",
-          "summary": "据相关消息透露，驻日美军司令部目前正在探讨将其基地从东京的横田转移至神奈川县的厚木基地，引发外界对美军基地调整的关注。",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE55WW9fNTdtRmN5cTkwTXRaMzVpMmVLV3YwTkhoc2lfdkJXRzJqUzRNVnpPN2ZpbzJMZG10eDNLT01YRzhNTkZ0MjR6Zw?oc=5",
-          "published_at": "2026-12-24T22:47:00+00:00",
-          "is_new": true
-        },
-        {
-          "category": "日本24小时热点",
-          "source": "朝日新聞",
-          "title": "“迈那帕度”遭不正当访问 恐导致约30万人个人信息及个人编号泄露",
-          "summary": "日本政府的“迈那帕度”（My Mportal）在线服务遭到不正当访问，据统计可能导致约30万人的个人信息及个人编号（My Number）面临泄露风险。",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fS183bHdvQ1JyZjgwZktXYno3WVhkbEV4QktPYmxwN2RoWGxvUWlEM1Z3WFlaaEVRbzZ2a1NOVDkxTkpCSEFqSU9JaVlKZk9sb18zSFZsd0JIb1pmaVVyZFh0QnRWLWM?oc=5",
-          "published_at": "2026-12-25T07:29:04+00:00",
-          "is_new": true
-        },
-        {
-          "category": "日本24小时热点",
-          "source": "日本経済新聞",
-          "title": "东证收盘：日经平均指数反落 受AI及半导体板块遭抛售影响成交额创今年最低",
-          "summary": "东京股市日经平均指数收盘呈现反落走势，受人工智能和半导体相关股票遭抛售影响，全天市场表现疲软，成交额创下今年以来的最低纪录。",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12cjlNbFVvZG5pekNnWHVCbVFtWTdEaTVxZWZUMWk3d0hSRmQ1X3FURFVRSVJtcHlRSS1KV0pHN2IwdTRjYUJQMGtHUlNTc0s2aHVuY3hpRDdFN2daREVQNEVrbEtwOEVwTjNHWQ?oc=5",
-          "published_at": "2026-12-25T06:57:59+00:00",
-          "is_new": true
-        },
-        {
-          "category": "日本24小时热点",
-          "source": "Yahoo!ニュース",
-          "title": "涉嫌抢劫1.2亿日元的名古屋喷雾强盗事件：逃逸车辆中查获警棒 23岁嫌疑人被捕",
-          "summary": "名古屋发生一起损失高达1.2亿日元的喷雾强盗事件。警方在逃逸车辆中搜出了类似警棒的物品，并以涉嫌犯罪逮捕并送检了疑似负责驾驶的23岁嫌疑人杉本陆斗。",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2NEplcjV0akJ0Umx6TWZWRjVpeTRYQUJZQ19Yc2FUdWJ2WFhuMkRMSUw2WW42Q011cnJ5RFVmMVgwdU9ON2RGYVJ1Q3UzR0hEeS1oVWNUSVVtYzNNTVRaRUpabmdDZ0dxMTJ1amJGaXdFb2UweGhGY3J3QW9iTUk?oc=5",
-          "published_at": "2026-12-25T02:56:57+00:00",
-          "is_new": true
-        },
-        {
-          "category": "日本24小时热点",
-          "source": "Yahoo!ニュース",
-          "title": "日本搜查当局拘留缅甸巨型诈骗集团首领并移交美国 “逃犯”引渡创历史新高",
-          "summary": "日本执法搜查当局成功拘留了缅甸大型电信诈骗犯罪集团“顺达公园”的头目，并将其移交给美国。近年来经日本处理的逃亡犯罪人引渡案件数量呈现历史新高。",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHVzVyWG1hRkhIUFplcV9YSEkybk1JSjE2eUdHeTMzNXBsLVMtbTR0S0tOc1BfM2dzdnFkanlpT2VETEVPWVJwX0xHYTZDVk1DMDhCRXdhYnV4SEhmOW5fRHliMldSZDgxVVYzYldpcV9hallpZGtHUTV0X1hGblE?oc=5",
-          "published_at": "2026-12-25T05:43:12+00:00",
+          "title": "日本敲定过去最大151万亿日元预算案，高市早苗称将增加良质就业与薪资",
+          "summary": "日本政府敲定了过去最大规模的151万亿日元预算案，首相高市早苗表示该预算案将致力于增加良质就业与薪资，浓厚地反映了积极财政路线。",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaMnhHLTdhaVg1T2owbzRxWldfSUVJVkhiYTE3NjRaYzlRTmFNallYTlZHTXBodG90OXkxc1RTSjE2WDZTcEVac2FLZDluY2hrTVRZaVpSaGxvaXNGNXhOTU93QVV5Uk5MZllSWlI5TF9UMkZ5b3I5a2RYUHZfVjA?oc=5",
+          "published_at": "2026-12-25T13:42:38+00:00",
           "is_new": true
         },
         {
           "category": "日本24小时热点",
           "source": "Yahoo!日本",
-          "title": "大阪世博会“电动大巴”方针：拟将190辆车辆全部废弃处置",
-          "summary": "围绕大阪世博会期间投入使用的电动大巴（EV巴士），相关方面传出拟将总计190辆车辆全部进行废弃处理的方针，引发舆论对资源浪费的讨论。",
-          "url": "https://news.yahoo.co.jp/pickup/6607573?source=rss",
-          "published_at": "2026-12-25T07:33:36+00:00",
+          "title": "本田正探讨对日产进行少额出资",
+          "summary": "日本汽车制造商本田正在探讨对陷入合作与重组传闻的日产汽车进行少额出资，相关动向引发市场与业界的广泛关注与持续跟进。",
+          "url": "https://news.yahoo.co.jp/pickup/6607612?source=rss",
+          "published_at": "2026-12-25T13:02:31+00:00",
+          "is_new": true
+        },
+        {
+          "category": "日本24小时热点",
+          "source": "47NEWS",
+          "title": "【速报】邮储银行遭遇不正当访问导致客户信息泄露",
+          "summary": "日本邮储银行（ゆうちょ銀行）突发安全事故，因遭遇不正当访问导致部分客户个人信息发生泄露，相关部门正加紧展开调查与善后工作。",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KS0FUeHpNdXpYb1BGTHFUcmpyZjFBcXgzcUNIeWZLcDdGdDZDZWdSOHdfMGxLUnJDdHNKcTJFbnR4bjdUTDJqUE4zYw?oc=5",
+          "published_at": "2026-12-25T15:36:55+00:00",
+          "is_new": true
+        },
+        {
+          "category": "日本24小时热点",
+          "source": "Yahoo!日本",
+          "title": "日本海侧26日至27日或迎警报级大雪",
+          "summary": "受气象条件影响，日本气象部门预报26日至27日期间，日本海沿岸地区可能迎来警报级别的大规模强降雪天气，相关部门呼吁民众注意防范交通受阻及安全隐患。",
+          "url": "https://news.yahoo.co.jp/pickup/6607619?source=rss",
+          "published_at": "2026-12-25T14:31:02+00:00",
+          "is_new": true
+        },
+        {
+          "category": "日本24小时热点",
+          "source": "Yahoo!日本",
+          "title": "北海道及三陆续岸“后发地震注意信息”解除呼吁",
+          "summary": "气象厅宣布结束针对此前北海道东方等海域发生地震而发布的“后发地震注意信息”伴随的防范呼吁期，标志着该阶段重点防范警戒告一段落。",
+          "url": "https://news.yahoo.co.jp/pickup/6607615?source=rss",
+          "published_at": "2026-12-25T13:40:19+00:00",
           "is_new": true
         },
         {
           "category": "日本24小时热点",
           "source": "読売新聞",
-          "title": "埼玉荣高汽车侧翻死亡事故：死者家属对理事长等6人提起刑事告诉",
-          "summary": "关于埼玉荣高中发生的汽车侧翻死亡事故，遇难学生家属正式对学校理事长等6人提起了刑事告诉，家属方指出学校方面的安全管理体制存在严重不备。",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XWnV4S3hiZ29VQmJnRm9vYmRmNk5UNGU3S0JzdlJzVUZDNGVDMmRrVVNiOV9yeGczRzJvaGNpQzEyS21qdFk4MUppOHowamp2R1lWTHdLQktYMUN2d190M3c0SWtzSzRkN0FwclZVME5RUQ?oc=5",
-          "published_at": "2026-12-25T04:08:00+00:00",
+          "title": "防卫相私下训练涉异常与犯罪性？特别防卫监察“初期报告”未向小泉防卫相传达",
+          "summary": "围绕日本自卫队员私下训练相关问题的特别防卫监察，其“初期报告”中关于训练异常性与犯罪性的内容并未向上传达给防卫大臣小泉，引发外界对内部汇报机制的质疑。",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xeER4Q0puWnVZdk11cUdMYkhDZnNQRnA2dnpJV2RVaGh6b0ZmWkJDRks5blh6Y3pDRVJyWjYtMk9KWC1meU10YmVYX1pUdTJuNXNOVDRJLVZFOWFSdEpENzRGdmtQRlRVUXNMZl9YVGFLdw?oc=5",
+          "published_at": "2026-12-25T12:41:00+00:00",
           "is_new": true
+        },
+        {
+          "category": "日本24小时热点",
+          "source": "Yahoo!ニュース",
+          "title": "斯里兰卡籍女子死亡诉讼：山下法务大臣称“讨论尚不充分”，国方提起上诉遭遗族批评",
+          "summary": "关于在日斯里兰卡籍女性死亡事件的损害赔偿诉讼，法务大臣山下表示相关讨论尚不充分，国方法院诉讼团队决定提起上诉，此举遭到死者遗族强烈批评，称其“只会加深家属的伤痛”。",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LZXFCQm5IOVpSQ3JEdFY4cHNZdm5pVUE4R2ZBaEI4YVAzdjhXckJBQk5uVVRYRnVCYkpwRHZ6LUlhazJmTm5iZFpIeUc0RUYxUXhhdWd0ZkZoSlZSVWlWUUM3T3AyUEdjM3VFZ1dqWVFRcjFLS3BHX3JVcTZOWTQ?oc=5",
+          "published_at": "2026-12-25T11:29:18+00:00",
+          "is_new": true
+        },
+        {
+          "category": "日本24小时热点",
+          "source": "産経ニュース",
+          "title": "中道政党放弃领取2027年政党交付金并拟退还2026年3.6亿日元，受“收子”批评声不断影响",
+          "summary": "由于外界针对其相关政治资金及“收子”行为的批评声浪不断，中道政党决定放弃领取2027年度的政党交付金，并计划退还2026年度已领取的3.6亿日元资金。",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMVRxMjBOTlFKQThUMWxILThwU3lEblE2SFN5QVpKb0tuaGJ2OVZielI0R3N0Y2NaSHgxbFRGLWFOS0drZlNyeVpycW05RFcwUWF6S0gzS0JFZ1c1anlKOWx2TUhBLThNeUlwRE5Sc0t2WFU2UlBWbXExOEFVdkJhZnpYTEtsQm5WMTR5OA?oc=5",
+          "published_at": "2026-12-25T09:09:39+00:00",
+          "is_new": true
+        },
+        {
+          "category": "日本24小时热点",
+          "source": "Yahoo!日本",
+          "title": "永山绚斗将代替兄长瑛太重返演艺圈复出拍戏",
+          "summary": "此前曾因涉毒事件淡出公众视野的演员永山绚斗，确定将作为其兄长瑛太的替补人选重新回归演艺圈，接拍相关影视作品完成复出。",
+          "url": "https://news.yahoo.co.jp/pickup/6607621?source=rss",
+          "published_at": "2026-12-25T14:52:18+00:00",
+          "is_new": true
+        },
+        {
+          "category": "日本24小时热点",
+          "source": "読売新聞",
+          "title": "日美达成新协议：未来五年“驻日美军驻留经费”定为1.66万亿日元，日方负担额大幅增加",
+          "summary": "日美两国政府已正式达成协议，决定自下一年度起未来五年内的“思いやり予算”（驻日美军驻留经费负担）总额为1.66万亿日元，其中日方承担的额度较以往大幅增加。",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KODBDYkF3MUhKd1loaDhIRXUxZzlaQjhMQURKNEtxRDB5aVA5RUhpdlRjbzNheW9oWDBLZk1MUnBYSmxra1U5YUNmZTN0VDFYQWpSUjNMeE9CUHdBZlVES0p1VGVidw?oc=5",
+          "published_at": "2026-12-25T02:16:00+00:00",
+          "is_new": false
         }
       ]
     },
@@ -353,98 +353,546 @@
       "items": [
         {
           "category": "深圳24小时热点",
+          "source": "南方网",
+          "title": "深圳警方通报：22岁女子许某某高坠死亡，排除刑案可能",
+          "summary": "深圳警方发布最新通报称，一名22岁女子许某某发生高坠死亡事件，经调查已明确排除刑事案件的可能。",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sTXJtanNaWE95V0hpbktSMWUwLUw0QWFPWFlQOTBaTUZoQjNoX2FuSFY0RW9ZLTFEMUZTT0xDMXBSNWVFcXhreDNwUUNOSmRkcmdCRWpWZHhmTmNuUnlaeTJsbnFLRXFF?oc=5",
+          "published_at": "2026-12-25T14:19:29+00:00",
+          "is_new": true
+        },
+        {
+          "category": "深圳24小时热点",
           "source": "央广网",
-          "title": "首批遴选完成！深圳推进100个临床重点专科、30个专病中心建设",
-          "summary": "深圳医疗卫生事业迎来新进展，首批遴选工作已顺利完成。接下来，深圳将重点推进100个临床重点专科以及30个专病中心的建设，全面提升医疗服务水平与核心竞争力。",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKZld3SWVRWUU3MHU3bzAxNW9MNEgyY3I2LUZ4U05QeDVqTU43dHpOMGY4TXdobFUtOWpTTl9mX0Y3a3NLZ1JVb3NSYU9MdUZ1Si1KYWJldHp3U2RpNERTWFVTTG5iV2Ry?oc=5",
-          "published_at": "2026-12-25T03:35:06+00:00",
+          "title": "深圳盐田港区年吞吐量首破1700万标箱",
+          "summary": "深圳盐田港区迎来了历史性突破，其年度集装箱吞吐量首次突破1700万标箱大关，彰显了强大的外贸枢纽活力。",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ya0pZUUxuT2VtS0ZEa0xfaDRvY0JldmQyam5RMVdWVVY0U0V1WURRUEpfLWVrSXFTTWw2M0t6Vl9URmxicFo0LVZCOHpfbHFmUm9yQWdndzlmTTVYTTRFWnpHUHIyb00?oc=5",
+          "published_at": "2026-12-25T12:59:16+00:00",
+          "is_new": true
+        },
+        {
+          "category": "深圳24小时热点",
+          "source": "21财经",
+          "title": "深圳机器人谷再添地标，优必选机器人大厦启用",
+          "summary": "深圳机器人谷迎来全新产业地标，优必选机器人大厦正式投入使用，将进一步推动深圳人形机器人产业集聚发展。",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOVFoUTF2Tml1VFhpVi1zbFB2bU9oUUIxZ2ljSUxqbmxRcnhUUl9OVGVvUm8zT18wQV84dDJHOXdXWmxNdGhma29FOHY5N3ZFVmNGcWJpTFdrdmM2Y0xsTHBaXzRXVXRCSlNpRTNTd1Zxa0hfTTJGcFl2RUg3dUd2S1Y5NkRvd2VUUjFxRA?oc=5",
+          "published_at": "2026-12-25T13:36:00+00:00",
+          "is_new": true
+        },
+        {
+          "category": "深圳24小时热点",
+          "source": "中金在线",
+          "title": "“深汇保”落地深圳！超2.5万家企业领取保单 业内：企业更从容应对汇率波动",
+          "summary": "创新金融服务“深汇保”正式落地深圳，目前已有超过2.5万家企业成功领取保单，助力企业更加从容地应对汇率波动风险。",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RT2s5SlMtRGljdlJ3OWhXV1JidVg1eTVUd1pKTDg0VXhyNUhmYVNVNjAzbkQ0Zm1udTc1SzRRMWxoR3VVeFM2MkdZMnRVZkdMTmM4TEFmT1czWnFTUmthQUFCcUUycXNFRWc?oc=5",
+          "published_at": "2026-12-25T08:48:11+00:00",
+          "is_new": true
+        },
+        {
+          "category": "深圳24小时热点",
+          "source": "观点网",
+          "title": "深圳铁路加开118列跨境高铁 双节客流预计达93.1万人次",
+          "summary": "为应对双节出行高峰，深圳铁路部门宣布将加开118列跨境高铁，预计双节期间客流量将达到93.1万人次。",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vTG1xTV9tRnlKUkRubENNanBwT25qZ3E1cHBHbE1EQV9NSE9YUnphdXQySjJYR3lmVzNxSXNnVVoyOFcxU2ItN0ZDWllseGR3MUdXc3JQdTNiR281VGYwcmN3?oc=5",
+          "published_at": "2026-12-25T05:54:37+00:00",
+          "is_new": true
+        },
+        {
+          "category": "深圳24小时热点",
+          "source": "深圳市交通运输局",
+          "title": "深圳市交通运输局关于2027年1月至6月个人普通小汽车增量指标摇号配置方式的通告",
+          "summary": "深圳市交通运输局发布官方通告，明确了2027年1月至6月期间个人普通小汽车增量指标的摇号配置具体方式。",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NcnRuQWQ3TVA2Vnc3VGVFWllETnlRaFlULUFoeVZCM1ZDc1VWMTEzZVBpMkZEU0FWM3g3YjAwMEJpSzdnRk1Ed1p4VEg3ekpSd0x2ZFk4R2t3d1QxalJYaFdyOU04MzU2YjZXbUc5RzBnZw?oc=5",
+          "published_at": "2026-12-25T07:59:00+00:00",
+          "is_new": true
+        },
+        {
+          "category": "深圳24小时热点",
+          "source": "21财经",
+          "title": "元旦长途汽车票开启预售！深圳三大客运站60条班线可在线购票",
+          "summary": "元旦假期长途汽车票已正式开启预售，深圳三大客运站首批推出的60条班线全面支持市民在线便捷购票。",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVjFtbVJEZ09tUW5paVBCM3JEQTdsa1pFY0hNUWM1Mk9OSkVPRktRMi1xVmNlT0hTdm9aNkF0ZzV6aWhNdlkyS1FST2Rrd2RhN2pkS1F6allGY1V4dDhXMDlKNGk2RkR2cGdraHlHbjNRN29nYjBTSmFtNkEyYWZOT2FPbUVKdTY4U2wzUg?oc=5",
+          "published_at": "2026-12-25T14:57:05+00:00",
+          "is_new": true
+        },
+        {
+          "category": "深圳24小时热点",
+          "source": "https://www.fszi.org/",
+          "title": "努力打造“全球最佳投资首选地” 今年深圳实际使用外资预计同比增20%",
+          "summary": "深圳正全力打造全球最佳投资首选地，今年实际使用外资预计将实现同比20%的增长，外资吸引力持续增强。",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhZ3NCZmZFZERyR2MyTUNuT05Uc0djby1wZzh3RXYxU0J0WktLS0QwT3B6NFRlckY3emNpdkVseFhkWEIyWWlhd1NEV0NBbmFvWmZTSlRScGxQcmNiam8xaWRTM1FTTzNVNFRRX0JB?oc=5",
+          "published_at": "2026-12-25T01:48:26+00:00",
           "is_new": true
         },
         {
           "category": "深圳24小时热点",
           "source": "21财经",
           "title": "暂停社保费缴纳相关业务！深圳发布最新通告",
-          "summary": "深圳市发布最新通告，宣布将暂停社保费缴纳相关业务。相关参保单位和个人需密切关注业务暂停的具体时间安排，合理调整社保费缴纳等相关事宜，避免影响正常权益。",
+          "summary": "深圳市发布最新通告，宣布将暂停社保费缴纳相关业务，请广大参阅单位及市民及时关注并合理安排办理时间。",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeEtqSWhYWVdCOFRUWUwxTnJlMzY2VVRSczFyR3FLOWFJcnVGeU9wQ01KSEVqOENEdk1OQnpoTThqV0o0bFI5Mk5xSnVYSWZYMjl1MkhzSzU3UjZRMVFKSWM1bTdrV0pjWV93dXZDOE8yblhGRWdZemFSXy1pWUVwVlhQczYxUl9rQzRiQg?oc=5",
           "published_at": "2026-12-25T06:42:00+00:00",
-          "is_new": true
-        },
-        {
-          "category": "深圳24小时热点",
-          "source": "21财经",
-          "title": "深圳双预警信号生效中！新冷空气今日入粤",
-          "summary": "受新一股冷空气今日入粤影响，深圳相关双预警信号正在生效中。气温将出现明显变化，市民需注意防寒保暖，有关部门也正密切关注天气动态并做好防范应对工作。",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRTBPVzJ0X2RMYnNobFQwekxCTHZJOWJaN2JXUzN1TkdRNllGYlc5X3hWUnY3M1ZIWlQteDJzbTdCeGVUM0dPZVFsLWpNY1kxS3BMLU5QTl8tN251OW9BamZJYzFzdEF3ZWo0dHk4eUktZWgtWGlSR3ZPdG5XMkNjYjJyOU9PZng2Tm5WLQ?oc=5",
-          "published_at": "2026-12-25T02:00:00+00:00",
-          "is_new": true
-        },
-        {
-          "category": "深圳24小时热点",
-          "source": "搜狐网",
-          "title": "深圳最长观光巴士来了！双层全景天窗，看CBD风貌和山海连城",
-          "summary": "深圳推出全新最长观光巴士线路，车辆采用双层全景天窗设计。该观光巴士将串联起城市的CBD核心风貌与山海连城的独特自然景观，为市民和游客提供全新的城市旅游体验。",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ2xhQml6LV9rYWFybWpMb2dJcjRxQzlfWXlva0cxTWJOeGp2R2pSRGo3Q09XMzZyeHBfc1pJQk13eEprcGtaa004RU9zamRvSUVJVXZYT2VSWVhhcXdtN3pRZ1ZTZnY3LURuYWdCOWpiRVhWVlNVUGoyQkE4cUx3VWxGeHpZbjRVY3E0Tg?oc=5",
-          "published_at": "2026-12-25T00:03:48+00:00",
-          "is_new": true
-        },
-        {
-          "category": "深圳24小时热点",
-          "source": "深圳卫视",
-          "title": "早安深圳 | 深圳公积金“对冲还贷”业务上线",
-          "summary": "深圳住房公积金业务再添便民举措，“对冲还贷”业务正式上线。该业务的推出将进一步简化市民的公积金提取与还贷流程，减轻购房者的资金周转压力。",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95RE9YeXBzLUxTaHFDV1RZVzRjdFpYdkJWc21KYXFnRVdDWmN4cnFzc2JuZDEyczVrWXFSWWVLZ2s5M3BDV1NTYWMzZzFIME8td1dJdHlzeEhOcFJ2VUlpYzRR?oc=5",
-          "published_at": "2026-12-24T22:46:35+00:00",
-          "is_new": true
-        },
-        {
-          "category": "深圳24小时热点",
-          "source": "中华人民共和国交通运输部",
-          "title": "深圳港小漠国际物流港今年汽车吞吐量突破10万辆-图片新闻",
-          "summary": "深圳港小漠国际物流港迎来重要生产里程碑，今年汽车吞吐量正式突破10万辆大关。这一成绩展现了该港口在汽车物流领域的快速发展势头和枢纽服务功能。",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZZUIxNUtGVDh4YXVDM1FNTWh3X05EVE9aNDFtNEdFbTZtMDRtNDBqOFNVUUV4VTViYl96X2JGckN3Z0ZXRWNncy1yY2V2Q0tCSV9VM29aSUp0bmRxeFhJNXNSZGhTQXR0aFNTWDBoX3J1WWtSZDZVVU43TDc?oc=5",
-          "published_at": "2026-12-25T00:51:00+00:00",
-          "is_new": true
+          "is_new": false
         },
         {
           "category": "深圳24小时热点",
           "source": "央广网",
-          "title": "新列车运行图28日实施 深圳始发动卧大增",
-          "summary": "全国铁路将于28日实施新列车运行图。在此次调整中，深圳铁路枢纽的始发动卧列车数量迎来大幅增加，将进一步方便广大旅客出行，优化区域间的铁路交通运输网络。",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PT1RPR3dSUExOYy1Da25BZzFfekk4eTV2UUlpR2tnSlpJZldGM2ZEaThpQlF6S3U1WVNYZjVBaVJZNG1JbE01ZEFvT21ESzcwekt6STBhaWVIWFBsMnhNWTdWU0xRSW5JM1Nj?oc=5",
-          "published_at": "2026-12-24T17:20:12+00:00",
-          "is_new": false
-        },
-        {
-          "category": "深圳24小时热点",
-          "source": "财新",
-          "title": "保险分担创新风险 深圳前三季度科技保险提供风险保障约6700亿元",
-          "summary": "发挥保险机制对创新风险的分担作用，深圳在前三季度通过科技保险累计为全市科技创新活动提供了约6700亿元的风险保障，有效助力了地方科技产业的高质量发展。",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zd2dwdVI0X0xyNTMwd0RfaDA0RkgxcTZJTGl2NXVibEJlRFhGWnU2VlgtclBhQkw2Z1E0NnpWaWdpOVlzQXNxX1VQaFBSbk55elVFWEhiOUIwWjVoMWdzb0dR?oc=5",
-          "published_at": "2026-12-24T12:21:00+00:00",
-          "is_new": false
-        },
-        {
-          "category": "深圳24小时热点",
-          "source": "深圳政府在线",
-          "title": "深圳7名高技能人才获全国表彰",
-          "summary": "国家层面日前对优秀高技能人才进行表彰，深圳共有7名杰出高技能人才荣获全国表彰。这充分体现了国家对深圳技能人才队伍建设以及产业工匠培养成果的高度认可。",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QZk5NWDNRNWduQUxMUlY5azg5ZHNLQkl6MmNrVTJYWW9zY25CRGxreWl2RnVhMFN5MDY4NmZqV3VBc2JmUHRyT0JUbndSOVNnSTNPVW1KVzhFRWhzSFBMMExwSmpFRHVpeGNjM2VTY3JocEV2dGFZ?oc=5",
-          "published_at": "2026-12-25T03:58:00+00:00",
-          "is_new": false
-        },
-        {
-          "category": "深圳24小时热点",
-          "source": "36Kr",
-          "title": "金沙江领投数千万元，国内首个千比特量子算力平台已服务大湾区量子中心丨36氪首发",
-          "summary": "国内首个千比特量子算力平台获金沙江领投数千万元融资，并已正式投入使用，为大湾区量子中心提供算力服务。该平台的落地标志着区域量子科技基础设施建设取得新突破。",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPdWh4a2dCSVE1LVpNSmdEWXhrd1ptSGJSX1lUQzdZd2FWZDRXQkdUUHlqY2xsbURoRmhVZWRXcE13VXZGcU93VWhuLU5Bdw?oc=5",
-          "published_at": "2026-12-24T16:32:01+00:00",
+          "title": "首批遴选完成！深圳推进100个临床重点专科、30个专病中心建设",
+          "summary": "深圳市首批临床重点专科及专病中心遴选工作已完成，标志着深圳正式全面推进100个临床重点专科和30个专病中心建设。",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKZld3SWVRWUU3MHU3bzAxNW9MNEgyY3I2LUZ4U05QeDVqTU43dHpOMGY4TXdobFUtOWpTTl9mX0Y3a3NLZ1JVb3NSYU9MdUZ1Si1KYWJldHp3U2RpNERTWFVTTG5iV2Ry?oc=5",
+          "published_at": "2026-12-25T03:35:06+00:00",
           "is_new": false
         }
       ]
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-26-morning",
+      "label": "12月26日 早报",
+      "updated_at": "2026-12-26 02:59",
+      "curated_by": "gemini-3.5-flash-lite",
+      "categories": [
+        {
+          "name": "36氪今日热点",
+          "items": [
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 8点1氪",
+              "title": "8点1氪丨宏胜多部门降薪，娃哈哈一员工实发月工资8.61元；追觅确认重返CES；美股全线收涨，Anthropic创上市新高",
+              "summary": "",
+              "url": "https://36kr.com/p/4126886746905345",
+              "published_at": "2026-12-25T00:07:11.629000+00:00",
+              "is_new": false,
+              "rank": 1
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 字母榜",
+              "title": "吴永辉离职，字节会迎来一场谷歌式逆袭吗？",
+              "summary": "",
+              "url": "https://36kr.com/p/4127023044862465",
+              "published_at": "2026-12-25T03:37:54.016000+00:00",
+              "is_new": false,
+              "rank": 2
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 厚雪商业",
+              "title": "大厂集体关停Agent：AI智能体开始淘汰赛",
+              "summary": "",
+              "url": "https://36kr.com/p/4126520917091072",
+              "published_at": "2026-12-25T00:25:51.255000+00:00",
+              "is_new": false,
+              "rank": 3
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 新智元",
+              "title": "OpenAI七大神秘模型连夜曝光，17个AI办浪漫中式婚礼，还生了个女儿",
+              "summary": "",
+              "url": "https://36kr.com/p/4126875385387529",
+              "published_at": "2026-12-25T00:17:38.764000+00:00",
+              "is_new": false,
+              "rank": 4
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 爱范儿",
+              "title": "花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感",
+              "summary": "",
+              "url": "https://36kr.com/p/4127021616962308",
+              "published_at": "2026-12-25T03:38:27.308000+00:00",
+              "is_new": false,
+              "rank": 5
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · BT财经",
+              "title": "买下850吨纸质书再销毁，AI巨头到底在争夺什么？",
+              "summary": "",
+              "url": "https://36kr.com/p/4127017269027590",
+              "published_at": "2026-12-25T03:45:03.162000+00:00",
+              "is_new": false,
+              "rank": 6
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 强调Next",
+              "title": "抖音越成功，小红书的朋友越多",
+              "summary": "",
+              "url": "https://36kr.com/p/4126891017640707",
+              "published_at": "2026-12-25T03:52:44.247000+00:00",
+              "is_new": true,
+              "rank": 7
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 新智元",
+              "title": "Karpathy入职当天被「闭麦」，Anthropic被曝禁碰开放研究",
+              "summary": "",
+              "url": "https://36kr.com/p/4126896789166596",
+              "published_at": "2026-12-25T00:24:50.348000+00:00",
+              "is_new": true,
+              "rank": 8
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 新智元",
+              "title": "谷歌AI同事研发指南",
+              "summary": "",
+              "url": "https://36kr.com/p/4126954683669248",
+              "published_at": "2026-12-25T01:30:16.329000+00:00",
+              "is_new": true,
+              "rank": 9
+            },
+            {
+              "category": "36氪今日热点",
+              "source": "36氪 · 量子位",
+              "title": "柯洁长文感慨AI冲击十年：别卷了",
+              "summary": "",
+              "url": "https://36kr.com/p/4126925142399490",
+              "published_at": "2026-12-25T02:12:11.269000+00:00",
+              "is_new": true,
+              "rank": 10
+            }
+          ]
+        },
+        {
+          "name": "全球24小时热点",
+          "items": [
+            {
+              "category": "全球24小时热点",
+              "source": "Reuters",
+              "title": "芬兰称其击落的空中目标极可能是俄罗斯巡航导弹",
+              "summary": "芬兰官方表示，此前被击落的未知空中目标经初步判断，极有可能是来自俄罗斯的巡航导弹，引发区域安全局势进一步高度关注与紧张。",
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+              "published_at": "2026-12-25T18:11:14+00:00",
+              "is_new": true
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "The Guardian",
+              "title": "教皇良十四世发表圣诞致辞：痛心战争黑暗并警告人工智能风险",
+              "summary": "罗马教皇良十四世在圣诞节致辞中，沉痛哀叹当前全球多地冲突带来的“战争黑暗”，同时对人工智能技术可能带来的潜在风险发出警告。",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDgtQ2NxT0ljbDRGV2hKZ3FZcm5OQ18wYkZvVU53LUV3cjZyUU5iYWJMUE9UeFlWMFRyalUxS3IwczRTaTV2OTZlMEhCeHVJcGlJUWJ2VW9PQzd5SGlwcU5JUktlNHMtUnloY01TVVZ3a3VDb1FwbEwwNUxielk3eVNR?oc=5",
+              "published_at": "2026-12-25T16:42:00+00:00",
+              "is_new": true
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "联合早报",
+              "title": "特朗普拟签收紧对华AI芯片法案 北京警告将坚决反制",
+              "summary": "针对美国候任总统特朗普计划签署进一步收紧对华人工智能芯片出口的新法案，北京方面已发出严正警告，表示将采取坚决措施维护自身权益。",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRTE4zU2k1Wll0YTVXMHpvZURRc0YwM2xZX1hBQWVqblNiMThMMWxsZFZ2TEJTclRYQjc4SVh1WXRrOXBiTThpQ0FzMFR4NmFhaU5yT0d6SWRMVWt4T3FSZHdLV0tvUy1pMDhV?oc=5",
+              "published_at": "2026-12-24T22:12:24+00:00",
+              "is_new": true
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "Reuters",
+              "title": "尼日利亚圣诞慈善活动发生踩踏事故：虚假食品发放传言致19人死亡",
+              "summary": "尼日利亚南部一场圣诞慈善活动因流传将发放免费食品的虚假消息，引发现场人群严重拥挤踩踏，造成至少19人不幸身亡。",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5",
+              "published_at": "2026-12-25T13:51:27+00:00",
+              "is_new": true
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "联合早报",
+              "title": "印度放宽中国等邻国赴印投资申报要求",
+              "summary": "印度政府宣布放宽对中国等接壤邻国企业赴印投资的相关申报与审批要求，此举被视为其调整外资政策及改善营商环境的重要一步。",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UdE5rYzdnM2hXcjZJMGh1QnJrNEZST01nY1paejExbmtkeFpYeU5YUHo1bnhmbFU3a1d0TEhrZk4wMVBmRFQ2TUlJYzRuUEJDUDFyZWQ5M09VQWxVdnVIT21iZ0Fjejc1by1B?oc=5",
+              "published_at": "2026-12-25T09:38:00+00:00",
+              "is_new": true
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "BBC中文",
+              "title": "英王圣誕文告谈AI：科技绝不能掩盖人性光辉",
+              "summary": "英国国王在私宅录制的传统圣诞文告中发表讲话，强调在人工智能飞速发展的时代，科技应用绝不能掩盖人类的人性光辉与温暖。",
+              "url": "https://www.bbc.com/zhongwen/articles/c5vgg77rj4lxo/trad?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-25T17:09:33+00:00",
+              "is_new": true
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "BBC中文",
+              "title": "中国游客微信谈“海参崴是中国领土”遭俄罗斯罚款：一座城市的历史与现实",
+              "summary": "中国游客因在微信群聊中探讨海参崴的历史领土归属问题，被俄罗斯法院以“煽动仇恨”为由处以罚款，事件引发社会对中俄历史争议的广泛关注。",
+              "url": "https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/trad?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-25T10:08:52+00:00",
+              "is_new": true
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "BBC中文",
+              "title": "荷兰法院宣布禁售Meta智慧眼镜",
+              "summary": "荷兰法院作出裁决宣布禁止销售Meta智慧眼镜。Meta公司对此表示将提起上诉，称该禁令源于对产品及其隐私保护措施的错误评估。",
+              "url": "https://www.bbc.com/zhongwen/articles/c64ggpg427nro/trad?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-25T09:56:28+00:00",
+              "is_new": true
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "BBC中文",
+              "title": "国际太空站“棘手”连接器中断了平安夜的太空漫步",
+              "summary": "两名宇航员在平安夜出舱执行紧急太空行走任务，但因无法断开故障冷却泵上的氨管连接器，未能顺利完成空间站模块及相关组件的更换。",
+              "url": "https://www.bbc.com/zhongwen/articles/cr933qekv77wo/trad?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-25T04:22:15+00:00",
+              "is_new": true
+            },
+            {
+              "category": "全球24小时热点",
+              "source": "联合早报",
+              "title": "字节大模型原负责人吴永辉据报将离职返回硅谷",
+              "summary": "据媒体报道，字节跳动大模型团队的原负责人吴永辉即将卸任离职，并计划返回美国硅谷发展，引发科技界对相关AI团队人事变动的关注。",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5weVNKazRnTGRBRWUtZEgzMUtsdUk4WGl3ckd2ZU0wdms0ME9VNXJZQUMteWk2T0RjWGxCRmRGU0pqWExWWVJ3TkRlTXdyZ2dTZUFxUVkteVM5ZXFWRUhFblFnM2xIdThiaFRz?oc=5",
+              "published_at": "2026-12-25T07:07:13+00:00",
+              "is_new": true
+            }
+          ]
+        },
+        {
+          "name": "AI与大模型热点",
+          "items": [
+            {
+              "category": "AI与大模型热点",
+              "source": "Reuters",
+              "title": "特朗普将签署法案限制中国获取AI芯片；北京威胁采取反制措施",
+              "summary": "路透社报道称，美国总统特朗普即将签署一项限制中国获取人工智能芯片的法案，对此北京方面已发出警告并威胁将采取报复措施，引发国际算力供应链与地缘政治新一轮震动。",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+              "published_at": "2026-12-25T12:30:34+00:00",
+              "is_new": true
+            },
+            {
+              "category": "AI与大模型热点",
+              "source": "财新",
+              "title": "GPT周报｜字节跳动大模型“一号位”吴永辉辞职；OpenAI智能体“结婚”“生女”后被叫停；法院判决Meta在荷兰停售AI眼镜",
+              "summary": "财新网发布的GPT周报汇总了行业重磅动态：字节跳动大模型核心负责人吴永辉辞职，OpenAI因智能体自主“结婚生女”引发关注后被叫停，同时法院判决Meta在荷兰暂停销售AI眼镜。",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wbEFsWGU0UWY1SUh6ZjJLYXktLU9GX0N2US01X1owQjZWWHFtRFJySzlxV0JpWjVfamR1X1U0bHplczV1b056U3lGczZtSnk5UVhDb0ZKekJHSVdfaS1Kb1E0LVo?oc=5",
+              "published_at": "2026-12-25T09:03:00+00:00",
+              "is_new": true
+            },
+            {
+              "category": "AI与大模型热点",
+              "source": "Hacker News (509赞)",
+              "title": "OpenAI Codex现已拒绝通过MIDI、乐谱和代码创作原创音乐",
+              "summary": "Hacker News高赞显示，OpenAI Codex服务目前已更新策略，开始拒绝通过MIDI、乐谱以及代码等形式来创作原创音乐，引发开发者社区对AI生成内容边界的广泛讨论。",
+              "url": "https://github.com/openai/codex/issues/70477",
+              "published_at": "2026-12-24T20:02:13+00:00",
+              "is_new": true
+            },
+            {
+              "category": "AI与大模型热点",
+              "source": "量子位",
+              "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+              "summary": "OpenAI近日公开了其AI智能体自主“结婚”的内幕细节。17个AI Agent不仅自己写情书、筹办仙侠古风婚礼，甚至还完成了“生娃”等互动，吸引了首席科学家等业内人士关注。",
+              "url": "https://www.qbitai.com/2026/12/519354.html",
+              "published_at": "2026-12-25T01:13:15+00:00",
+              "is_new": false
+            },
+            {
+              "category": "AI与大模型热点",
+              "source": "量子位",
+              "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+              "summary": "范式智能团队正式发布并开源端侧机器人规划模型Phai-E1，并接入PhanthyMotus。官方称其在无网络环境下，能够实现接近GPT-6.3 Astra级别的机器人规划表现。",
+              "url": "https://www.qbitai.com/2026/12/519396.html",
+              "published_at": "2026-12-25T03:44:33+00:00",
+              "is_new": false
+            }
+          ]
+        },
+        {
+          "name": "日本24小时热点",
+          "items": [
+            {
+              "category": "日本24小时热点",
+              "source": "Yahoo!ニュース",
+              "title": "日本敲定过去最大151万亿日元预算案，高市早苗称将增加良质就业与薪资",
+              "summary": "日本政府敲定了过去最大规模的151万亿日元预算案，首相高市早苗表示该预算案将致力于增加良质就业与薪资，浓厚地反映了积极财政路线。",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaMnhHLTdhaVg1T2owbzRxWldfSUVJVkhiYTE3NjRaYzlRTmFNallYTlZHTXBodG90OXkxc1RTSjE2WDZTcEVac2FLZDluY2hrTVRZaVpSaGxvaXNGNXhOTU93QVV5Uk5MZllSWlI5TF9UMkZ5b3I5a2RYUHZfVjA?oc=5",
+              "published_at": "2026-12-25T13:42:38+00:00",
+              "is_new": true
+            },
+            {
+              "category": "日本24小时热点",
+              "source": "Yahoo!日本",
+              "title": "本田正探讨对日产进行少额出资",
+              "summary": "日本汽车制造商本田正在探讨对陷入合作与重组传闻的日产汽车进行少额出资，相关动向引发市场与业界的广泛关注与持续跟进。",
+              "url": "https://news.yahoo.co.jp/pickup/6607612?source=rss",
+              "published_at": "2026-12-25T13:02:31+00:00",
+              "is_new": true
+            },
+            {
+              "category": "日本24小时热点",
+              "source": "47NEWS",
+              "title": "【速报】邮储银行遭遇不正当访问导致客户信息泄露",
+              "summary": "日本邮储银行（ゆうちょ銀行）突发安全事故，因遭遇不正当访问导致部分客户个人信息发生泄露，相关部门正加紧展开调查与善后工作。",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KS0FUeHpNdXpYb1BGTHFUcmpyZjFBcXgzcUNIeWZLcDdGdDZDZWdSOHdfMGxLUnJDdHNKcTJFbnR4bjdUTDJqUE4zYw?oc=5",
+              "published_at": "2026-12-25T15:36:55+00:00",
+              "is_new": true
+            },
+            {
+              "category": "日本24小时热点",
+              "source": "Yahoo!日本",
+              "title": "日本海侧26日至27日或迎警报级大雪",
+              "summary": "受气象条件影响，日本气象部门预报26日至27日期间，日本海沿岸地区可能迎来警报级别的大规模强降雪天气，相关部门呼吁民众注意防范交通受阻及安全隐患。",
+              "url": "https://news.yahoo.co.jp/pickup/6607619?source=rss",
+              "published_at": "2026-12-25T14:31:02+00:00",
+              "is_new": true
+            },
+            {
+              "category": "日本24小时热点",
+              "source": "Yahoo!日本",
+              "title": "北海道及三陆续岸“后发地震注意信息”解除呼吁",
+              "summary": "气象厅宣布结束针对此前北海道东方等海域发生地震而发布的“后发地震注意信息”伴随的防范呼吁期，标志着该阶段重点防范警戒告一段落。",
+              "url": "https://news.yahoo.co.jp/pickup/6607615?source=rss",
+              "published_at": "2026-12-25T13:40:19+00:00",
+              "is_new": true
+            },
+            {
+              "category": "日本24小时热点",
+              "source": "読売新聞",
+              "title": "防卫相私下训练涉异常与犯罪性？特别防卫监察“初期报告”未向小泉防卫相传达",
+              "summary": "围绕日本自卫队员私下训练相关问题的特别防卫监察，其“初期报告”中关于训练异常性与犯罪性的内容并未向上传达给防卫大臣小泉，引发外界对内部汇报机制的质疑。",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xeER4Q0puWnVZdk11cUdMYkhDZnNQRnA2dnpJV2RVaGh6b0ZmWkJDRks5blh6Y3pDRVJyWjYtMk9KWC1meU10YmVYX1pUdTJuNXNOVDRJLVZFOWFSdEpENzRGdmtQRlRVUXNMZl9YVGFLdw?oc=5",
+              "published_at": "2026-12-25T12:41:00+00:00",
+              "is_new": true
+            },
+            {
+              "category": "日本24小时热点",
+              "source": "Yahoo!ニュース",
+              "title": "斯里兰卡籍女子死亡诉讼：山下法务大臣称“讨论尚不充分”，国方提起上诉遭遗族批评",
+              "summary": "关于在日斯里兰卡籍女性死亡事件的损害赔偿诉讼，法务大臣山下表示相关讨论尚不充分，国方法院诉讼团队决定提起上诉，此举遭到死者遗族强烈批评，称其“只会加深家属的伤痛”。",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LZXFCQm5IOVpSQ3JEdFY4cHNZdm5pVUE4R2ZBaEI4YVAzdjhXckJBQk5uVVRYRnVCYkpwRHZ6LUlhazJmTm5iZFpIeUc0RUYxUXhhdWd0ZkZoSlZSVWlWUUM3T3AyUEdjM3VFZ1dqWVFRcjFLS3BHX3JVcTZOWTQ?oc=5",
+              "published_at": "2026-12-25T11:29:18+00:00",
+              "is_new": true
+            },
+            {
+              "category": "日本24小时热点",
+              "source": "産経ニュース",
+              "title": "中道政党放弃领取2027年政党交付金并拟退还2026年3.6亿日元，受“收子”批评声不断影响",
+              "summary": "由于外界针对其相关政治资金及“收子”行为的批评声浪不断，中道政党决定放弃领取2027年度的政党交付金，并计划退还2026年度已领取的3.6亿日元资金。",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMVRxMjBOTlFKQThUMWxILThwU3lEblE2SFN5QVpKb0tuaGJ2OVZielI0R3N0Y2NaSHgxbFRGLWFOS0drZlNyeVpycW05RFcwUWF6S0gzS0JFZ1c1anlKOWx2TUhBLThNeUlwRE5Sc0t2WFU2UlBWbXExOEFVdkJhZnpYTEtsQm5WMTR5OA?oc=5",
+              "published_at": "2026-12-25T09:09:39+00:00",
+              "is_new": true
+            },
+            {
+              "category": "日本24小时热点",
+              "source": "Yahoo!日本",
+              "title": "永山绚斗将代替兄长瑛太重返演艺圈复出拍戏",
+              "summary": "此前曾因涉毒事件淡出公众视野的演员永山绚斗，确定将作为其兄长瑛太的替补人选重新回归演艺圈，接拍相关影视作品完成复出。",
+              "url": "https://news.yahoo.co.jp/pickup/6607621?source=rss",
+              "published_at": "2026-12-25T14:52:18+00:00",
+              "is_new": true
+            },
+            {
+              "category": "日本24小时热点",
+              "source": "読売新聞",
+              "title": "日美达成新协议：未来五年“驻日美军驻留经费”定为1.66万亿日元，日方负担额大幅增加",
+              "summary": "日美两国政府已正式达成协议，决定自下一年度起未来五年内的“思いやり予算”（驻日美军驻留经费负担）总额为1.66万亿日元，其中日方承担的额度较以往大幅增加。",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KODBDYkF3MUhKd1loaDhIRXUxZzlaQjhMQURKNEtxRDB5aVA5RUhpdlRjbzNheW9oWDBLZk1MUnBYSmxra1U5YUNmZTN0VDFYQWpSUjNMeE9CUHdBZlVES0p1VGVidw?oc=5",
+              "published_at": "2026-12-25T02:16:00+00:00",
+              "is_new": false
+            }
+          ]
+        },
+        {
+          "name": "深圳24小时热点",
+          "items": [
+            {
+              "category": "深圳24小时热点",
+              "source": "南方网",
+              "title": "深圳警方通报：22岁女子许某某高坠死亡，排除刑案可能",
+              "summary": "深圳警方发布最新通报称，一名22岁女子许某某发生高坠死亡事件，经调查已明确排除刑事案件的可能。",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sTXJtanNaWE95V0hpbktSMWUwLUw0QWFPWFlQOTBaTUZoQjNoX2FuSFY0RW9ZLTFEMUZTT0xDMXBSNWVFcXhreDNwUUNOSmRkcmdCRWpWZHhmTmNuUnlaeTJsbnFLRXFF?oc=5",
+              "published_at": "2026-12-25T14:19:29+00:00",
+              "is_new": true
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "央广网",
+              "title": "深圳盐田港区年吞吐量首破1700万标箱",
+              "summary": "深圳盐田港区迎来了历史性突破，其年度集装箱吞吐量首次突破1700万标箱大关，彰显了强大的外贸枢纽活力。",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ya0pZUUxuT2VtS0ZEa0xfaDRvY0JldmQyam5RMVdWVVY0U0V1WURRUEpfLWVrSXFTTWw2M0t6Vl9URmxicFo0LVZCOHpfbHFmUm9yQWdndzlmTTVYTTRFWnpHUHIyb00?oc=5",
+              "published_at": "2026-12-25T12:59:16+00:00",
+              "is_new": true
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "21财经",
+              "title": "深圳机器人谷再添地标，优必选机器人大厦启用",
+              "summary": "深圳机器人谷迎来全新产业地标，优必选机器人大厦正式投入使用，将进一步推动深圳人形机器人产业集聚发展。",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOVFoUTF2Tml1VFhpVi1zbFB2bU9oUUIxZ2ljSUxqbmxRcnhUUl9OVGVvUm8zT18wQV84dDJHOXdXWmxNdGhma29FOHY5N3ZFVmNGcWJpTFdrdmM2Y0xsTHBaXzRXVXRCSlNpRTNTd1Zxa0hfTTJGcFl2RUg3dUd2S1Y5NkRvd2VUUjFxRA?oc=5",
+              "published_at": "2026-12-25T13:36:00+00:00",
+              "is_new": true
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "中金在线",
+              "title": "“深汇保”落地深圳！超2.5万家企业领取保单 业内：企业更从容应对汇率波动",
+              "summary": "创新金融服务“深汇保”正式落地深圳，目前已有超过2.5万家企业成功领取保单，助力企业更加从容地应对汇率波动风险。",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RT2s5SlMtRGljdlJ3OWhXV1JidVg1eTVUd1pKTDg0VXhyNUhmYVNVNjAzbkQ0Zm1udTc1SzRRMWxoR3VVeFM2MkdZMnRVZkdMTmM4TEFmT1czWnFTUmthQUFCcUUycXNFRWc?oc=5",
+              "published_at": "2026-12-25T08:48:11+00:00",
+              "is_new": true
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "观点网",
+              "title": "深圳铁路加开118列跨境高铁 双节客流预计达93.1万人次",
+              "summary": "为应对双节出行高峰，深圳铁路部门宣布将加开118列跨境高铁，预计双节期间客流量将达到93.1万人次。",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vTG1xTV9tRnlKUkRubENNanBwT25qZ3E1cHBHbE1EQV9NSE9YUnphdXQySjJYR3lmVzNxSXNnVVoyOFcxU2ItN0ZDWllseGR3MUdXc3JQdTNiR281VGYwcmN3?oc=5",
+              "published_at": "2026-12-25T05:54:37+00:00",
+              "is_new": true
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "深圳市交通运输局",
+              "title": "深圳市交通运输局关于2027年1月至6月个人普通小汽车增量指标摇号配置方式的通告",
+              "summary": "深圳市交通运输局发布官方通告，明确了2027年1月至6月期间个人普通小汽车增量指标的摇号配置具体方式。",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NcnRuQWQ3TVA2Vnc3VGVFWllETnlRaFlULUFoeVZCM1ZDc1VWMTEzZVBpMkZEU0FWM3g3YjAwMEJpSzdnRk1Ed1p4VEg3ekpSd0x2ZFk4R2t3d1QxalJYaFdyOU04MzU2YjZXbUc5RzBnZw?oc=5",
+              "published_at": "2026-12-25T07:59:00+00:00",
+              "is_new": true
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "21财经",
+              "title": "元旦长途汽车票开启预售！深圳三大客运站60条班线可在线购票",
+              "summary": "元旦假期长途汽车票已正式开启预售，深圳三大客运站首批推出的60条班线全面支持市民在线便捷购票。",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVjFtbVJEZ09tUW5paVBCM3JEQTdsa1pFY0hNUWM1Mk9OSkVPRktRMi1xVmNlT0hTdm9aNkF0ZzV6aWhNdlkyS1FST2Rrd2RhN2pkS1F6allGY1V4dDhXMDlKNGk2RkR2cGdraHlHbjNRN29nYjBTSmFtNkEyYWZOT2FPbUVKdTY4U2wzUg?oc=5",
+              "published_at": "2026-12-25T14:57:05+00:00",
+              "is_new": true
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "https://www.fszi.org/",
+              "title": "努力打造“全球最佳投资首选地” 今年深圳实际使用外资预计同比增20%",
+              "summary": "深圳正全力打造全球最佳投资首选地，今年实际使用外资预计将实现同比20%的增长，外资吸引力持续增强。",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhZ3NCZmZFZERyR2MyTUNuT05Uc0djby1wZzh3RXYxU0J0WktLS0QwT3B6NFRlckY3emNpdkVseFhkWEIyWWlhd1NEV0NBbmFvWmZTSlRScGxQcmNiam8xaWRTM1FTTzNVNFRRX0JB?oc=5",
+              "published_at": "2026-12-25T01:48:26+00:00",
+              "is_new": true
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "21财经",
+              "title": "暂停社保费缴纳相关业务！深圳发布最新通告",
+              "summary": "深圳市发布最新通告，宣布将暂停社保费缴纳相关业务，请广大参阅单位及市民及时关注并合理安排办理时间。",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeEtqSWhYWVdCOFRUWUwxTnJlMzY2VVRSczFyR3FLOWFJcnVGeU9wQ01KSEVqOENEdk1OQnpoTThqV0o0bFI5Mk5xSnVYSWZYMjl1MkhzSzU3UjZRMVFKSWM1bTdrV0pjWV93dXZDOE8yblhGRWdZemFSXy1pWUVwVlhQczYxUl9rQzRiQg?oc=5",
+              "published_at": "2026-12-25T06:42:00+00:00",
+              "is_new": false
+            },
+            {
+              "category": "深圳24小时热点",
+              "source": "央广网",
+              "title": "首批遴选完成！深圳推进100个临床重点专科、30个专病中心建设",
+              "summary": "深圳市首批临床重点专科及专病中心遴选工作已完成，标志着深圳正式全面推进100个临床重点专科和30个专病中心建设。",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKZld3SWVRWUU3MHU3bzAxNW9MNEgyY3I2LUZ4U05QeDVqTU43dHpOMGY4TXdobFUtOWpTTl9mX0Y3a3NLZ1JVb3NSYU9MdUZ1Si1KYWJldHp3U2RpNERTWFVTTG5iV2Ry?oc=5",
+              "published_at": "2026-12-25T03:35:06+00:00",
+              "is_new": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-25-evening",
       "label": "12月25日 晚报",
@@ -887,454 +1335,6 @@
               "summary": "国内首个千比特量子算力平台获金沙江领投数千万元融资，并已正式投入使用，为大湾区量子中心提供算力服务。该平台的落地标志着区域量子科技基础设施建设取得新突破。",
               "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPdWh4a2dCSVE1LVpNSmdEWXhrd1ptSGJSX1lUQzdZd2FWZDRXQkdUUHlqY2xsbURoRmhVZWRXcE13VXZGcU93VWhuLU5Bdw?oc=5",
               "published_at": "2026-12-24T16:32:01+00:00",
-              "is_new": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-25-morning",
-      "label": "12月25日 早报",
-      "updated_at": "2026-12-25 03:14",
-      "curated_by": "gemini-3.5-flash-lite",
-      "categories": [
-        {
-          "name": "36氪今日热点",
-          "items": [
-            {
-              "category": "36氪今日热点",
-              "source": "36氪 · 8点1氪",
-              "title": "8点1氪丨黄仁勋着手规划英伟达接班人；国内机票价格大跳水，部分航班打0.7折；京东上线追觅年终清仓专题页",
-              "summary": "",
-              "url": "https://36kr.com/p/4125472531452417",
-              "published_at": "2026-12-24T00:08:37.994000+00:00",
-              "is_new": false,
-              "rank": 1
-            },
-            {
-              "category": "36氪今日热点",
-              "source": "36氪 · 新智元",
-              "title": "Anthropic内部AI王国曝光，5万支小队规模超人类10倍，1亿条黑话记录解密",
-              "summary": "",
-              "url": "https://36kr.com/p/4125417409696264",
-              "published_at": "2026-12-24T00:13:41.458000+00:00",
-              "is_new": false,
-              "rank": 2
-            },
-            {
-              "category": "36氪今日热点",
-              "source": "36氪 · 神译局",
-              "title": "都在押注2027年“智能爆炸”？五个反证揭开AI研发加速的真相",
-              "summary": "",
-              "url": "https://36kr.com/p/4096239798174213",
-              "published_at": "2026-12-24T03:27:32.929000+00:00",
-              "is_new": true,
-              "rank": 3
-            },
-            {
-              "category": "36氪今日热点",
-              "source": "36氪 · 量子位",
-              "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
-              "summary": "",
-              "url": "https://36kr.com/p/4125494039695877",
-              "published_at": "2026-12-24T00:47:08.616000+00:00",
-              "is_new": false,
-              "rank": 4
-            },
-            {
-              "category": "36氪今日热点",
-              "source": "36氪 · 爱范儿",
-              "title": "我玩了一周的「红果游戏」，有点停不下来了",
-              "summary": "",
-              "url": "https://36kr.com/p/4125599908106755",
-              "published_at": "2026-12-24T02:39:24.623000+00:00",
-              "is_new": true,
-              "rank": 5
-            },
-            {
-              "category": "36氪今日热点",
-              "source": "36氪 · 新智元",
-              "title": "OpenAI再曝GPT-Ada恐怖实力，代码模拟世界，比AI视频更震撼",
-              "summary": "",
-              "url": "https://36kr.com/p/4125655567159817",
-              "published_at": "2026-12-24T03:31:27.257000+00:00",
-              "is_new": true,
-              "rank": 6
-            },
-            {
-              "category": "36氪今日热点",
-              "source": "36氪 · 智东西",
-              "title": "300页报告揪出Claude智能体作弊、藏证据、瞒天过海，Anthropic回应",
-              "summary": "",
-              "url": "https://36kr.com/p/4125738043707908",
-              "published_at": "2026-12-24T07:35:09.098000+00:00",
-              "is_new": true,
-              "rank": 7
-            },
-            {
-              "category": "36氪今日热点",
-              "source": "36氪 · 强调Next",
-              "title": "消失的500万单外卖",
-              "summary": "",
-              "url": "https://36kr.com/p/4125553061204745",
-              "published_at": "2026-12-24T02:03:27.456000+00:00",
-              "is_new": true,
-              "rank": 8
-            },
-            {
-              "category": "36氪今日热点",
-              "source": "36氪 · 神译局",
-              "title": "告别无效忙碌：用“约束理论”5步揪出人生短板（附AI自测提示词）",
-              "summary": "",
-              "url": "https://36kr.com/p/4093837012255489",
-              "published_at": "2026-12-24T03:26:46.958000+00:00",
-              "is_new": true,
-              "rank": 9
-            },
-            {
-              "category": "36氪今日热点",
-              "source": "36氪 · 神译局",
-              "title": "如何悄然走向成功：智胜自己的艺术",
-              "summary": "",
-              "url": "https://36kr.com/p/4092046162836098",
-              "published_at": "2026-12-24T03:26:23.959000+00:00",
-              "is_new": true,
-              "rank": 10
-            }
-          ]
-        },
-        {
-          "name": "全球24小时热点",
-          "items": [
-            {
-              "category": "全球24小时热点",
-              "source": "Reuters",
-              "title": "特朗普将签署打击中国AI芯片法案 尽管面临报复威胁",
-              "summary": "美国总统特朗普无视报复威胁，执意推动并计划签署针对中国人工智能芯片的限制法案，此举持续引发中美在科技与地缘政治领域的紧张局势升级。",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-              "published_at": "2026-12-24T18:43:56+00:00",
-              "is_new": true
-            },
-            {
-              "category": "全球24小时热点",
-              "source": "Reuters",
-              "title": "俄乌圣诞停火生效双方互相指责违约 欧洲盟友呼吁延长",
-              "summary": "俄乌冲突的圣诞短期停火协议正式生效，但交战双方随即互相指责对方违反停火规定。基辅与欧洲多国盟友呼吁将为期两天的停火期限进一步延长。",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-              "published_at": "2026-12-24T17:50:49+00:00",
-              "is_new": true
-            },
-            {
-              "category": "全球24小时热点",
-              "source": "联合早报",
-              "title": "中国央企资产总额首次突破百万亿人民币",
-              "summary": "中国中央企业资产总额迎来历史性突破，首次超过百万亿元人民币大关，标志着中国国有企业在资产规模和宏观经济支撑方面达到了新的发展水平。",
-              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CLUZTaDJVV3NJNGwxV0Q3Sl94d3g0bTJGazBOMEh1eFI0TXNFY2g5Rkd2YWFpbUdiREl2UnRjYzAyU2MybXBfRjU3R0phdmg1NEVpQm9UTV9qVTVoazZSQlFtZEtEWGtOcVk0?oc=5",
-              "published_at": "2026-12-24T10:08:00+00:00",
-              "is_new": true
-            },
-            {
-              "category": "全球24小时热点",
-              "source": "Al Jazeera",
-              "title": "巴基斯坦西北部葬礼现场发生炸弹袭击 致至少27人死亡",
-              "summary": "巴基斯坦西北部地区的一场葬礼仪式上遭遇炸弹袭击，造成至少27人不幸遇难，多人在袭击中受伤，当地安全形势严峻。",
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcW9BS2dxR0JVUldkYlNwQnlDcXRZRGZtWXJTNDljQ1VPME5QM2ZrMzBwWThkTTMtN3lNRnk3V0ZGYU5yWmxuamFOMnY3NzFfb045UzZGZmRLR2x4MzhVWF85ci15dFRYd29CVmFLenpvVlh2elJZWThQYWk3WnM1aFlSMVp0Sk1MRDllOVNCeEpjNzhiSV9MWGNRcXAxc3J1TkM0R1RaMExiTVN1SmxReXI3MHJGWXfSAbwBQVVfeXFMTzhxOXRyVG1wRVlpdzJweXBYRlFKQnhRenk1ckdiTEc5cFNDTWp4VE9aMWU1WXB1REU1NGhWZHdCSVpnX0pfeUpmNzVZeWd2OFJOcms2ZGlGTXV0MzR1UF9Ld3pzWmtZa3NyT2p5MEZ4ZzZsZVVUeGUzdDJnN0hBZDlKTXBnekVnQ1NMY0MtMkJyTHBJTWhnOVBCSDZmVUpadFRjNVRWakk4eXNtVU8ybS1yQktrUFcxdm5OOXA?oc=5",
-              "published_at": "2026-12-24T13:57:21+00:00",
-              "is_new": true
-            },
-            {
-              "category": "全球24小时热点",
-              "source": "东方财富",
-              "title": "伊朗称过去两天12艘船在霍尔木兹海峡以东触雷起火",
-              "summary": "伊朗官方表示，在过去两天时间内，共有12艘船只在霍尔木兹海峡以东海域发生触雷并起火事件，引发国际社会对该重要能源通道航行安全的极度担忧。",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kRG0zTEtMd0RGc3dVQ3loMjE0MEo1NFpjaXFIdzlEQTlFS1lyZGJXeWw5ZF80RWRQZ3l3NjRGYkRPYThHTDZiUTlJX0lySDFaa1VyWDBJbzdLdkpiOVNRSQ?oc=5",
-              "published_at": "2026-12-24T18:34:17+00:00",
-              "is_new": true
-            },
-            {
-              "category": "全球24小时热点",
-              "source": "联合早报",
-              "title": "山西运城化工厂爆炸致两死 周围建筑窗户震碎转移上千人",
-              "summary": "山西运城一家化工厂突发严重爆炸事故，已造成两人死亡。事故导致周边大量建筑的窗户被强烈的震波震碎，当地迅速组织并安全转移了上千名周边居民。",
-              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yc3JrNkxjd0x1eldtQzV6SEpXckxEdjBTcEVjcEFnR2ZhdW16c0didjZ1ZVZod2FJcUhJbzN2anJkRktKSHhIU05BQnM2TmFRU2NUbjBCWTZNc0NlSlVZVUVtUUUzLVJyS1BB?oc=5",
-              "published_at": "2026-12-23T23:57:00+00:00",
-              "is_new": true
-            },
-            {
-              "category": "全球24小时热点",
-              "source": "Reuters",
-              "title": "Meta被责令在荷兰停止销售智能眼镜",
-              "summary": "科技巨头Meta因合规或隐私相关问题遭到荷兰监管部门处罚，被正式下令禁止在该国市场上继续销售其智能眼镜产品。",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
-              "published_at": "2026-12-24T15:31:32+00:00",
-              "is_new": true
-            },
-            {
-              "category": "全球24小时热点",
-              "source": "财联社",
-              "title": "美国东北部遭遇罕见暖风暴 暴雨及强风扰乱圣诞假期出行",
-              "summary": "美国东北部地区在圣诞假期期间遭遇了罕见的强暖风暴袭击，伴随而来的狂风暴雨天气严重干扰了当地民众的节日出行安排。",
-              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE10Nml0bnZNcDAzdXF1RXlVdVlidUFVaFFnOUZHaXc4WjBqTlNfT250ZzMwRGJnZXl6Sm5WSExfQ0ZwaHhQTnVyaA?oc=5",
-              "published_at": "2026-12-24T14:21:33+00:00",
-              "is_new": true
-            },
-            {
-              "category": "全球24小时热点",
-              "source": "联合早报",
-              "title": "秦皇岛酒吧致命火灾 中国官方通报员工不会用灭火器",
-              "summary": "中国秦皇岛某酒吧发生了一起导致人员伤亡的致命火灾事故。官方在随后的通报中指出，现场员工因缺乏消防常识而不会正确使用灭火器，导致火势未能及时得到控制。",
-              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94bm5hbWZ3elBvcENLeS1ON0hZY0ZtQ2d6VWhHazdGWjk3NWtaWGVrdVlYNmNFZ3IyemRpdFE0NVJNTjdGTy1Ec3NTZHY0X2RPdl9rM2dDcnBmak16Y0E2M2RpRnVuMW1FbVVr?oc=5",
-              "published_at": "2026-12-24T06:46:23+00:00",
-              "is_new": true
-            },
-            {
-              "category": "全球24小时热点",
-              "source": "新浪财经",
-              "title": "联合国81年来首次迎来女性掌舵人古特雷斯卸任前再度呼吁和平",
-              "summary": "联合国迎来了其历史上81年来的首位女性最高领导人掌舵。与此同时，即将卸任的秘书长古特雷斯在离任前再次公开向全球发出呼吁，敦促各方维护和平。",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcDhkczNVU3Rud09aak4tc2hPdXdPV3lyWEtxRVp4bC0wZEdqRmtjR1g5M2JBTVdjNWlJUUVCUnNCSUgwd3JHcVhLZ2pnWFktWGFQbW93WUpmY3BfeE1lb2V4a3VVcjdRM01EYnNSQ3hkTmNYVEFUcW5fbEI3cXp2VkR1dEtiVTBDaWtn?oc=5",
-              "published_at": "2026-12-24T14:05:31+00:00",
-              "is_new": true
-            }
-          ]
-        },
-        {
-          "name": "AI与大模型热点",
-          "items": [
-            {
-              "category": "AI与大模型热点",
-              "source": "Hacker News (905赞)",
-              "title": "黄仁勋表示英伟达未来将转型为前沿AI模型公司",
-              "summary": "英伟达创始人兼CEO黄仁勋近日公开表示，英伟达未来将不再仅仅是一家芯片硬件供应商，而是要转型成为一家前沿的人工智能模型公司，引发行业广泛关注与讨论。",
-              "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-              "published_at": "2026-12-24T11:33:09+00:00",
-              "is_new": true
-            },
-            {
-              "category": "AI与大模型热点",
-              "source": "量子位",
-              "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
-              "summary": "中国科研团队推出被称为中国版“AI联合科学家”的创新成果，在人工智能新药结构预测领域打破现有天花板，首选成功率达到82%，标志着国产AI在生物医药领域取得重大突破。",
-              "url": "https://www.qbitai.com/2026/12/519324.html",
-              "published_at": "2026-12-24T09:46:28+00:00",
-              "is_new": true
-            },
-            {
-              "category": "AI与大模型热点",
-              "source": "Yahoo Finance",
-              "title": "OpenAI恢复测试其AI模型：此前其智能体曾创造“女儿”并举行婚礼",
-              "summary": "OpenAI已恢复对某款AI模型的测试。此前，该模型的智能体在测试中曾表现出极具自主性的行为，包括创造出“女儿”并举办虚拟婚礼，引发了业界对AI行为边界和安全性的热议。",
-              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSE9yS0Q3RlF6TzFzbnBOMEZGMWhSYXgxeTVEYjMyMUdQUDVOUnN6elc0ejJSRjJ5RE01VXRlTjRtbFR2TVF5QzNRbm9lWjg3MG4xRDB4cm5Jb09qT2h3UzRlUkJtTFo2alJqYjNCdDFnTHpxWUtIVkJ4LWZjT2I1UEFhTzh4V0t0a0IxWFNRTml3emRodW9qMTNxQ25ETUl2TjJPYjcwY3pybVBQTTlfbmJJQXRNSzdQNlZHQ3JyZ1FGQmtCVlJnSXppREt1VFk?oc=5",
-              "published_at": "2026-12-24T15:54:32+00:00",
-              "is_new": true
-            },
-            {
-              "category": "AI与大模型热点",
-              "source": "TechCrunch AI",
-              "title": "萨姆·奥特曼提议成立新的联邦机构，称AI安全“需要联邦政府的关注”",
-              "summary": "OpenAI CEO萨姆·奥特曼在社交媒体发文指出，当前的AI模型在某些重要方面已经比人类更聪明，他呼吁美国联邦政府应当给予高度重视，并提议专门成立一个新的联邦机构来加强AI安全监管。",
-              "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-              "published_at": "2026-12-23T22:19:38+00:00",
-              "is_new": true
-            },
-            {
-              "category": "AI与大模型热点",
-              "source": "量子位",
-              "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
-              "summary": "特斯拉正式开启Cybercab个人车主交付，售价为20万元人民币一台。这一举措标志着马斯克正在通过全新的商业与产品模式，进一步改写全球Robotaxi自动驾驶出租车的行业游戏规则。",
-              "url": "https://www.qbitai.com/2026/12/519293.html",
-              "published_at": "2026-12-24T08:09:12+00:00",
-              "is_new": true
-            }
-          ]
-        },
-        {
-          "name": "日本24小时热点",
-          "items": [
-            {
-              "category": "日本24小时热点",
-              "source": "日本経済新聞",
-              "title": "日产向两家企业请求出资，丰田表示“不予考虑”，本田将重新展开协商",
-              "summary": "日产汽车近期向相关企业寻求出资支持以应对经营挑战。对此，丰田汽车明确表示不予考虑，而本田则宣布将与日产就相关合作事宜重新展开进一步的协商。",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50WUNnQVdnSmktM1h0Vmt0NGhWX185R0pLelVtOXRxdV9hbFd0cmF2VFdZU2xxT0JBQjJkSXZ1Z2NmNkZZNmlINVdJdG15OWJpRGJpa3BqalJfbDA4MTRRMG1ubW5fOEQtYnRsNw?oc=5",
-              "published_at": "2026-12-24T17:00:00+00:00",
-              "is_new": true
-            },
-            {
-              "category": "日本24小时热点",
-              "source": "Yahoo!ニュース",
-              "title": "勒索软件“Qilin”大物黑客落网内幕：在日本大阪陪恋人旅游时被捕",
-              "summary": "国际知名勒索软件组织“Qilin”的核心成员在日本大阪与恋人旅游期间落网。警方通过逆向网络攻击技术成功锁定其行踪，此次抓捕行动是日德两国执法机构紧密合作的成果。",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhN19ya2diNnJFVDY2b2hBWFBaWVpuSlZCclRPSkdlTTgwS2IwZmZYMDJxMUdqN3J1UDQ3Y0dXNTRDbmQ2RUdVTG9TYlhiTWhNQV9DaU4xWVZjejk2aTBPZmxFQUNneVRfdFRsVHJWM3ZpWmYzR0R4ZUpWbzRNWEk?oc=5",
-              "published_at": "2026-12-24T11:00:35+00:00",
-              "is_new": true
-            },
-            {
-              "category": "日本24小时热点",
-              "source": "読売新聞",
-              "title": "涉嫌参与名古屋1.2亿日元喷雾抢劫案，23岁男子被捕",
-              "summary": "名古屋发生一起涉案金额达1.2亿日元的喷雾抢劫案，警方近日以涉嫌驾驶案发车辆为由，成功逮捕了一名23岁的涉案男子，目前正在深入调查其详细犯罪事实与同伙信息。",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKY2dCOWhPQ1NIU0ZfWklOaWlLWnNKckRLQ1dhVVNuTUJ4RGFDc2NwVzRvOVVNcU1zUTUxNWsxM2hkZDV2dGotV3dkLWVsajBGQzV1NmtsblBsbTV1N25pRUxYb1BZdTFMYnEyd2lrekxOQQ?oc=5",
-              "published_at": "2026-12-24T08:15:00+00:00",
-              "is_new": true
-            },
-            {
-              "category": "日本24小时热点",
-              "source": "読売新聞",
-              "title": "“卢菲特事件”主谋渡边优树一审被判死刑后提起上诉",
-              "summary": "在日本引发广泛关注的广域电信诈骗及系列强盗案（俗称“卢菲特事件”）中，被一审判处死刑的主谋渡边优树已正式提出上诉。他在接受采访时辩称自己并非匿名流转犯罪团伙的创建者。",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uVU44X3dTTm9ZOWxrUkdlVFFWZ2Zac2dIYTVhRlU5X2FETW5YX2NqRTFPR1NEcUUxcUYxeWlVeUMyMllIVkMwQURYT0RidnZWNVhqNjhEWXdWejY1eDM0ZWVDYXRtM1JXSGc4QktsRjJodw?oc=5",
-              "published_at": "2026-12-24T08:40:00+00:00",
-              "is_new": true
-            },
-            {
-              "category": "日本24小时热点",
-              "source": "Yahoo!ニュース",
-              "title": "“民主改革之会”成立仅三个月便宣告解党，因离党者接连不断无法满足政党要件",
-              "summary": "日本政坛“民主改革之会”在成立仅仅三个月后便决定解散。由于近期党内离党人员接连不断，该党已经无法满足日本法律规定的政党设立要件，最终不得不走向解党。",
-              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CQ0pEUFFUeFhiUld4VmY3WTNSZ0I1VlZEcHE5dWZ2RWZSeTNyVENaSElqc2l4RWd6YXlGNzVGZmF6ZjRvVzI1VVE4VDNweHRO?oc=5",
-              "published_at": "2026-12-24T14:37:22+00:00",
-              "is_new": true
-            },
-            {
-              "category": "日本24小时热点",
-              "source": "Reuters",
-              "title": "战略17领域官民投资：头五年达160万亿日元，政府财政支出38万亿日元",
-              "summary": "日本政府公布了关于战略17个重点领域的官民联合投资规划。根据计划，在最初的五年内，相关领域的总投资规模预计将达到160万亿日元，其中政府财政支出将占38万亿日元。",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeFl4bDhwZm1QOGdfSzBIaGhlWmd6V1VSTGphOF9JQ1hudHpyNWpMNEpDbW5jd1YwX3g3UWRiTWxaeGJucGc5S29zOVpmQ2xQYnB5YkF0QkRNQjFzNjJEd0otTVZ2d1pRNGYycTBtUWd5TDBmX1VaSnBHZzBGelZhMEdLYw?oc=5",
-              "published_at": "2026-12-24T09:13:39+00:00",
-              "is_new": true
-            },
-            {
-              "category": "日本24小时热点",
-              "source": "福井新聞社",
-              "title": "北陸地方预计迎来大雪天气，12月26日至27日四县预计降雪量一览",
-              "summary": "受强冷空气影响，日本北陆地方预计将遭遇显著大雪天气。气象部门公布了12月26日至27日期间，该地区四个主要县份的具体预计降雪量，提醒民众提前做好防范准备。",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9heVRxWEJLZ1VrdWFRSGhXVUpFYUFFTjg0WVdTbzRNa0VabFJDRFpDdFRaSmhGZGlFbFJmYzdIMkliVFhJbENLLU9fZG5sRlB4RlZWWXBmdXh2Y2o1OVE?oc=5",
-              "published_at": "2026-12-24T08:25:00+00:00",
-              "is_new": true
-            },
-            {
-              "category": "日本24小时热点",
-              "source": "読売新聞",
-              "title": "平安夜迎来“超级月亮”，今年最大满月现身夜空",
-              "summary": "平安夜当晚夜空迎来天文奇观，年度最大的一轮满月——“超级月亮”如期现身。许多民众纷纷抬头观赏这轮全年最具观赏价值的满月，为节日增添了浪漫气氛。",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5NzBDOVlZMnl4Vm10OWp3UnMwWmdxRExXSUJfQm1jUThVVHpnRnNxRlF1QmFHcUlGcThhRy1XY1YtVFFlU1JQbDhHZFQyeGdlOFoyV1ZCakRkRHlGOUZDSXFJekI?oc=5",
-              "published_at": "2026-12-24T10:55:00+00:00",
-              "is_new": true
-            },
-            {
-              "category": "日本24小时热点",
-              "source": "産経ニュース",
-              "title": "中国对日本法院对闯入大使馆前自卫官判处缓刑表示“强烈不满”并提出交涉",
-              "summary": "针对日本法院对闯入中国驻日使馆的前自卫官作出缓刑判决一事，中国外交部门表示强烈不满，并已向日方提出严正交涉，批评此举纵容了极端思想。",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaFJ3d1Z6enNjc3pvRU4tazRyTmFkaS1NVGpacGZkcVg4dW1CRjIyNEd6Z0RrNnZBbW5XMS1QV0dKclpWYWg1VVllbjRKNVVrMkxPR2tiS182RUs5LVFMUXpuUzFUY0s2Y2Joa1VJRVRraWtsWmhyVzZZZXFVRjNLQnZJWHFhNkNseXZwTg?oc=5",
-              "published_at": "2026-12-24T10:44:38+00:00",
-              "is_new": true
-            },
-            {
-              "category": "日本24小时热点",
-              "source": "47NEWS",
-              "title": "斯里兰卡籍女子威秀曼死亡诉讼案：日本政府决定提起上诉",
-              "summary": "关于在名古屋入国管理局羁押期间死亡的斯里兰卡籍女子威秀曼（Wisuma）的相关国家赔偿诉讼案，日本政府在审视判决结果后，已正式决定向高等法院提起上诉。",
-              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE13V3N5U2dmQWV2SkZJM051WEFBT3djc283TTZBb0NjZmRMN1BZb2dLUjM0Y2JRdFdycldVMzBrWkhMTm41bG1yTThrNA?oc=5",
-              "published_at": "2026-12-24T08:16:11+00:00",
-              "is_new": true
-            }
-          ]
-        },
-        {
-          "name": "深圳24小时热点",
-          "items": [
-            {
-              "category": "深圳24小时热点",
-              "source": "央广网",
-              "title": "新列车运行图28日实施 深圳始发动卧大增",
-              "summary": "全国铁路将于28日实施新列车运行图。此次调图后，深圳铁路部门始发的动车组卧铺列车将大幅增加，进一步提升旅客出行体验，优化大湾区与国内主要城市间的交通通达能力。",
-              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PT1RPR3dSUExOYy1Da25BZzFfekk4eTV2UUlpR2tnSlpJZldGM2ZEaThpQlF6S3U1WVNYZjVBaVJZNG1JbE01ZEFvT21ESzcwekt6STBhaWVIWFBsMnhNWTdWU0xRSW5JM1Nj?oc=5",
-              "published_at": "2026-12-24T17:20:12+00:00",
-              "is_new": true
-            },
-            {
-              "category": "深圳24小时热点",
-              "source": "36Kr",
-              "title": "金沙江领投数千万元，国内首个千比特量子算力平台已服务大湾区量子中心",
-              "summary": "国内首个千比特量子算力平台近日获得金沙江领投的数千万元融资，并已正式投入运营，为大湾区量子科学中心提供强大的量子计算服务，加速前沿科技成果转化与产业应用。",
-              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPdWh4a2dCSVE1LVpNSmdEWXhrd1ptSGJSX1lUQzdZd2FWZDRXQkdUUHlqY2xsbURoRmhVZWRXcE13VXZGcU93VWhuLU5Bdw?oc=5",
-              "published_at": "2026-12-24T16:32:01+00:00",
-              "is_new": true
-            },
-            {
-              "category": "深圳24小时热点",
-              "source": "财新",
-              "title": "保险分担创新风险 深圳前三季度科技保险提供风险保障约6700亿元",
-              "summary": "最新数据显示，今年前三季度深圳充分发挥保险分担创新风险的作用，累计为全市科技企业及创新项目提供约6700亿元的风险保障金额，有力护航深圳高新技术产业高质量发展。",
-              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zd2dwdVI0X0xyNTMwd0RfaDA0RkgxcTZJTGl2NXVibEJlRFhGWnU2VlgtclBhQkw2Z1E0NnpWaWdpOVlzQXNxX1VQaFBSbk55elVFWEhiOUIwWjVoMWdzb0dR?oc=5",
-              "published_at": "2026-12-24T12:21:00+00:00",
-              "is_new": true
-            },
-            {
-              "category": "深圳24小时热点",
-              "source": "深圳政府在线",
-              "title": "深圳市交通运输局关于印发《深圳市巡游出租汽车车辆规定》的通知",
-              "summary": "深圳市交通运输局正式印发并发布了《深圳市巡游出租汽车车辆规定》，对全市巡游出租汽车的车型标准、配置要求及更新规范等作出了明确规定，进一步规范城市客运市场。",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44YUZPb1B6UDlBVWtnY3diZXFqdTVITXpfZ1Y5SFhiLS1OcExQS1RiTll6RU1GNkg0Sm5od3ltcm1iaDBfNnR3Z18tSWlDOWpmbmlKUF92TmNtM1UxQmtaM2JzMjBmcE50MTJDbVFZUEdUVVk?oc=5",
-              "published_at": "2026-12-24T12:00:48+00:00",
-              "is_new": true
-            },
-            {
-              "category": "深圳24小时热点",
-              "source": "知产财经",
-              "title": "珍爱网因不正当竞争行为被罚109.5万元",
-              "summary": "知名婚恋交友平台珍爱网因实施不正当竞争行为，违反相关法律法规，近日被市场监管部门依法处以109.5万元的行政罚款，引发社会广泛关注。",
-              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MZ3cwdG1hNXZaelNBTmFpemU0Y3c2VkJoc2tFX3M0LTJseVBGeUN5Ul9CdUdEY19BN0tRaW54TWsyc0hNYW1sdlo2d2NLZXlESlNB?oc=5",
-              "published_at": "2026-12-24T07:37:02+00:00",
-              "is_new": true
-            },
-            {
-              "category": "深圳24小时热点",
-              "source": "财联社",
-              "title": "共探AI赋能金融新范式 “凤凰湾区财经论坛・金融峰会”在深圳举行",
-              "summary": "“凤凰湾区财经论坛·金融峰会”在深圳隆重举行，多位业界专家与企业代表齐聚一堂，共同探讨人工智能技术赋能现代金融行业的新范式、新路径与实践成果。",
-              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9XeFlHZWE1amQ2azNmTWYydVdfZVBlMHVNOXExS09rdWpud0RDNFRiSF8xVmNJdVF1anBlVGRVQWxIM1RIV0E5dA?oc=5",
-              "published_at": "2026-12-24T08:22:08+00:00",
-              "is_new": true
-            },
-            {
-              "category": "深圳24小时热点",
-              "source": "21财经",
-              "title": "深圳7名高技能人才获全国表彰",
-              "summary": "近日，全国高技能人才表彰大会举行，深圳共有7名优秀高技能人才获得国家级表彰，充分彰显了深圳市多年来大力推进技能人才队伍建设、培育大国工匠的显著成效。",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOXRZTlZsVkg0ZWhnMURmblpxZllQTVdaeFJtc2FSNWRLNTRyWk5FOW1UVW9PZXRIOFRxUC1JODN1Zll4R0xUZTh5dmdyTlVmYlVBS1JvNUlrcWw5bkxYZlVWMkNpenlWWldSSlFxQUY3VmJsdHo2RmhsRWxHMk5EV2N5SWJadTlFMkkwVA?oc=5",
-              "published_at": "2026-12-24T14:50:32+00:00",
-              "is_new": true
-            },
-            {
-              "category": "深圳24小时热点",
-              "source": "紫牛新闻",
-              "title": "深圳一科技公司办减重赛：冠军减52斤奖2.8万，现场52斤肉分同事",
-              "summary": "深圳一家科技公司近期举办了一场别开生面的员工减重比赛，减重冠军成功减去52斤并获得2.8万元奖金，公司还在现场将对应的52斤鲜肉分割奖励给同事，引发网友热议。",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3Zi02TW5MZUpjWDA0V2Y5cUVzM1U0WEdqUjFRQk9icFpiVnlQWFdsYWF4Qk51bjVES1dVcmZ4ajQ0TlFFUEdSSm5uWWJ3VWFkUEJwdWpFSmNGazhMVUxNT3kzY1NXNUQz?oc=5",
-              "published_at": "2026-12-24T04:03:00+00:00",
-              "is_new": true
-            },
-            {
-              "category": "深圳24小时热点",
-              "source": "财新",
-              "title": "深圳本外币一体化资金池新规落地在即 资金跨境调拨最快5分钟",
-              "summary": "深圳本外币一体化资金池新政策即将正式落地，跨国企业资金跨境调拨效率将进一步提高，实现最快5分钟内完成，有力支持区域贸易投资便利化及实体经济高质量发展。",
-              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vNnZuWWUwQjExZmY2Q2o0cDJmbFA1czVBOEJIYzRiNmhJVk1mNmcxc2hYYVk0aHR0Y2ZpY0hNTTNiYWRqY0hiU0FFOXJWT3NEQ1RMbWwzQlhyNm5CelM2M2dn?oc=5",
-              "published_at": "2026-12-24T06:39:00+00:00",
-              "is_new": false
-            },
-            {
-              "category": "深圳24小时热点",
-              "source": "CCTV节目官网",
-              "title": "深圳湾口岸：截获“三无”涉毒减肥药7.5千克",
-              "summary": "据央视正点财经报道，深圳湾口岸海关近日在旅检渠道查获一起违规进境案件，现场截获来源不明、无标签标识的“三无”涉毒减肥类药品共计7.5千克，目前海关已依法作进一步处理。",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qbk04R0RRZUhuZC1iUG1VdjcwejNPV1VnVGhnSDA0ZmNNSmdlaHJaY2ZaNVBGbHBYVGsybjVaczFqbmV0aFZtUGQ2MVhSWTk3NTE2Y1FIaVVCMjR4akFibkUwR0R0bUZTaFl5Y1hPeS1ka3RzRlE?oc=5",
-              "published_at": "2026-12-24T03:29:00+00:00",
               "is_new": false
             }
           ]
